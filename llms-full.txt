@@ -15,6 +15,15 @@
 
 ## All Articles
 
+- [The Stakeholder Silence Test: How PMs Find Out Nobody Reads the Updates](https://goreportify.com/article-pages/blog-1795874818537.html)
+  - Type: Deep Insights | Date: 2026-11-28 | Author: Olivia Thorne
+  - I sent a status update last March that took forty minutes to write. Two charts, a risk table, a paragraph on the vendor delay. Fourteen people were on...
+- [The Two-Column Status Email: What Changed, What's Next](https://goreportify.com/article-pages/blog-1795871259707.html)
+  - Type: Deep Insights | Date: 2026-11-28 | Author: Emily Rostova
+  - Most status emails die from completeness. Twenty bullets, four tables, a paragraph about a risk you mentioned three weeks ago. The reader skims, misse...
+- [The Design System Is Now a Loyalty Test](https://goreportify.com/article-pages/news-1795871248189.html)
+  - Type: Tech Radar | Date: 2026-11-28 | Author: Emily Rostova
+  - Figma’s component library for a mid-sized fintech has 1,400 published components. Exactly 61 are used in production. The rest exist because someone, a...
 - [The Silent Blocker Log: How PMs Track What's Actually Slowing the Team Down](https://goreportify.com/article-pages/blog-1795788425847.html)
   - Type: Deep Insights | Date: 2026-11-27 | Author: David Sterling
   - Every team has a version of the same conversation. It happens on a Thursday, usually after a sprint review that felt fine. Someone mentions, offhand,...
@@ -2967,4 +2976,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 976 articles (552 blog + 424 news) + 8 core pages._
+_Total: 979 articles (554 blog + 425 news) + 8 core pages._

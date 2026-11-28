@@ -1,5 +1,35 @@
 [
     {
+        "id": "1795874818537",
+        "type": "blog",
+        "title": "The Stakeholder Silence Test: How PMs Find Out Nobody Reads the Updates",
+        "category": "Deep Insights",
+        "date": "2026-11-28",
+        "author": "Olivia Thorne",
+        "excerpt": "I sent a status update last March that took forty minutes to write. Two charts, a risk table, a paragraph on the vendor delay. Fourteen people were on...",
+        "contentFile": "blog-1795874818537.md"
+    },
+    {
+        "id": "1795871259707",
+        "type": "blog",
+        "title": "The Two-Column Status Email: What Changed, What's Next",
+        "category": "Deep Insights",
+        "date": "2026-11-28",
+        "author": "Emily Rostova",
+        "excerpt": "Most status emails die from completeness. Twenty bullets, four tables, a paragraph about a risk you mentioned three weeks ago. The reader skims, misse...",
+        "contentFile": "blog-1795871259707.md"
+    },
+    {
+        "id": "1795871248189",
+        "type": "news",
+        "title": "The Design System Is Now a Loyalty Test",
+        "category": "Tech Radar",
+        "date": "2026-11-28",
+        "author": "Emily Rostova",
+        "excerpt": "Figma’s component library for a mid-sized fintech has 1,400 published components. Exactly 61 are used in production. The rest exist because someone, a...",
+        "contentFile": "news-1795871248189.md"
+    },
+    {
         "id": "1795788425847",
         "type": "blog",
         "title": "The Silent Blocker Log: How PMs Track What's Actually Slowing the Team Down",

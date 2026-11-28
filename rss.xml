@@ -5,6 +5,24 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The Stakeholder Silence Test: How PMs Find Out Nobody Reads the Updates]]></title>
+    <link>https://goreportify.com/article-pages/blog-1795874818537.html</link>
+    <description><![CDATA[I sent a status update last March that took forty minutes to write. Two charts, a risk table, a paragraph on the vendor delay. Fourteen people were on...]]></description>
+    <pubDate>Sat, 28 Nov 2026 14:06:58 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Two-Column Status Email: What Changed, What's Next]]></title>
+    <link>https://goreportify.com/article-pages/blog-1795871259707.html</link>
+    <description><![CDATA[Most status emails die from completeness. Twenty bullets, four tables, a paragraph about a risk you mentioned three weeks ago. The reader skims, misse...]]></description>
+    <pubDate>Sat, 28 Nov 2026 13:07:39 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Design System Is Now a Loyalty Test]]></title>
+    <link>https://goreportify.com/article-pages/news-1795871248189.html</link>
+    <description><![CDATA[Figma’s component library for a mid-sized fintech has 1,400 published components. Exactly 61 are used in production. The rest exist because someone, a...]]></description>
+    <pubDate>Sat, 28 Nov 2026 13:07:28 GMT</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The Silent Blocker Log: How PMs Track What's Actually Slowing the Team Down]]></title>
     <link>https://goreportify.com/article-pages/blog-1795788425847.html</link>
     <description><![CDATA[Every team has a version of the same conversation. It happens on a Thursday, usually after a sprint review that felt fine. Someone mentions, offhand,...]]></description>
@@ -285,24 +303,6 @@
     <link>https://goreportify.com/article-pages/blog-1794834041481.html</link>
     <description><![CDATA[A spec drifts one comment at a time. Someone asks for a small change in Slack, you say yes, someone else asks for a corner case, you say yes, and thre...]]></description>
     <pubDate>Mon, 16 Nov 2026 13:00:41 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Rollback Is Now a Cover-Up]]></title>
-    <link>https://goreportify.com/article-pages/news-1794834022607.html</link>
-    <description><![CDATA[The deploy went out at 4:47 on a Thursday. By 5:12 the error rate on the checkout service had tripled, and by 5:40 a staff engineer named Priya was st...]]></description>
-    <pubDate>Mon, 16 Nov 2026 13:00:22 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Fixing Reporting Workflows with Better Reader 11/15-1]]></title>
-    <link>https://goreportify.com/article-pages/blog-1794751247732.html</link>
-    <description><![CDATA[Tuesday, 9:40 a.m. Your VP drops a message in the channel: "Quick one — where are we on the migration?" You have the answer. You also have a status do...]]></description>
-    <pubDate>Sun, 15 Nov 2026 14:00:47 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Stakeholder Update Email: A Template That Gets a Reply, Not a Meeting]]></title>
-    <link>https://goreportify.com/article-pages/blog-1794747874101.html</link>
-    <description><![CDATA[You send the update at 4:40 on Friday. By Monday it has eleven opens and zero replies. Then Thursday, someone books a 30-minute "alignment" call to as...]]></description>
-    <pubDate>Sun, 15 Nov 2026 13:04:34 GMT</pubDate>
   </item>
 </channel>
 </rss>
