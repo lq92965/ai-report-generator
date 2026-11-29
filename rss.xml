@@ -5,6 +5,48 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The "One Thing" Status Update: A PM Format for Teams Drowning in Detail]]></title>
+    <link>https://goreportify.com/article-pages/blog-1795961223780.html</link>
+    <description><![CDATA[Last Thursday I read a status update that ran 1,100 words. It mentioned Jira tickets, three vendor calls, a design review, a staffing question, and a...]]></description>
+    <pubDate>Sun, 29 Nov 2026 14:07:03 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The "What I Need From You" Update: A PM Format for Getting Unstuck Without Escalating]]></title>
+    <link>https://goreportify.com/article-pages/blog-1795957642920.html</link>
+    <description><![CDATA[Most status updates are written for people who don't need them. The exec who skims. The stakeholder who wants a warm feeling. Meanwhile the person who...]]></description>
+    <pubDate>Sun, 29 Nov 2026 13:07:22 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Canary Deploy Is Now a Hostage Exchange]]></title>
+    <link>https://goreportify.com/article-pages/news-1795957626177.html</link>
+    <description><![CDATA[The deploy went out at 2:14 p.m. on a Tuesday, five percent of traffic, one region. By 2:31 the error rate on the new build was four times baseline an...]]></description>
+    <pubDate>Sun, 29 Nov 2026 13:07:06 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Quarterly Progress Report: Template, Example, and What to Include]]></title>
+    <link>https://goreportify.com/article-pages/blog-quarterly-progress-report.html</link>
+    <description><![CDATA[A quarterly progress report answers one question: did the work move as planned over the last three months, and what will happen in the next three? It is not a daily log stretched over ninety days, and]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Status Report Format: What to Include, With Template and Example]]></title>
+    <link>https://goreportify.com/article-pages/blog-status-report-format.html</link>
+    <description><![CDATA[A status report format is the structure you use every time you tell someone where work stands. When the format stays the same from week to week, readers know exactly where to look for the number, the ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Project Status Report Example: A Filled-In Sample You Can Copy]]></title>
+    <link>https://goreportify.com/article-pages/blog-project-status-report-example.html</link>
+    <description><![CDATA[If you have ever stared at a blank status report wondering what to write, you are not alone. Most project updates fail not because the work is unclear, but because the format is. A good project status]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Quarterly Report Summary (With Template and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-quarterly-report-summary.html</link>
+    <description><![CDATA[A quarterly report summary is the part of the report most people actually read. Senior leaders rarely have time to work through twenty pages of charts and tables. They want the short version: where th]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The Stakeholder Silence Test: How PMs Find Out Nobody Reads the Updates]]></title>
     <link>https://goreportify.com/article-pages/blog-1795874818537.html</link>
     <description><![CDATA[I sent a status update last March that took forty minutes to write. Two charts, a risk table, a paragraph on the vendor delay. Fourteen people were on...]]></description>
@@ -261,48 +303,6 @@
     <link>https://goreportify.com/article-pages/news-1795007273442.html</link>
     <description><![CDATA[The standup starts at 9:15. By 9:22, the engineering manager has read twelve ticket numbers aloud in a flat voice, and the room has the particular sil...]]></description>
     <pubDate>Wed, 18 Nov 2026 13:07:53 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Status Report Template You Can Use Right Now]]></title>
-    <link>https://goreportify.com/article-pages/blog-status-report-template.html</link>
-    <description><![CDATA[A status report tells people where a piece of work stands right now: what is done, what is moving, and what is stuck. If you searched for a "status report template," you probably need to send one soon]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Quarterly Report That People Actually Read]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-quarterly-report.html</link>
-    <description><![CDATA[A quarterly report is a snapshot of where a team or business stands every three months. If you searched for "how to write a quarterly report," you most likely have a review meeting coming up and a fol]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[A Practical Playbook for Minutes Decisions]]></title>
-    <link>https://goreportify.com/article-pages/blog-1794924020021.html</link>
-    <description><![CDATA[My calendar said "AI deep dive" for eleven straight weeks. I attended exactly three. The other eight, I opened the doc, skimmed the agenda, and quietl...]]></description>
-    <pubDate>Tue, 17 Nov 2026 14:00:20 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Fixing Reporting Workflows with Better Reader 11/17-1]]></title>
-    <link>https://goreportify.com/article-pages/blog-1794920451982.html</link>
-    <description><![CDATA[A VP pings you at 4:52 on a Thursday: "Quick one — where are we on the migration?" You paste the link to last week's progress report. She replies: "I...]]></description>
-    <pubDate>Tue, 17 Nov 2026 13:00:51 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Postmortem Is Now a Plea Bargain]]></title>
-    <link>https://goreportify.com/article-pages/news-1794920434346.html</link>
-    <description><![CDATA[The incident channel for the checkout outage went quiet at 2:14 a.m., nine hours after the first 500s started. What followed wasn't a fix. It was a ne...]]></description>
-    <pubDate>Tue, 17 Nov 2026 13:00:34 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Fixing Reporting Workflows with Better Decision]]></title>
-    <link>https://goreportify.com/article-pages/blog-1794837616073.html</link>
-    <description><![CDATA[The best compliment a weekly report can get is silence from your manager and a forward to their boss. That forward is the whole game. It means your up...]]></description>
-    <pubDate>Mon, 16 Nov 2026 14:00:16 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[A Practical Playbook for Drift Decisions]]></title>
-    <link>https://goreportify.com/article-pages/blog-1794834041481.html</link>
-    <description><![CDATA[A spec drifts one comment at a time. Someone asks for a small change in Slack, you say yes, someone else asks for a corner case, you say yes, and thre...]]></description>
-    <pubDate>Mon, 16 Nov 2026 13:00:41 GMT</pubDate>
   </item>
 </channel>
 </rss>

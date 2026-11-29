@@ -1,20 +1,20 @@
 [
   {
-    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "link": "https://scriptor-pro.github.io/luciole-mono/",
-    "pubDate": "Sat, 28 Nov 2026 12:50:15 +0000",
-    "snippet": "TLDR : Atkinson Hyperlegible Mono alternative\nLuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)\nPlease tell me what you think - thanks in advance\nComments URL: https://news.ycombinator.com/item?id=50677091\nPoints: 30\n# Comments: 16"
+    "title": "Borland's DOS compilers, rebuilt from their own binaries",
+    "link": "https://github.com/abedegno/borland-reborn",
+    "pubDate": "Sun, 29 Nov 2026 12:51:39 +0000",
+    "snippet": "Article URL: https://github.com/abedegno/borland-reborn\nComments URL: https://news.ycombinator.com/item?id=50687448\nPoints: 22\n# Comments: 0"
   },
   {
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "pubDate": "Sat, 28 Nov 2026 11:57:04 +0000",
-    "snippet": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/\nComments URL: https://news.ycombinator.com/item?id=50676752\nPoints: 36\n# Comments: 17"
+    "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+    "link": "https://danilafe.com/blog/verifiable_language/",
+    "pubDate": "Sun, 29 Nov 2026 11:37:24 +0000",
+    "snippet": "Article URL: https://danilafe.com/blog/verifiable_language/\nComments URL: https://news.ycombinator.com/item?id=50687017\nPoints: 13\n# Comments: 1"
   },
   {
-    "title": "Audible removes download option for purchased audiobooks",
-    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-    "pubDate": "Sat, 28 Nov 2026 11:51:27 +0000",
-    "snippet": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks\nComments URL: https://news.ycombinator.com/item?id=50676723\nPoints: 36\n# Comments: 11"
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "pubDate": "Sun, 29 Nov 2026 10:46:31 +0000",
+    "snippet": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890\nComments URL: https://news.ycombinator.com/item?id=50686688\nPoints: 213\n# Comments: 76"
   }
 ]

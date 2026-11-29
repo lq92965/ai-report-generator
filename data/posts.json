@@ -1,5 +1,35 @@
 [
     {
+        "id": "1795961223780",
+        "type": "blog",
+        "title": "The \"One Thing\" Status Update: A PM Format for Teams Drowning in Detail",
+        "category": "Deep Insights",
+        "date": "2026-11-29",
+        "author": "Alex Mercer",
+        "excerpt": "Last Thursday I read a status update that ran 1,100 words. It mentioned Jira tickets, three vendor calls, a design review, a staffing question, and a...",
+        "contentFile": "blog-1795961223780.md"
+    },
+    {
+        "id": "1795957642920",
+        "type": "blog",
+        "title": "The \"What I Need From You\" Update: A PM Format for Getting Unstuck Without Escalating",
+        "category": "Deep Insights",
+        "date": "2026-11-29",
+        "author": "Sarah Jenkins",
+        "excerpt": "Most status updates are written for people who don't need them. The exec who skims. The stakeholder who wants a warm feeling. Meanwhile the person who...",
+        "contentFile": "blog-1795957642920.md"
+    },
+    {
+        "id": "1795957626177",
+        "type": "news",
+        "title": "The Canary Deploy Is Now a Hostage Exchange",
+        "category": "Tech Radar",
+        "date": "2026-11-29",
+        "author": "Alex Mercer",
+        "excerpt": "The deploy went out at 2:14 p.m. on a Tuesday, five percent of traffic, one region. By 2:31 the error rate on the new build was four times baseline an...",
+        "contentFile": "news-1795957626177.md"
+    },
+    {
         "id": "quarterly-progress-report",
         "type": "blog",
         "title": "Quarterly Progress Report: Template, Example, and What to Include",
