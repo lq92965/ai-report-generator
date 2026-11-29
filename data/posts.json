@@ -1,5 +1,97 @@
 [
     {
+        "id": "quarterly-progress-report",
+        "type": "blog",
+        "title": "Quarterly Progress Report: Template, Example, and What to Include",
+        "category": "Deep Insights",
+        "date": "2026-11-29",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A quarterly progress report answers one question: did the work move as planned over the last three months, and what will happen in the next three? It is not a daily log stretched over ninety days, and",
+        "contentFile": "quarterly-progress-report.html",
+        "url": "/article-pages/quarterly-progress-report.html",
+        "targetKeyword": "quarterly progress report",
+        "secondaryKeywords": [
+            "quarterly progress report template",
+            "quarterly progress report example",
+            "quarterly project progress report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-progress-report",
+            "quarterly-report-template",
+            "weekly-progress-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "status-report-format",
+        "type": "blog",
+        "title": "Status Report Format: What to Include, With Template and Example",
+        "category": "Deep Insights",
+        "date": "2026-11-29",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A status report format is the structure you use every time you tell someone where work stands. When the format stays the same from week to week, readers know exactly where to look for the number, the ",
+        "contentFile": "status-report-format.html",
+        "url": "/article-pages/status-report-format.html",
+        "targetKeyword": "status report format",
+        "secondaryKeywords": [
+            "status report format template",
+            "standard status report format",
+            "status report example"
+        ],
+        "internalLinks": [
+            "status-report-template",
+            "how-to-write-a-status-report",
+            "status-report-examples"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "project-status-report-example",
+        "type": "blog",
+        "title": "Project Status Report Example: A Filled-In Sample You Can Copy",
+        "category": "Deep Insights",
+        "date": "2026-11-28",
+        "author": "Reportify AI Editorial",
+        "excerpt": "If you have ever stared at a blank status report wondering what to write, you are not alone. Most project updates fail not because the work is unclear, but because the format is. A good project status",
+        "contentFile": "project-status-report-example.html",
+        "url": "/article-pages/project-status-report-example.html",
+        "targetKeyword": "project status report example",
+        "secondaryKeywords": [
+            "project status report sample",
+            "project status update example",
+            "project progress report example"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "project-status-report-template",
+            "project-status-update-example"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "quarterly-report-summary",
+        "type": "blog",
+        "title": "How to Write a Quarterly Report Summary (With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-11-28",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A quarterly report summary is the part of the report most people actually read. Senior leaders rarely have time to work through twenty pages of charts and tables. They want the short version: where th",
+        "contentFile": "quarterly-report-summary.html",
+        "url": "/article-pages/quarterly-report-summary.html",
+        "targetKeyword": "quarterly report summary",
+        "secondaryKeywords": [
+            "quarterly business review summary",
+            "quarterly performance summary",
+            "qbr summary example"
+        ],
+        "internalLinks": [
+            "how-to-write-a-quarterly-report",
+            "quarterly-report-template",
+            "quarterly-report-example"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1795874818537",
         "type": "blog",
         "title": "The Stakeholder Silence Test: How PMs Find Out Nobody Reads the Updates",
