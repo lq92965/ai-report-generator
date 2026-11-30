@@ -1,5 +1,51 @@
 [
     {
+        "id": "project-status-report-summary",
+        "type": "blog",
+        "title": "Project Status Report Summary: What to Include, With Template and Example",
+        "category": "Deep Insights",
+        "date": "2026-11-30",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project status report summary is the short opening section that tells a reader where a project stands before they read the detail. It is not the whole report. It is the part that survives a forwarde",
+        "contentFile": "project-status-report-summary.html",
+        "url": "/article-pages/project-status-report-summary.html",
+        "targetKeyword": "project status report summary",
+        "secondaryKeywords": [
+            "project status summary example",
+            "project status report summary template",
+            "short project status summary"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "project-status-report-template",
+            "status-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "quarterly-report-format",
+        "type": "blog",
+        "title": "Quarterly Report Format: What to Include, With Template and Example",
+        "category": "Deep Insights",
+        "date": "2026-11-30",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A quarterly report format is the fixed structure you use to summarize three months of work in one document. Unlike a weekly update, a quarterly report is usually read by people who were not in the roo",
+        "contentFile": "quarterly-report-format.html",
+        "url": "/article-pages/quarterly-report-format.html",
+        "targetKeyword": "quarterly report format",
+        "secondaryKeywords": [
+            "quarterly report format template",
+            "quarterly business report format",
+            "quarterly report example"
+        ],
+        "internalLinks": [
+            "how-to-write-a-quarterly-report",
+            "quarterly-report-template",
+            "quarterly-report-example"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1795961223780",
         "type": "blog",
         "title": "The \"One Thing\" Status Update: A PM Format for Teams Drowning in Detail",
