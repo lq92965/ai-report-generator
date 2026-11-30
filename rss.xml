@@ -5,6 +5,36 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The Dependency Handoff Note: How PMs Report Cross-Team Blockers Without Becoming the Middleman]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796047672869.html</link>
+    <description><![CDATA[Priya runs platform engineering. Her team owes the checkout squad an API contract by Thursday. On Tuesday, the checkout PM, Marcus, sends his weekly s...]]></description>
+    <pubDate>Mon, 30 Nov 2026 14:07:52 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The "Reply-All-Free" Status Update: How PMs Report Progress Without Starting a Thread War]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796044040591.html</link>
+    <description><![CDATA[A product manager I know sent a status update last month to 34 people. Within two hours, 19 replies landed in everyone's inbox. Two of them were quest...]]></description>
+    <pubDate>Mon, 30 Nov 2026 13:07:20 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Model Context Protocol Is Now a Border Wall]]></title>
+    <link>https://goreportify.com/article-pages/news-1796044018770.html</link>
+    <description><![CDATA[The demo looked like magic. A Claude desktop client, a GitHub server, a filesystem server, all chatting through one tidy JSON-RPC pipe. Anthropic ship...]]></description>
+    <pubDate>Mon, 30 Nov 2026 13:06:58 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Project Status Report Summary: What to Include, With Template and Example]]></title>
+    <link>https://goreportify.com/article-pages/blog-project-status-report-summary.html</link>
+    <description><![CDATA[A project status report summary is the short opening section that tells a reader where a project stands before they read the detail. It is not the whole report. It is the part that survives a forwarde]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Quarterly Report Format: What to Include, With Template and Example]]></title>
+    <link>https://goreportify.com/article-pages/blog-quarterly-report-format.html</link>
+    <description><![CDATA[A quarterly report format is the fixed structure you use to summarize three months of work in one document. Unlike a weekly update, a quarterly report is usually read by people who were not in the roo]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The "One Thing" Status Update: A PM Format for Teams Drowning in Detail]]></title>
     <link>https://goreportify.com/article-pages/blog-1795961223780.html</link>
     <description><![CDATA[Last Thursday I read a status update that ran 1,100 words. It mentioned Jira tickets, three vendor calls, a design review, a staffing question, and a...]]></description>
@@ -273,36 +303,6 @@
     <link>https://goreportify.com/article-pages/blog-1795097273453.html</link>
     <description><![CDATA[Most risk reports are written after the fact. The project slips, someone asks "what happened," and a PM assembles a tidy document explaining the delay...]]></description>
     <pubDate>Thu, 19 Nov 2026 14:07:53 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Fixing Reporting Workflows with Better Progress]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795093694121.html</link>
-    <description><![CDATA[The fastest way to lose a room is to hand someone a progress report that says "on track" when their gut says otherwise. They've been burned before. Ma...]]></description>
-    <pubDate>Thu, 19 Nov 2026 13:08:14 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Incident Commander Is Now a Hostage Negotiator]]></title>
-    <link>https://goreportify.com/article-pages/news-1795093675325.html</link>
-    <description><![CDATA[At 2:14 a.m. on a Tuesday in March, the on-call engineer for a payments company I'll call Meridian opened a Slack channel called inc-4471-checkout-dow...]]></description>
-    <pubDate>Thu, 19 Nov 2026 13:07:55 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Meeting Recap Email That Kills the Follow-Up Meeting]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795010853353.html</link>
-    <description><![CDATA[You know the drill. Forty-five minutes on Zoom, six people, a decision that took eight minutes to reach and thirty-seven to circle. Then someone says,...]]></description>
-    <pubDate>Wed, 18 Nov 2026 14:07:33 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[A Practical Playbook for Prompt Decisions]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795007291789.html</link>
-    <description><![CDATA[Last Tuesday I watched a PM named Dana paste the same 400-word context paragraph into ChatGPT for the fourth time that week. She was drafting a releas...]]></description>
-    <pubDate>Wed, 18 Nov 2026 13:08:11 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Sprint Velocity Is Now a Body Count]]></title>
-    <link>https://goreportify.com/article-pages/news-1795007273442.html</link>
-    <description><![CDATA[The standup starts at 9:15. By 9:22, the engineering manager has read twelve ticket numbers aloud in a flat voice, and the room has the particular sil...]]></description>
-    <pubDate>Wed, 18 Nov 2026 13:07:53 GMT</pubDate>
   </item>
 </channel>
 </rss>

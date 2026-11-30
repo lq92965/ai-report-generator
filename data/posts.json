@@ -1,5 +1,35 @@
 [
     {
+        "id": "1796047672869",
+        "type": "blog",
+        "title": "The Dependency Handoff Note: How PMs Report Cross-Team Blockers Without Becoming the Middleman",
+        "category": "Deep Insights",
+        "date": "2026-11-30",
+        "author": "Alex Mercer",
+        "excerpt": "Priya runs platform engineering. Her team owes the checkout squad an API contract by Thursday. On Tuesday, the checkout PM, Marcus, sends his weekly s...",
+        "contentFile": "blog-1796047672869.md"
+    },
+    {
+        "id": "1796044040591",
+        "type": "blog",
+        "title": "The \"Reply-All-Free\" Status Update: How PMs Report Progress Without Starting a Thread War",
+        "category": "Deep Insights",
+        "date": "2026-11-30",
+        "author": "Sarah Jenkins",
+        "excerpt": "A product manager I know sent a status update last month to 34 people. Within two hours, 19 replies landed in everyone's inbox. Two of them were quest...",
+        "contentFile": "blog-1796044040591.md"
+    },
+    {
+        "id": "1796044018770",
+        "type": "news",
+        "title": "The Model Context Protocol Is Now a Border Wall",
+        "category": "Tech Radar",
+        "date": "2026-11-30",
+        "author": "David Sterling",
+        "excerpt": "The demo looked like magic. A Claude desktop client, a GitHub server, a filesystem server, all chatting through one tidy JSON-RPC pipe. Anthropic ship...",
+        "contentFile": "news-1796044018770.md"
+    },
+    {
         "id": "project-status-report-summary",
         "type": "blog",
         "title": "Project Status Report Summary: What to Include, With Template and Example",
