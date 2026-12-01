@@ -1,5 +1,81 @@
 [
     {
+        "id": "1796134014830",
+        "type": "blog",
+        "title": "The \"Read This First\" Note: How PMs Front-Load the One Thing Stakeholders Need to Know",
+        "category": "Deep Insights",
+        "date": "2026-12-01",
+        "author": "Emily Rostova",
+        "excerpt": "Most status updates fail in the first ten seconds. The reader opens the email, sees a wall of bullet points sorted by workstream, and starts scrolling...",
+        "contentFile": "blog-1796134014830.md"
+    },
+    {
+        "id": "1796130450024",
+        "type": "blog",
+        "title": "Status Update Cadence: How Often PMs Should Actually Report",
+        "category": "Deep Insights",
+        "date": "2026-12-01",
+        "author": "Alex Mercer",
+        "excerpt": "Most PM reporting problems aren't writing problems. They're rhythm problems.\n\nI've watched teams spend six hours a week assembling status updates nobo...",
+        "contentFile": "blog-1796130450024.md"
+    },
+    {
+        "id": "1796130432298",
+        "type": "news",
+        "title": "The Standup Meeting Is Now a Loyalty Oath",
+        "category": "Tech Radar",
+        "date": "2026-12-01",
+        "author": "Alex Mercer",
+        "excerpt": "The standup used to be twelve minutes of mild embarrassment. Now it's a courtroom where you're both defendant and stenographer.\n\nI sat in on one last...",
+        "contentFile": "news-1796130432298.md"
+    },
+    {
+        "id": "status-report-checklist",
+        "type": "blog",
+        "title": "Status Report Checklist: What to Check Before You Send",
+        "category": "Deep Insights",
+        "date": "2026-12-01",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A status report checklist is a short list of checks you run on a report before it leaves your outbox. It is not a writing guide and not a template. It is the last pass that catches the small failures ",
+        "contentFile": "status-report-checklist.html",
+        "url": "/article-pages/status-report-checklist.html",
+        "targetKeyword": "status report checklist",
+        "secondaryKeywords": [
+            "status report checklist template",
+            "weekly status report checklist",
+            "status report review checklist"
+        ],
+        "internalLinks": [
+            "how-to-write-a-status-report",
+            "status-report-template",
+            "weekly-status-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "project-status-report-outline",
+        "type": "blog",
+        "title": "Project Status Report Outline: What to Include, With Template and Example",
+        "category": "Deep Insights",
+        "date": "2026-12-01",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project status report outline is the fixed skeleton you fill in each reporting period. It is not the report itself and it is not a template with prose already written into it. It is the list of sect",
+        "contentFile": "project-status-report-outline.html",
+        "url": "/article-pages/project-status-report-outline.html",
+        "targetKeyword": "project status report outline",
+        "secondaryKeywords": [
+            "project status report outline template",
+            "project status report structure",
+            "project status outline example"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "project-status-report-template",
+            "project-status-report-example"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1796047672869",
         "type": "blog",
         "title": "The Dependency Handoff Note: How PMs Report Cross-Team Blockers Without Becoming the Middleman",

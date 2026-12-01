@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "pubDate": "Tue, 01 Dec 2026 12:13:00 +0000",
+    "snippet": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html\nComments URL: https://news.ycombinator.com/item?id=50713966\nPoints: 112\n# Comments: 58"
+  },
+  {
+    "title": "Baggins End",
+    "link": "https://www.bagginsend.net/",
+    "pubDate": "Tue, 01 Dec 2026 11:48:09 +0000",
+    "snippet": "Article URL: https://www.bagginsend.net/\nComments URL: https://news.ycombinator.com/item?id=50713737\nPoints: 26\n# Comments: 8"
+  },
+  {
+    "title": "Show HN: A GUI for polishing the text your coding agent writes",
+    "link": "https://draftmux.raine.dev/",
+    "pubDate": "Tue, 01 Dec 2026 11:29:50 +0000",
+    "snippet": "Article URL: https://draftmux.raine.dev/\nComments URL: https://news.ycombinator.com/item?id=50713581\nPoints: 68\n# Comments: 18"
+  }
+]

@@ -5,6 +5,40 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The "Read This First" Note: How PMs Front-Load the One Thing Stakeholders Need to Know]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796134014830.html</link>
+    <description><![CDATA[Most status updates fail in the first ten seconds. The reader opens the email, sees a wall of bullet points sorted by workstream, and starts scrolling...]]></description>
+    <pubDate>Tue, 01 Dec 2026 14:06:54 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Status Update Cadence: How Often PMs Should Actually Report]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796130450024.html</link>
+    <description><![CDATA[Most PM reporting problems aren't writing problems. They're rhythm problems.
+
+I've watched teams spend six hours a week assembling status updates nobo...]]></description>
+    <pubDate>Tue, 01 Dec 2026 13:07:30 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Standup Meeting Is Now a Loyalty Oath]]></title>
+    <link>https://goreportify.com/article-pages/news-1796130432298.html</link>
+    <description><![CDATA[The standup used to be twelve minutes of mild embarrassment. Now it's a courtroom where you're both defendant and stenographer.
+
+I sat in on one last...]]></description>
+    <pubDate>Tue, 01 Dec 2026 13:07:12 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Status Report Checklist: What to Check Before You Send]]></title>
+    <link>https://goreportify.com/article-pages/blog-status-report-checklist.html</link>
+    <description><![CDATA[A status report checklist is a short list of checks you run on a report before it leaves your outbox. It is not a writing guide and not a template. It is the last pass that catches the small failures ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Project Status Report Outline: What to Include, With Template and Example]]></title>
+    <link>https://goreportify.com/article-pages/blog-project-status-report-outline.html</link>
+    <description><![CDATA[A project status report outline is the fixed skeleton you fill in each reporting period. It is not the report itself and it is not a template with prose already written into it. It is the list of sect]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The Dependency Handoff Note: How PMs Report Cross-Team Blockers Without Becoming the Middleman]]></title>
     <link>https://goreportify.com/article-pages/blog-1796047672869.html</link>
     <description><![CDATA[Priya runs platform engineering. Her team owes the checkout squad an API contract by Thursday. On Tuesday, the checkout PM, Marcus, sends his weekly s...]]></description>
@@ -273,36 +307,6 @@
     <link>https://goreportify.com/article-pages/blog-1795266441567.html</link>
     <description><![CDATA[Most risk reports are written for the wrong moment. They get drafted after the risk has already become an issue, formatted to look thorough, and filed...]]></description>
     <pubDate>Sat, 21 Nov 2026 13:07:21 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Model Card Is Now a Liability Waiver]]></title>
-    <link>https://goreportify.com/article-pages/news-1795266422314.html</link>
-    <description><![CDATA[The model card arrives as a PDF, eleven pages, attached to a vendor email with the subject line "Responsible AI Documentation — Confidential." It is t...]]></description>
-    <pubDate>Sat, 21 Nov 2026 13:07:02 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Pre-Mortem Status Update: How to Report on a Project Before It Fails]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795183674076.html</link>
-    <description><![CDATA[The project is three weeks from launch. Your status report is green. Then the VP of Sales forwards an email from a customer who heard a rumor that the...]]></description>
-    <pubDate>Fri, 20 Nov 2026 14:07:54 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How PM Teams Can Improve Model Outcomes]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795180038123.html</link>
-    <description><![CDATA[Monday, 8:47 a.m. Your inbox holds 61 unread messages, three Slack threads where someone used the word "blocker" in all caps, and a roadmap review at...]]></description>
-    <pubDate>Fri, 20 Nov 2026 13:07:18 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Incident Retrospective Is Now a Confession Booth]]></title>
-    <link>https://goreportify.com/article-pages/news-1795180022437.html</link>
-    <description><![CDATA[The room smells like stale coffee and the particular anxiety of twelve engineers who know they're about to be asked, one by one, what they were thinki...]]></description>
-    <pubDate>Fri, 20 Nov 2026 13:07:02 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[A Practical Playbook for Decision Decisions]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795097273453.html</link>
-    <description><![CDATA[Most risk reports are written after the fact. The project slips, someone asks "what happened," and a PM assembles a tidy document explaining the delay...]]></description>
-    <pubDate>Thu, 19 Nov 2026 14:07:53 GMT</pubDate>
   </item>
 </channel>
 </rss>
