@@ -1,5 +1,81 @@
 [
     {
+        "id": "1796220484166",
+        "type": "blog",
+        "title": "The \"So What\" Test: A PM's Five-Question Filter for Every Status Update",
+        "category": "Deep Insights",
+        "date": "2026-12-02",
+        "author": "Emily Rostova",
+        "excerpt": "A product manager I worked with once sent a weekly update that ran 1,400 words. It covered every workstream, every risk, every meeting. Two days later...",
+        "contentFile": "blog-1796220484166.md"
+    },
+    {
+        "id": "1796216831463",
+        "type": "blog",
+        "title": "The Friday Number: A One-Metric Report That Tells Stakeholders If You're On Track",
+        "category": "Deep Insights",
+        "date": "2026-12-02",
+        "author": "Emily Rostova",
+        "excerpt": "I once watched a VP open a status email, scroll past eleven bullet points, and close it without reading a word. She wasn't lazy. She was busy, and the...",
+        "contentFile": "blog-1796216831463.md"
+    },
+    {
+        "id": "1796216819858",
+        "type": "news",
+        "title": "The Pull Request Is Now a Plea Deal",
+        "category": "Tech Radar",
+        "date": "2026-12-02",
+        "author": "David Sterling",
+        "excerpt": "The pull request was 41 lines. The description was 1,900 words.\n\nIt arrived on a Tuesday, from a contractor three time zones away, and it did one thin...",
+        "contentFile": "news-1796216819858.md"
+    },
+    {
+        "id": "marketing-report-template",
+        "type": "blog",
+        "title": "Marketing Report Template: A Fill-In Format for Weekly and Monthly Reporting",
+        "category": "Deep Insights",
+        "date": "2026-12-02",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A marketing report template is a document with the headings already in place. You fill in the numbers and the interpretation each period, and you leave the structure alone. That restriction is the poi",
+        "contentFile": "marketing-report-template.html",
+        "url": "/article-pages/marketing-report-template.html",
+        "targetKeyword": "marketing report template",
+        "secondaryKeywords": [
+            "marketing report format",
+            "weekly marketing report template",
+            "marketing report sample"
+        ],
+        "internalLinks": [
+            "how-to-write-a-marketing-report",
+            "how-to-write-a-monthly-report",
+            "progress-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-marketing-report",
+        "type": "blog",
+        "title": "How to Write a Marketing Report That People Actually Read",
+        "category": "Deep Insights",
+        "date": "2026-12-02",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A marketing report has one job: show what the campaigns did and what the reader should do next. Most reports miss that job. They open with a wall of channel numbers and stop before the interpretation.",
+        "contentFile": "how-to-write-a-marketing-report.html",
+        "url": "/article-pages/how-to-write-a-marketing-report.html",
+        "targetKeyword": "how to write a marketing report",
+        "secondaryKeywords": [
+            "marketing report example",
+            "marketing report format",
+            "marketing reporting guide"
+        ],
+        "internalLinks": [
+            "how-to-write-a-sales-report",
+            "executive-summary-template",
+            "monthly-performance-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1796134014830",
         "type": "blog",
         "title": "The \"Read This First\" Note: How PMs Front-Load the One Thing Stakeholders Need to Know",
