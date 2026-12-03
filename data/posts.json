@@ -1,5 +1,81 @@
 [
     {
+        "id": "1796306813258",
+        "type": "blog",
+        "title": "AI Summaries Are Making Your Status Reports Worse — Here's the Fix",
+        "category": "Deep Insights",
+        "date": "2026-12-03",
+        "author": "Jessica Tran",
+        "excerpt": "I watched a program manager paste a 40-line Slack thread into ChatGPT, ask for a summary, and send the output to her VP without reading it. The summar...",
+        "contentFile": "blog-1796306813258.md"
+    },
+    {
+        "id": "1796303233472",
+        "type": "blog",
+        "title": "The Escalation Note: How PMs Raise a Problem Without Burning Trust",
+        "category": "Deep Insights",
+        "date": "2026-12-03",
+        "author": "Marcus Webb",
+        "excerpt": "The message sat in my drafts for forty minutes. Subject line: \"Concern about the migration timeline.\" I'd rewritten it five times. The first draft sou...",
+        "contentFile": "blog-1796303233472.md"
+    },
+    {
+        "id": "1796303217796",
+        "type": "news",
+        "title": "The On-Call Rotation Is Now a Debt Collector",
+        "category": "Tech Radar",
+        "date": "2026-12-03",
+        "author": "Michael Chen",
+        "excerpt": "It's 3:47 a.m. and Priya's phone is buzzing on the nightstand. She doesn't need to look. The pager app has a distinct, ugly rattle, and it has been go...",
+        "contentFile": "news-1796303217796.md"
+    },
+    {
+        "id": "research-report-template",
+        "type": "blog",
+        "title": "Research Report Template You Can Copy and Fill In",
+        "category": "Deep Insights",
+        "date": "2026-12-03",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A good research report template does two things at once. It tells you what to write, and it stops you from leaving things out. Without one, every report you produce has a different shape, which means ",
+        "contentFile": "research-report-template.html",
+        "url": "/article-pages/research-report-template.html",
+        "targetKeyword": "research report template",
+        "secondaryKeywords": [
+            "research report format",
+            "research report sample",
+            "research report outline"
+        ],
+        "internalLinks": [
+            "how-to-write-a-research-report",
+            "project-status-report-template",
+            "how-to-write-a-marketing-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-research-report",
+        "type": "blog",
+        "title": "How to Write a Research Report That Answers the Question",
+        "category": "Deep Insights",
+        "date": "2026-12-03",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A research report is not a summary of everything you read. It is an answer to one question, backed by evidence a reader can check. The difference shows up fast. A weak report lists sources in the orde",
+        "contentFile": "how-to-write-a-research-report.html",
+        "url": "/article-pages/how-to-write-a-research-report.html",
+        "targetKeyword": "how to write a research report",
+        "secondaryKeywords": [
+            "research report format",
+            "research report example",
+            "how to structure a research report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-marketing-report",
+            "how-to-write-a-project-status-report",
+            "how-to-make-a-report-in-excel"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1796220484166",
         "type": "blog",
         "title": "The \"So What\" Test: A PM's Five-Question Filter for Every Status Update",

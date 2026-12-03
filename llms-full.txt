@@ -15,6 +15,21 @@
 
 ## All Articles
 
+- [AI Summaries Are Making Your Status Reports Worse — Here's the Fix](https://goreportify.com/article-pages/blog-1796306813258.html)
+  - Type: Deep Insights | Date: 2026-12-03 | Author: Jessica Tran
+  - I watched a program manager paste a 40-line Slack thread into ChatGPT, ask for a summary, and send the output to her VP without reading it. The summar...
+- [The Escalation Note: How PMs Raise a Problem Without Burning Trust](https://goreportify.com/article-pages/blog-1796303233472.html)
+  - Type: Deep Insights | Date: 2026-12-03 | Author: Marcus Webb
+  - The message sat in my drafts for forty minutes. Subject line: "Concern about the migration timeline." I'd rewritten it five times. The first draft sou...
+- [The On-Call Rotation Is Now a Debt Collector](https://goreportify.com/article-pages/news-1796303217796.html)
+  - Type: Tech Radar | Date: 2026-12-03 | Author: Michael Chen
+  - It's 3:47 a.m. and Priya's phone is buzzing on the nightstand. She doesn't need to look. The pager app has a distinct, ugly rattle, and it has been go...
+- [Research Report Template You Can Copy and Fill In](https://goreportify.com/article-pages/blog-research-report-template.html)
+  - Type: Deep Insights | Date: 2026-12-03 | Author: Reportify AI Editorial
+  - A good research report template does two things at once. It tells you what to write, and it stops you from leaving things out. Without one, every report you produce has a different shape, which means 
+- [How to Write a Research Report That Answers the Question](https://goreportify.com/article-pages/blog-how-to-write-a-research-report.html)
+  - Type: Deep Insights | Date: 2026-12-03 | Author: Reportify AI Editorial
+  - A research report is not a summary of everything you read. It is an answer to one question, backed by evidence a reader can check. The difference shows up fast. A weak report lists sources in the orde
 - [The "So What" Test: A PM's Five-Question Filter for Every Status Update](https://goreportify.com/article-pages/blog-1796220484166.html)
   - Type: Deep Insights | Date: 2026-12-02 | Author: Emily Rostova
   - A product manager I worked with once sent a weekly update that ran 1,400 words. It covered every workstream, every risk, every meeting. Two days later...
@@ -3048,4 +3063,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 1001 articles (572 blog + 429 news) + 8 core pages._
+_Total: 1006 articles (576 blog + 430 news) + 8 core pages._

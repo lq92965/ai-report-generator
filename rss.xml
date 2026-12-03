@@ -5,6 +5,36 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[AI Summaries Are Making Your Status Reports Worse — Here's the Fix]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796306813258.html</link>
+    <description><![CDATA[I watched a program manager paste a 40-line Slack thread into ChatGPT, ask for a summary, and send the output to her VP without reading it. The summar...]]></description>
+    <pubDate>Thu, 03 Dec 2026 14:06:53 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Escalation Note: How PMs Raise a Problem Without Burning Trust]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796303233472.html</link>
+    <description><![CDATA[The message sat in my drafts for forty minutes. Subject line: "Concern about the migration timeline." I'd rewritten it five times. The first draft sou...]]></description>
+    <pubDate>Thu, 03 Dec 2026 13:07:13 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The On-Call Rotation Is Now a Debt Collector]]></title>
+    <link>https://goreportify.com/article-pages/news-1796303217796.html</link>
+    <description><![CDATA[It's 3:47 a.m. and Priya's phone is buzzing on the nightstand. She doesn't need to look. The pager app has a distinct, ugly rattle, and it has been go...]]></description>
+    <pubDate>Thu, 03 Dec 2026 13:06:57 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Research Report Template You Can Copy and Fill In]]></title>
+    <link>https://goreportify.com/article-pages/blog-research-report-template.html</link>
+    <description><![CDATA[A good research report template does two things at once. It tells you what to write, and it stops you from leaving things out. Without one, every report you produce has a different shape, which means ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Research Report That Answers the Question]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-research-report.html</link>
+    <description><![CDATA[A research report is not a summary of everything you read. It is an answer to one question, backed by evidence a reader can check. The difference shows up fast. A weak report lists sources in the orde]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The "So What" Test: A PM's Five-Question Filter for Every Status Update]]></title>
     <link>https://goreportify.com/article-pages/blog-1796220484166.html</link>
     <description><![CDATA[A product manager I worked with once sent a weekly update that ran 1,400 words. It covered every workstream, every risk, every meeting. Two days later...]]></description>
@@ -279,36 +309,6 @@ I sat in on one last...]]></description>
     <link>https://goreportify.com/article-pages/blog-quarterly-report-template.html</link>
     <description><![CDATA[A quarterly report template is a fixed set of sections you reuse every three months, so the work goes into the numbers instead of into deciding what to write first. If you are looking for one, you pro]]></description>
     <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Situation Report Template You Can Copy and Fill In]]></title>
-    <link>https://goreportify.com/article-pages/blog-situation-report-template.html</link>
-    <description><![CDATA[A situation report gives a reader what they need to act, in the order they need it. It is the format emergency teams, operations desks, and project leads reach for when conditions are moving faster th]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Status Report That Gets Read]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-status-report.html</link>
-    <description><![CDATA[Learning how to write a status report is mostly a matter of deciding what to leave out. A status report is not a diary of everything you did this week; it is a short note that tells a manager where wo]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The 15-Minute Monday Triage: How PMs Set the Week Before It Sets Them]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795442876866.html</link>
-    <description><![CDATA[Monday, 9:04 a.m. You open your laptop to 47 unread Slack messages, three "quick question" DMs that are not quick, and a calendar that looks like a ga...]]></description>
-    <pubDate>Mon, 23 Nov 2026 14:07:56 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Standing Friday Note: A Lightweight Status Format for Teams That Hate Status Meetings]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795439243674.html</link>
-    <description><![CDATA[Most status reporting fails for a boring reason: it's written for the person asking, not the person reading. The PM writes a paragraph about what they...]]></description>
-    <pubDate>Mon, 23 Nov 2026 13:07:23 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Code Review Is Now a Border Checkpoint]]></title>
-    <link>https://goreportify.com/article-pages/news-1795439227336.html</link>
-    <description><![CDATA[The pull request had been open for nine days. Forty-one files changed. The author had answered every comment, resolved every thread, and the CI was gr...]]></description>
-    <pubDate>Mon, 23 Nov 2026 13:07:07 GMT</pubDate>
   </item>
 </channel>
 </rss>
