@@ -5,6 +5,38 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The "Bad News Budget": How PMs Deliver Problems Stakeholders Can Act On]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796393218294.html</link>
+    <description><![CDATA[Bad news doesn't age well. A slipping deadline told on Monday is a scheduling problem. The same news told on Friday is a trust problem. Every PM knows...]]></description>
+    <pubDate>Fri, 04 Dec 2026 14:06:58 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Pre-Mortem Status Update: How PMs Report on Risks Before They Become Problems]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796389644700.html</link>
+    <description><![CDATA[Most status reports describe what already happened. That's fine for accounting. It's useless for steering.
+
+The update that actually changes outcomes...]]></description>
+    <pubDate>Fri, 04 Dec 2026 13:07:24 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Load Balancer Is Now]]></title>
+    <link>https://goreportify.com/article-pages/news-1796389625909.html</link>
+    <description><![CDATA[The traffic map on the wall at the payments company's war room looked like a district map drawn by someone with a grudge. One availability zone got 61...]]></description>
+    <pubDate>Fri, 04 Dec 2026 13:07:05 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Survey Report Template You Can Fill In Today]]></title>
+    <link>https://goreportify.com/article-pages/blog-survey-report-template.html</link>
+    <description><![CDATA[A good survey report template saves you from the blank page, but only if it forces the right questions. Most free templates are containers: a title, a bar chart, a page of comments. They look finished]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Survey Report That Answers a Real Question]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-survey-report.html</link>
+    <description><![CDATA[A survey report is not a chart dump. It is a written answer to a question, with the responses lined up as evidence. Most reports fail for one simple reason: the person writing them starts with the dat]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[AI Summaries Are Making Your Status Reports Worse — Here's the Fix]]></title>
     <link>https://goreportify.com/article-pages/blog-1796306813258.html</link>
     <description><![CDATA[I watched a program manager paste a 40-line Slack thread into ChatGPT, ask for a summary, and send the output to her VP without reading it. The summar...]]></description>
@@ -278,36 +310,6 @@ I sat in on one last...]]></description>
     <title><![CDATA[How to Write a Progress Report That Shows Real Movement]]></title>
     <link>https://goreportify.com/article-pages/blog-how-to-write-a-progress-report.html</link>
     <description><![CDATA[A progress report answers one question better than any other document at work: are we actually moving, and how do you know? Not "are we busy" and not "did everyone attend the meetings." Just movement ]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Two-Minute Status Audit: A Weekly Check That Catches Stale Reports Before Your Stakeholders Do]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795529215115.html</link>
-    <description><![CDATA[A status report that says "on track" for six weeks straight is not reassuring. It's a warning sign. Either the project is genuinely boring, or nobody...]]></description>
-    <pubDate>Tue, 24 Nov 2026 14:06:55 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Decision Log: How PMs Keep Context When the Team Changes]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795525648500.html</link>
-    <description><![CDATA[Mira joined the payments team in March. By her second week she'd found the architecture doc, the roadmap, and a Slack channel with 40,000 messages. Wh...]]></description>
-    <pubDate>Tue, 24 Nov 2026 13:07:28 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Feature Flag Is Now a Landmine]]></title>
-    <link>https://goreportify.com/article-pages/news-1795525632021.html</link>
-    <description><![CDATA[The flag was called enable_checkout_v2. It had been on for 100 percent of traffic since March. Nobody remembered who owned it. When a junior engineer...]]></description>
-    <pubDate>Tue, 24 Nov 2026 13:07:12 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Run a Quarterly Business Review That Drives Decisions]]></title>
-    <link>https://goreportify.com/article-pages/blog-quarterly-business-review.html</link>
-    <description><![CDATA[A quarterly business review is a working session, not a slide show. Done well, it forces a clear answer to three questions: what did we promise, what actually happened, and what will we do differently]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Quarterly Report Template You Can Fill In Today]]></title>
-    <link>https://goreportify.com/article-pages/blog-quarterly-report-template.html</link>
-    <description><![CDATA[A quarterly report template is a fixed set of sections you reuse every three months, so the work goes into the numbers instead of into deciding what to write first. If you are looking for one, you pro]]></description>
     <pubDate>Invalid Date</pubDate>
   </item>
 </channel>

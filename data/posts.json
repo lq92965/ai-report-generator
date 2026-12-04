@@ -1,5 +1,81 @@
 [
     {
+        "id": "1796393218294",
+        "type": "blog",
+        "title": "The \"Bad News Budget\": How PMs Deliver Problems Stakeholders Can Act On",
+        "category": "Deep Insights",
+        "date": "2026-12-04",
+        "author": "Emily Rostova",
+        "excerpt": "Bad news doesn't age well. A slipping deadline told on Monday is a scheduling problem. The same news told on Friday is a trust problem. Every PM knows...",
+        "contentFile": "blog-1796393218294.md"
+    },
+    {
+        "id": "1796389644700",
+        "type": "blog",
+        "title": "The Pre-Mortem Status Update: How PMs Report on Risks Before They Become Problems",
+        "category": "Deep Insights",
+        "date": "2026-12-04",
+        "author": "Alex Mercer",
+        "excerpt": "Most status reports describe what already happened. That's fine for accounting. It's useless for steering.\n\nThe update that actually changes outcomes...",
+        "contentFile": "blog-1796389644700.md"
+    },
+    {
+        "id": "1796389625909",
+        "type": "news",
+        "title": "The Load Balancer Is Now",
+        "category": "Tech Radar",
+        "date": "2026-12-04",
+        "author": "Olivia Thorne",
+        "excerpt": "The traffic map on the wall at the payments company's war room looked like a district map drawn by someone with a grudge. One availability zone got 61...",
+        "contentFile": "news-1796389625909.md"
+    },
+    {
+        "id": "survey-report-template",
+        "type": "blog",
+        "title": "Survey Report Template You Can Fill In Today",
+        "category": "Deep Insights",
+        "date": "2026-12-04",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A good survey report template saves you from the blank page, but only if it forces the right questions. Most free templates are containers: a title, a bar chart, a page of comments. They look finished",
+        "contentFile": "survey-report-template.html",
+        "url": "/article-pages/survey-report-template.html",
+        "targetKeyword": "survey report template",
+        "secondaryKeywords": [
+            "survey report format",
+            "survey results template",
+            "survey summary template"
+        ],
+        "internalLinks": [
+            "how-to-write-a-survey-report",
+            "research-report-template",
+            "how-to-write-a-project-status-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-survey-report",
+        "type": "blog",
+        "title": "How to Write a Survey Report That Answers a Real Question",
+        "category": "Deep Insights",
+        "date": "2026-12-04",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A survey report is not a chart dump. It is a written answer to a question, with the responses lined up as evidence. Most reports fail for one simple reason: the person writing them starts with the dat",
+        "contentFile": "how-to-write-a-survey-report.html",
+        "url": "/article-pages/how-to-write-a-survey-report.html",
+        "targetKeyword": "how to write a survey report",
+        "secondaryKeywords": [
+            "survey report format",
+            "survey report example",
+            "how to present survey results"
+        ],
+        "internalLinks": [
+            "how-to-write-a-research-report",
+            "research-report-template",
+            "how-to-write-a-marketing-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1796306813258",
         "type": "blog",
         "title": "AI Summaries Are Making Your Status Reports Worse — Here's the Fix",

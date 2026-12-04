@@ -15,6 +15,23 @@
 
 ## All Articles
 
+- [The "Bad News Budget": How PMs Deliver Problems Stakeholders Can Act On](https://goreportify.com/article-pages/blog-1796393218294.html)
+  - Type: Deep Insights | Date: 2026-12-04 | Author: Emily Rostova
+  - Bad news doesn't age well. A slipping deadline told on Monday is a scheduling problem. The same news told on Friday is a trust problem. Every PM knows...
+- [The Pre-Mortem Status Update: How PMs Report on Risks Before They Become Problems](https://goreportify.com/article-pages/blog-1796389644700.html)
+  - Type: Deep Insights | Date: 2026-12-04 | Author: Alex Mercer
+  - Most status reports describe what already happened. That's fine for accounting. It's useless for steering.
+
+The update that actually changes outcomes...
+- [The Load Balancer Is Now](https://goreportify.com/article-pages/news-1796389625909.html)
+  - Type: Tech Radar | Date: 2026-12-04 | Author: Olivia Thorne
+  - The traffic map on the wall at the payments company's war room looked like a district map drawn by someone with a grudge. One availability zone got 61...
+- [Survey Report Template You Can Fill In Today](https://goreportify.com/article-pages/blog-survey-report-template.html)
+  - Type: Deep Insights | Date: 2026-12-04 | Author: Reportify AI Editorial
+  - A good survey report template saves you from the blank page, but only if it forces the right questions. Most free templates are containers: a title, a bar chart, a page of comments. They look finished
+- [How to Write a Survey Report That Answers a Real Question](https://goreportify.com/article-pages/blog-how-to-write-a-survey-report.html)
+  - Type: Deep Insights | Date: 2026-12-04 | Author: Reportify AI Editorial
+  - A survey report is not a chart dump. It is a written answer to a question, with the responses lined up as evidence. Most reports fail for one simple reason: the person writing them starts with the dat
 - [AI Summaries Are Making Your Status Reports Worse — Here's the Fix](https://goreportify.com/article-pages/blog-1796306813258.html)
   - Type: Deep Insights | Date: 2026-12-03 | Author: Jessica Tran
   - I watched a program manager paste a 40-line Slack thread into ChatGPT, ask for a summary, and send the output to her VP without reading it. The summar...
@@ -3063,4 +3080,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 1006 articles (576 blog + 430 news) + 8 core pages._
+_Total: 1011 articles (580 blog + 431 news) + 8 core pages._
