@@ -15,6 +15,15 @@
 
 ## All Articles
 
+- [The Rolling Status Doc: A PM Format That Stops Rewriting the Same Update Every Week](https://goreportify.com/article-pages/blog-1796479616980.html)
+  - Type: Deep Insights | Date: 2026-12-05 | Author: Olivia Thorne
+  - Most status reports die of repetition. You open last week's doc, change three dates, swap a red square for a yellow one, and hit send. Nobody reads it...
+- [The 20-Minute Monthly Close: How PMs Report on the Month Without Losing a Day to It](https://goreportify.com/article-pages/blog-1796476031665.html)
+  - Type: Deep Insights | Date: 2026-12-05 | Author: Jessica Tran
+  - The last Thursday of every month, a PM I know blocks three hours on her calendar. Officially it's "monthly reporting." Unofficially it's a scavenger h...
+- [The Feature Store Is Now a Pawn Shop](https://goreportify.com/article-pages/news-1796476015720.html)
+  - Type: Tech Radar | Date: 2026-12-05 | Author: David Sterling
+  - The fraud team at a mid-sized payments company spent four months building a "real-time risk feature pipeline." By the time it shipped, the model it fe...
 - [The "Bad News Budget": How PMs Deliver Problems Stakeholders Can Act On](https://goreportify.com/article-pages/blog-1796393218294.html)
   - Type: Deep Insights | Date: 2026-12-04 | Author: Emily Rostova
   - Bad news doesn't age well. A slipping deadline told on Monday is a scheduling problem. The same news told on Friday is a trust problem. Every PM knows...
@@ -3080,4 +3089,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 1011 articles (580 blog + 431 news) + 8 core pages._
+_Total: 1014 articles (582 blog + 432 news) + 8 core pages._

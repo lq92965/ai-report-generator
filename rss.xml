@@ -5,6 +5,24 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The Rolling Status Doc: A PM Format That Stops Rewriting the Same Update Every Week]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796479616980.html</link>
+    <description><![CDATA[Most status reports die of repetition. You open last week's doc, change three dates, swap a red square for a yellow one, and hit send. Nobody reads it...]]></description>
+    <pubDate>Sat, 05 Dec 2026 14:06:56 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The 20-Minute Monthly Close: How PMs Report on the Month Without Losing a Day to It]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796476031665.html</link>
+    <description><![CDATA[The last Thursday of every month, a PM I know blocks three hours on her calendar. Officially it's "monthly reporting." Unofficially it's a scavenger h...]]></description>
+    <pubDate>Sat, 05 Dec 2026 13:07:11 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Feature Store Is Now a Pawn Shop]]></title>
+    <link>https://goreportify.com/article-pages/news-1796476015720.html</link>
+    <description><![CDATA[The fraud team at a mid-sized payments company spent four months building a "real-time risk feature pipeline." By the time it shipped, the model it fe...]]></description>
+    <pubDate>Sat, 05 Dec 2026 13:06:55 GMT</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The "Bad News Budget": How PMs Deliver Problems Stakeholders Can Act On]]></title>
     <link>https://goreportify.com/article-pages/blog-1796393218294.html</link>
     <description><![CDATA[Bad news doesn't age well. A slipping deadline told on Monday is a scheduling problem. The same news told on Friday is a trust problem. Every PM knows...]]></description>
@@ -293,24 +311,6 @@ I sat in on one last...]]></description>
     <link>https://goreportify.com/article-pages/blog-1795612039263.html</link>
     <description><![CDATA[Most project problems don't announce themselves. They sit in a Slack thread nobody replied to, a Jira ticket that's been "in progress" for eleven days...]]></description>
     <pubDate>Wed, 25 Nov 2026 13:07:19 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Container Registry Is Now a Landlord]]></title>
-    <link>https://goreportify.com/article-pages/news-1795612024676.html</link>
-    <description><![CDATA[The first thing you notice on the dashboard is the pull counter. It ticks up in the thousands per minute, a number that once felt like a health metric...]]></description>
-    <pubDate>Wed, 25 Nov 2026 13:07:04 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Status Report vs Progress Report: The Difference That Matters]]></title>
-    <link>https://goreportify.com/article-pages/blog-status-report-vs-progress-report.html</link>
-    <description><![CDATA[People use "status report" and "progress report" as if the two words were interchangeable. They are not, and mixing them up is why so many updates land with a thud. A status report tells you where thi]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Progress Report That Shows Real Movement]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-progress-report.html</link>
-    <description><![CDATA[A progress report answers one question better than any other document at work: are we actually moving, and how do you know? Not "are we busy" and not "did everyone attend the meetings." Just movement ]]></description>
-    <pubDate>Invalid Date</pubDate>
   </item>
 </channel>
 </rss>

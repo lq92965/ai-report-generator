@@ -1,5 +1,35 @@
 [
     {
+        "id": "1796479616980",
+        "type": "blog",
+        "title": "The Rolling Status Doc: A PM Format That Stops Rewriting the Same Update Every Week",
+        "category": "Deep Insights",
+        "date": "2026-12-05",
+        "author": "Olivia Thorne",
+        "excerpt": "Most status reports die of repetition. You open last week's doc, change three dates, swap a red square for a yellow one, and hit send. Nobody reads it...",
+        "contentFile": "blog-1796479616980.md"
+    },
+    {
+        "id": "1796476031665",
+        "type": "blog",
+        "title": "The 20-Minute Monthly Close: How PMs Report on the Month Without Losing a Day to It",
+        "category": "Deep Insights",
+        "date": "2026-12-05",
+        "author": "Jessica Tran",
+        "excerpt": "The last Thursday of every month, a PM I know blocks three hours on her calendar. Officially it's \"monthly reporting.\" Unofficially it's a scavenger h...",
+        "contentFile": "blog-1796476031665.md"
+    },
+    {
+        "id": "1796476015720",
+        "type": "news",
+        "title": "The Feature Store Is Now a Pawn Shop",
+        "category": "Tech Radar",
+        "date": "2026-12-05",
+        "author": "David Sterling",
+        "excerpt": "The fraud team at a mid-sized payments company spent four months building a \"real-time risk feature pipeline.\" By the time it shipped, the model it fe...",
+        "contentFile": "news-1796476015720.md"
+    },
+    {
         "id": "1796393218294",
         "type": "blog",
         "title": "The \"Bad News Budget\": How PMs Deliver Problems Stakeholders Can Act On",

@@ -1,20 +1,20 @@
 [
   {
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "pubDate": "Fri, 04 Dec 2026 13:35:38 +0000",
-    "snippet": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\nComments URL: https://news.ycombinator.com/item?id=50760520\nPoints: 10\n# Comments: 0"
+    "title": "Why not rewrite ESLint in Rust?",
+    "link": "https://github.com/eslint/eslint/discussions/21626",
+    "pubDate": "Sat, 05 Dec 2026 13:19:55 +0000",
+    "snippet": "Article URL: https://github.com/eslint/eslint/discussions/21626\nComments URL: https://news.ycombinator.com/item?id=50773224\nPoints: 30\n# Comments: 20"
   },
   {
-    "title": "Why Aren't We Working Less?",
-    "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-    "pubDate": "Fri, 04 Dec 2026 13:21:58 +0000",
-    "snippet": "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/\nComments URL: https://news.ycombinator.com/item?id=50760374\nPoints: 42\n# Comments: 16"
+    "title": "EmuStudio 0.50 – write and debug code on vintage computers",
+    "link": "https://www.emustudio.net/",
+    "pubDate": "Sat, 05 Dec 2026 13:07:21 +0000",
+    "snippet": "Article URL: https://www.emustudio.net/\nComments URL: https://news.ycombinator.com/item?id=50773113\nPoints: 6\n# Comments: 0"
   },
   {
-    "title": "Got PQC?",
-    "link": "https://www.gotpqc.com",
-    "pubDate": "Fri, 04 Dec 2026 11:50:20 +0000",
-    "snippet": "Article URL: https://www.gotpqc.com\nComments URL: https://news.ycombinator.com/item?id=50759568\nPoints: 25\n# Comments: 8"
+    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "link": "https://github.com/microtun/microtun-boot",
+    "pubDate": "Sat, 05 Dec 2026 12:50:49 +0000",
+    "snippet": "Article URL: https://github.com/microtun/microtun-boot\nComments URL: https://news.ycombinator.com/item?id=50772972\nPoints: 3\n# Comments: 0"
   }
 ]
