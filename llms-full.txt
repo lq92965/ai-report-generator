@@ -15,6 +15,21 @@
 
 ## All Articles
 
+- [The "Two-Minute Pre-Read": How PMs Turn a Status Meeting Into a Decision Meeting](https://goreportify.com/article-pages/blog-1796566070597.html)
+  - Type: Deep Insights | Date: 2026-12-06 | Author: David Sterling
+  - The meeting starts. Someone shares their screen. The PM reads the status doc aloud, slide by slide, while eight people check Slack. Twelve minutes in,...
+- [The "Three-Line Update": A PM Format for Stakeholders Who Read on Their Phone](https://goreportify.com/article-pages/blog-1796562462032.html)
+  - Type: Deep Insights | Date: 2026-12-06 | Author: Olivia Thorne
+  - Marta sends her weekly update at 4:40 on Thursday. By 4:41 her VP has replied with one word: "Good." By Friday morning the CFO has asked a follow-up q...
+- [The Vector Database Is Now a Mining Claim](https://goreportify.com/article-pages/news-1796562448470.html)
+  - Type: Tech Radar | Date: 2026-12-06 | Author: Marcus Webb
+  - The pitch deck slide was three words long: "Own the embeddings." Behind it, a seed-stage founder in a rented WeWork conference room explained that his...
+- [Risk Report Template You Can Use Right Now](https://goreportify.com/article-pages/blog-risk-report-template.html)
+  - Type: Deep Insights | Date: 2026-12-05 | Author: Reportify AI Editorial
+  - A risk report template earns its keep by removing decisions from the writing process. When the headings are fixed, you stop asking what to include and start asking what is true. That shift matters bec
+- [How to Write a Risk Report That People Actually Act On](https://goreportify.com/article-pages/blog-how-to-write-a-risk-report.html)
+  - Type: Deep Insights | Date: 2026-12-05 | Author: Reportify AI Editorial
+  - A risk report is a decision tool, not a compliance exercise. Done well, it tells a manager which problems are worth spending money on this month and who owns each one. Done badly, it is a long list of
 - [The Rolling Status Doc: A PM Format That Stops Rewriting the Same Update Every Week](https://goreportify.com/article-pages/blog-1796479616980.html)
   - Type: Deep Insights | Date: 2026-12-05 | Author: Olivia Thorne
   - Most status reports die of repetition. You open last week's doc, change three dates, swap a red square for a yellow one, and hit send. Nobody reads it...
@@ -3089,4 +3104,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 1014 articles (582 blog + 432 news) + 8 core pages._
+_Total: 1019 articles (586 blog + 433 news) + 8 core pages._

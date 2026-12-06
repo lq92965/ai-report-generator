@@ -1,5 +1,81 @@
 [
     {
+        "id": "1796566070597",
+        "type": "blog",
+        "title": "The \"Two-Minute Pre-Read\": How PMs Turn a Status Meeting Into a Decision Meeting",
+        "category": "Deep Insights",
+        "date": "2026-12-06",
+        "author": "David Sterling",
+        "excerpt": "The meeting starts. Someone shares their screen. The PM reads the status doc aloud, slide by slide, while eight people check Slack. Twelve minutes in,...",
+        "contentFile": "blog-1796566070597.md"
+    },
+    {
+        "id": "1796562462032",
+        "type": "blog",
+        "title": "The \"Three-Line Update\": A PM Format for Stakeholders Who Read on Their Phone",
+        "category": "Deep Insights",
+        "date": "2026-12-06",
+        "author": "Olivia Thorne",
+        "excerpt": "Marta sends her weekly update at 4:40 on Thursday. By 4:41 her VP has replied with one word: \"Good.\" By Friday morning the CFO has asked a follow-up q...",
+        "contentFile": "blog-1796562462032.md"
+    },
+    {
+        "id": "1796562448470",
+        "type": "news",
+        "title": "The Vector Database Is Now a Mining Claim",
+        "category": "Tech Radar",
+        "date": "2026-12-06",
+        "author": "Marcus Webb",
+        "excerpt": "The pitch deck slide was three words long: \"Own the embeddings.\" Behind it, a seed-stage founder in a rented WeWork conference room explained that his...",
+        "contentFile": "news-1796562448470.md"
+    },
+    {
+        "id": "risk-report-template",
+        "type": "blog",
+        "title": "Risk Report Template You Can Use Right Now",
+        "category": "Deep Insights",
+        "date": "2026-12-05",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A risk report template earns its keep by removing decisions from the writing process. When the headings are fixed, you stop asking what to include and start asking what is true. That shift matters bec",
+        "contentFile": "risk-report-template.html",
+        "url": "/article-pages/risk-report-template.html",
+        "targetKeyword": "risk report template",
+        "secondaryKeywords": [
+            "risk assessment template",
+            "risk register template",
+            "risk report format"
+        ],
+        "internalLinks": [
+            "report-writing-format",
+            "project-status-report-template",
+            "how-to-write-a-research-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-risk-report",
+        "type": "blog",
+        "title": "How to Write a Risk Report That People Actually Act On",
+        "category": "Deep Insights",
+        "date": "2026-12-05",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A risk report is a decision tool, not a compliance exercise. Done well, it tells a manager which problems are worth spending money on this month and who owns each one. Done badly, it is a long list of",
+        "contentFile": "how-to-write-a-risk-report.html",
+        "url": "/article-pages/how-to-write-a-risk-report.html",
+        "targetKeyword": "how to write a risk report",
+        "secondaryKeywords": [
+            "risk report format",
+            "risk management report example",
+            "how to write a risk assessment report"
+        ],
+        "internalLinks": [
+            "how-to-write-an-incident-report",
+            "how-to-write-a-project-status-report",
+            "how-to-write-a-financial-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1796479616980",
         "type": "blog",
         "title": "The Rolling Status Doc: A PM Format That Stops Rewriting the Same Update Every Week",

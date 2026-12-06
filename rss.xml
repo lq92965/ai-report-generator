@@ -5,6 +5,36 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The "Two-Minute Pre-Read": How PMs Turn a Status Meeting Into a Decision Meeting]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796566070597.html</link>
+    <description><![CDATA[The meeting starts. Someone shares their screen. The PM reads the status doc aloud, slide by slide, while eight people check Slack. Twelve minutes in,...]]></description>
+    <pubDate>Sun, 06 Dec 2026 14:07:50 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The "Three-Line Update": A PM Format for Stakeholders Who Read on Their Phone]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796562462032.html</link>
+    <description><![CDATA[Marta sends her weekly update at 4:40 on Thursday. By 4:41 her VP has replied with one word: "Good." By Friday morning the CFO has asked a follow-up q...]]></description>
+    <pubDate>Sun, 06 Dec 2026 13:07:42 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Vector Database Is Now a Mining Claim]]></title>
+    <link>https://goreportify.com/article-pages/news-1796562448470.html</link>
+    <description><![CDATA[The pitch deck slide was three words long: "Own the embeddings." Behind it, a seed-stage founder in a rented WeWork conference room explained that his...]]></description>
+    <pubDate>Sun, 06 Dec 2026 13:07:28 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Risk Report Template You Can Use Right Now]]></title>
+    <link>https://goreportify.com/article-pages/blog-risk-report-template.html</link>
+    <description><![CDATA[A risk report template earns its keep by removing decisions from the writing process. When the headings are fixed, you stop asking what to include and start asking what is true. That shift matters bec]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Risk Report That People Actually Act On]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-risk-report.html</link>
+    <description><![CDATA[A risk report is a decision tool, not a compliance exercise. Done well, it tells a manager which problems are worth spending money on this month and who owns each one. Done badly, it is a long list of]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The Rolling Status Doc: A PM Format That Stops Rewriting the Same Update Every Week]]></title>
     <link>https://goreportify.com/article-pages/blog-1796479616980.html</link>
     <description><![CDATA[Most status reports die of repetition. You open last week's doc, change three dates, swap a red square for a yellow one, and hit send. Nobody reads it...]]></description>
@@ -281,36 +311,6 @@ I sat in on one last...]]></description>
     <link>https://goreportify.com/article-pages/blog-1795698469405.html</link>
     <description><![CDATA[Most status reports fail the same way: they describe everything and flag nothing. Forty lines of green checkmarks, a paragraph about a vendor call, an...]]></description>
     <pubDate>Thu, 26 Nov 2026 13:07:49 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Sandbox Is Now a Company Store]]></title>
-    <link>https://goreportify.com/article-pages/news-1795698449930.html</link>
-    <description><![CDATA[The demo took ninety seconds. A procurement manager in Ohio uploaded a scanned invoice, watched an agent extract line items, cross-check them against...]]></description>
-    <pubDate>Thu, 26 Nov 2026 13:07:29 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Project Health Report Template: See Trouble Before It Costs You]]></title>
-    <link>https://goreportify.com/article-pages/blog-project-health-report-template.html</link>
-    <description><![CDATA[A project health report answers a different question from a status update. A status update says what happened this week. A health report says whether the project is still likely to succeed, and it doe]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Quarterly Report Example: A Filled-In Sample You Can Copy]]></title>
-    <link>https://goreportify.com/article-pages/blog-quarterly-report-example.html</link>
-    <description><![CDATA[A quarterly report example helps in a way that instructions never quite do. You can read a dozen explanations of what a quarterly report should contain and still freeze when it is your turn to write o]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Stakeholder Map: How PMs Decide Who Gets Which Update (and Who Doesn't)]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795615614100.html</link>
-    <description><![CDATA[Three weeks into a platform migration, Dana sent the same 600-word status update to 34 people. The VP of Engineering replied in four minutes: "Too lon...]]></description>
-    <pubDate>Wed, 25 Nov 2026 14:06:54 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Five-Minute Project Health Check: A PM's Weekly Scan Before the Status Meeting]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795612039263.html</link>
-    <description><![CDATA[Most project problems don't announce themselves. They sit in a Slack thread nobody replied to, a Jira ticket that's been "in progress" for eleven days...]]></description>
-    <pubDate>Wed, 25 Nov 2026 13:07:19 GMT</pubDate>
   </item>
 </channel>
 </rss>
