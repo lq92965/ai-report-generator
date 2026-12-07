@@ -5,6 +5,60 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[A Practical Playbook for Reader Decisions 12/7-1]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796652421783.html</link>
+    <description><![CDATA[The week is half over. Nothing has shipped. Two things are stuck in review, one vendor hasn't replied, and your main deliverable is 60% done and has b...]]></description>
+    <pubDate>Mon, 07 Dec 2026 14:07:01 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Decision Log: How PMs Record What Was Decided and Why It Keeps Getting Undone]]></title>
+    <link>https://goreportify.com/article-pages/blog-1796648890771.html</link>
+    <description><![CDATA[Three weeks after the architecture review, someone reopens the same debate. The room is different — a new engineer, a stakeholder who missed the first...]]></description>
+    <pubDate>Mon, 07 Dec 2026 13:08:10 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Security Questionnaire Is Now a Confession]]></title>
+    <link>https://goreportify.com/article-pages/news-1796648873855.html</link>
+    <description><![CDATA[The vendor security review arrives as a spreadsheet. Eighty-seven tabs, or four hundred rows if it's the CAIQ. Someone in procurement has given you ni...]]></description>
+    <pubDate>Mon, 07 Dec 2026 13:07:53 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Team Report Template You Can Fill In This Afternoon]]></title>
+    <link>https://goreportify.com/article-pages/blog-team-report-template.html</link>
+    <description><![CDATA[A good template removes the blank-page problem. Instead of deciding what a team report should contain every month, you open the same file, replace the brackets, and spend your time on the part that ma]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Team Report That Gives Managers a Clear Picture]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-team-report.html</link>
+    <description><![CDATA[A team report answers a question that no other routine document handles well: what is this group of people actually capable of right now? A project status report tracks one piece of work. A weekly upd]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Budget Report Template You Can Copy and Fill In]]></title>
+    <link>https://goreportify.com/article-pages/blog-budget-report-template.html</link>
+    <description><![CDATA[A budget report template saves the two things that are always short at reporting time: time and consistency. The headings are decided already, so you spend your effort checking numbers rather than arg]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Budget Report That Explains Every Variance]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-budget-report.html</link>
+    <description><![CDATA[A budget report is not a list of receipts. It is a comparison between what you planned to spend and what actually happened, with the reasons for the difference written down while they are still fresh.]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Project Report Template You Can Copy and Fill In]]></title>
+    <link>https://goreportify.com/article-pages/blog-project-report-template.html</link>
+    <description><![CDATA[A good project report template saves you from deciding what to include each time. The headings are already there, so your job is to supply facts rather than invent structure. That matters most at the ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Project Report That Shows the Whole Picture]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-report.html</link>
+    <description><![CDATA[A project report and a project status report are not the same document. A status report is a snapshot: where things stand this week. A project report is the wider record: why the work started, what wa]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The "Two-Minute Pre-Read": How PMs Turn a Status Meeting Into a Decision Meeting]]></title>
     <link>https://goreportify.com/article-pages/blog-1796566070597.html</link>
     <description><![CDATA[The meeting starts. Someone shares their screen. The PM reads the status doc aloud, slide by slide, while eight people check Slack. Twelve minutes in,...]]></description>
@@ -257,60 +311,6 @@ I sat in on one last...]]></description>
     <link>https://goreportify.com/article-pages/blog-1795874818537.html</link>
     <description><![CDATA[I sent a status update last March that took forty minutes to write. Two charts, a risk table, a paragraph on the vendor delay. Fourteen people were on...]]></description>
     <pubDate>Sat, 28 Nov 2026 14:06:58 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Two-Column Status Email: What Changed, What's Next]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795871259707.html</link>
-    <description><![CDATA[Most status emails die from completeness. Twenty bullets, four tables, a paragraph about a risk you mentioned three weeks ago. The reader skims, misse...]]></description>
-    <pubDate>Sat, 28 Nov 2026 13:07:39 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Design System Is Now a Loyalty Test]]></title>
-    <link>https://goreportify.com/article-pages/news-1795871248189.html</link>
-    <description><![CDATA[Figma’s component library for a mid-sized fintech has 1,400 published components. Exactly 61 are used in production. The rest exist because someone, a...]]></description>
-    <pubDate>Sat, 28 Nov 2026 13:07:28 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Silent Blocker Log: How PMs Track What's Actually Slowing the Team Down]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795788425847.html</link>
-    <description><![CDATA[Every team has a version of the same conversation. It happens on a Thursday, usually after a sprint review that felt fine. Someone mentions, offhand,...]]></description>
-    <pubDate>Fri, 27 Nov 2026 14:07:05 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Async Standup That Doesn't Rot: A Format PMs Can Run Without a Meeting]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795784845602.html</link>
-    <description><![CDATA[The standup channel dies around week three. Day one, everyone posts. Day five, two people post and three react with 👍. Week three, it's a ghost town...]]></description>
-    <pubDate>Fri, 27 Nov 2026 13:07:25 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Backup Is Now a Betrayal]]></title>
-    <link>https://goreportify.com/article-pages/news-1795784825167.html</link>
-    <description><![CDATA[The first thing Priya noticed was the silence. Not the absence of noise—the office at 2 a.m. has its own hum, the HVAC, the distant elevator—but the a...]]></description>
-    <pubDate>Fri, 27 Nov 2026 13:07:05 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Weekly Progress Report: How to Write One That Gets Read]]></title>
-    <link>https://goreportify.com/article-pages/blog-weekly-progress-report.html</link>
-    <description><![CDATA[A weekly progress report has one job: show what actually moved in the last seven days. Done well, it takes five minutes to write and thirty seconds to read. Done badly, it becomes a long list of chore]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Status Report Examples: Three Samples You Can Copy]]></title>
-    <link>https://goreportify.com/article-pages/blog-status-report-examples.html</link>
-    <description><![CDATA[A good status report answers a handful of questions in the first ten seconds: what changed, where things stand, and what needs a decision. Most people who search for status report examples are not loo]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The AI Meeting Notes Trap: Why Transcripts Aren't Decisions]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795702018422.html</link>
-    <description><![CDATA[Your AI notetaker joined the sprint review, produced 2,400 words of transcript, and extracted eleven "action items." Three of them contradict each oth...]]></description>
-    <pubDate>Thu, 26 Nov 2026 14:06:58 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Exception Report: How PMs Surface Problems Without Writing a Novel]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795698469405.html</link>
-    <description><![CDATA[Most status reports fail the same way: they describe everything and flag nothing. Forty lines of green checkmarks, a paragraph about a vendor call, an...]]></description>
-    <pubDate>Thu, 26 Nov 2026 13:07:49 GMT</pubDate>
   </item>
 </channel>
 </rss>

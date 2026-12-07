@@ -15,6 +15,33 @@
 
 ## All Articles
 
+- [A Practical Playbook for Reader Decisions 12/7-1](https://goreportify.com/article-pages/blog-1796652421783.html)
+  - Type: Deep Insights | Date: 2026-12-07 | Author: David Sterling
+  - The week is half over. Nothing has shipped. Two things are stuck in review, one vendor hasn't replied, and your main deliverable is 60% done and has b...
+- [The Decision Log: How PMs Record What Was Decided and Why It Keeps Getting Undone](https://goreportify.com/article-pages/blog-1796648890771.html)
+  - Type: Deep Insights | Date: 2026-12-07 | Author: Marcus Webb
+  - Three weeks after the architecture review, someone reopens the same debate. The room is different — a new engineer, a stakeholder who missed the first...
+- [The Security Questionnaire Is Now a Confession](https://goreportify.com/article-pages/news-1796648873855.html)
+  - Type: Tech Radar | Date: 2026-12-07 | Author: Sarah Jenkins
+  - The vendor security review arrives as a spreadsheet. Eighty-seven tabs, or four hundred rows if it's the CAIQ. Someone in procurement has given you ni...
+- [Team Report Template You Can Fill In This Afternoon](https://goreportify.com/article-pages/blog-team-report-template.html)
+  - Type: Deep Insights | Date: 2026-12-07 | Author: Reportify AI Editorial
+  - A good template removes the blank-page problem. Instead of deciding what a team report should contain every month, you open the same file, replace the brackets, and spend your time on the part that ma
+- [How to Write a Team Report That Gives Managers a Clear Picture](https://goreportify.com/article-pages/blog-how-to-write-a-team-report.html)
+  - Type: Deep Insights | Date: 2026-12-07 | Author: Reportify AI Editorial
+  - A team report answers a question that no other routine document handles well: what is this group of people actually capable of right now? A project status report tracks one piece of work. A weekly upd
+- [Budget Report Template You Can Copy and Fill In](https://goreportify.com/article-pages/blog-budget-report-template.html)
+  - Type: Deep Insights | Date: 2026-12-07 | Author: Reportify AI Editorial
+  - A budget report template saves the two things that are always short at reporting time: time and consistency. The headings are decided already, so you spend your effort checking numbers rather than arg
+- [How to Write a Budget Report That Explains Every Variance](https://goreportify.com/article-pages/blog-how-to-write-a-budget-report.html)
+  - Type: Deep Insights | Date: 2026-12-07 | Author: Reportify AI Editorial
+  - A budget report is not a list of receipts. It is a comparison between what you planned to spend and what actually happened, with the reasons for the difference written down while they are still fresh.
+- [Project Report Template You Can Copy and Fill In](https://goreportify.com/article-pages/blog-project-report-template.html)
+  - Type: Deep Insights | Date: 2026-12-07 | Author: Reportify AI Editorial
+  - A good project report template saves you from deciding what to include each time. The headings are already there, so your job is to supply facts rather than invent structure. That matters most at the 
+- [How to Write a Project Report That Shows the Whole Picture](https://goreportify.com/article-pages/blog-how-to-write-a-project-report.html)
+  - Type: Deep Insights | Date: 2026-12-07 | Author: Reportify AI Editorial
+  - A project report and a project status report are not the same document. A status report is a snapshot: where things stand this week. A project report is the wider record: why the work started, what wa
 - [The "Two-Minute Pre-Read": How PMs Turn a Status Meeting Into a Decision Meeting](https://goreportify.com/article-pages/blog-1796566070597.html)
   - Type: Deep Insights | Date: 2026-12-06 | Author: David Sterling
   - The meeting starts. Someone shares their screen. The PM reads the status doc aloud, slide by slide, while eight people check Slack. Twelve minutes in,...
@@ -3104,4 +3131,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 1019 articles (586 blog + 433 news) + 8 core pages._
+_Total: 1028 articles (594 blog + 434 news) + 8 core pages._

@@ -1,5 +1,173 @@
 [
     {
+        "id": "1796652421783",
+        "type": "blog",
+        "title": "A Practical Playbook for Reader Decisions 12/7-1",
+        "category": "Deep Insights",
+        "date": "2026-12-07",
+        "author": "David Sterling",
+        "excerpt": "The week is half over. Nothing has shipped. Two things are stuck in review, one vendor hasn't replied, and your main deliverable is 60% done and has b...",
+        "contentFile": "blog-1796652421783.md"
+    },
+    {
+        "id": "1796648890771",
+        "type": "blog",
+        "title": "The Decision Log: How PMs Record What Was Decided and Why It Keeps Getting Undone",
+        "category": "Deep Insights",
+        "date": "2026-12-07",
+        "author": "Marcus Webb",
+        "excerpt": "Three weeks after the architecture review, someone reopens the same debate. The room is different — a new engineer, a stakeholder who missed the first...",
+        "contentFile": "blog-1796648890771.md"
+    },
+    {
+        "id": "1796648873855",
+        "type": "news",
+        "title": "The Security Questionnaire Is Now a Confession",
+        "category": "Tech Radar",
+        "date": "2026-12-07",
+        "author": "Sarah Jenkins",
+        "excerpt": "The vendor security review arrives as a spreadsheet. Eighty-seven tabs, or four hundred rows if it's the CAIQ. Someone in procurement has given you ni...",
+        "contentFile": "news-1796648873855.md"
+    },
+    {
+        "id": "team-report-template",
+        "type": "blog",
+        "title": "Team Report Template You Can Fill In This Afternoon",
+        "category": "Deep Insights",
+        "date": "2026-12-07",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A good template removes the blank-page problem. Instead of deciding what a team report should contain every month, you open the same file, replace the brackets, and spend your time on the part that ma",
+        "contentFile": "team-report-template.html",
+        "url": "/article-pages/team-report-template.html",
+        "targetKeyword": "team report template",
+        "secondaryKeywords": [
+            "team status report template",
+            "team performance report template",
+            "team report format"
+        ],
+        "internalLinks": [
+            "how-to-write-a-daily-report",
+            "monthly-performance-report",
+            "annual-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-team-report",
+        "type": "blog",
+        "title": "How to Write a Team Report That Gives Managers a Clear Picture",
+        "category": "Deep Insights",
+        "date": "2026-12-07",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A team report answers a question that no other routine document handles well: what is this group of people actually capable of right now? A project status report tracks one piece of work. A weekly upd",
+        "contentFile": "how-to-write-a-team-report.html",
+        "url": "/article-pages/how-to-write-a-team-report.html",
+        "targetKeyword": "how to write a team report",
+        "secondaryKeywords": [
+            "team report format",
+            "team report example",
+            "team status report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "progress-report-template",
+            "meeting-minutes-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "budget-report-template",
+        "type": "blog",
+        "title": "Budget Report Template You Can Copy and Fill In",
+        "category": "Deep Insights",
+        "date": "2026-12-07",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A budget report template saves the two things that are always short at reporting time: time and consistency. The headings are decided already, so you spend your effort checking numbers rather than arg",
+        "contentFile": "budget-report-template.html",
+        "url": "/article-pages/budget-report-template.html",
+        "targetKeyword": "budget report template",
+        "secondaryKeywords": [
+            "budget variance report template",
+            "monthly budget report template",
+            "project budget report template"
+        ],
+        "internalLinks": [
+            "how-to-write-a-financial-report",
+            "how-to-write-an-expense-report",
+            "annual-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-budget-report",
+        "type": "blog",
+        "title": "How to Write a Budget Report That Explains Every Variance",
+        "category": "Deep Insights",
+        "date": "2026-12-07",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A budget report is not a list of receipts. It is a comparison between what you planned to spend and what actually happened, with the reasons for the difference written down while they are still fresh.",
+        "contentFile": "how-to-write-a-budget-report.html",
+        "url": "/article-pages/how-to-write-a-budget-report.html",
+        "targetKeyword": "how to write a budget report",
+        "secondaryKeywords": [
+            "budget report format",
+            "budget variance report",
+            "budget report example"
+        ],
+        "internalLinks": [
+            "how-to-write-a-financial-report",
+            "expense-report-template",
+            "project-status-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "project-report-template",
+        "type": "blog",
+        "title": "Project Report Template You Can Copy and Fill In",
+        "category": "Deep Insights",
+        "date": "2026-12-07",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A good project report template saves you from deciding what to include each time. The headings are already there, so your job is to supply facts rather than invent structure. That matters most at the ",
+        "contentFile": "project-report-template.html",
+        "url": "/article-pages/project-report-template.html",
+        "targetKeyword": "project report template",
+        "secondaryKeywords": [
+            "project summary template",
+            "project completion report template",
+            "project report format"
+        ],
+        "internalLinks": [
+            "project-status-report-template",
+            "quarterly-report-template",
+            "how-to-write-a-project-status-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-project-report",
+        "type": "blog",
+        "title": "How to Write a Project Report That Shows the Whole Picture",
+        "category": "Deep Insights",
+        "date": "2026-12-07",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project report and a project status report are not the same document. A status report is a snapshot: where things stand this week. A project report is the wider record: why the work started, what wa",
+        "contentFile": "how-to-write-a-project-report.html",
+        "url": "/article-pages/how-to-write-a-project-report.html",
+        "targetKeyword": "how to write a project report",
+        "secondaryKeywords": [
+            "project report format",
+            "project report example",
+            "project summary report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "project-status-report-template",
+            "how-to-write-a-risk-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1796566070597",
         "type": "blog",
         "title": "The \"Two-Minute Pre-Read\": How PMs Turn a Status Meeting Into a Decision Meeting",
