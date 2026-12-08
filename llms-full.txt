@@ -15,6 +15,12 @@
 
 ## All Articles
 
+- [Training Report Template: What to Include (With Example)](https://goreportify.com/article-pages/training-report-template.html)
+  - Type: Deep Insights | Date: 2026-12-08 | Author: Reportify AI Editorial
+  - A training report template saves you from staring at a blank page after every course. It fixes the sections, the order, and the level of detail in advance, so two different trainers produce documents 
+- [How to Write a Training Report (With a Filled-In Example)](https://goreportify.com/article-pages/how-to-write-a-training-report.html)
+  - Type: Deep Insights | Date: 2026-12-08 | Author: Reportify AI Editorial
+  - A training report is a short, factual record of what a learning session delivered. It sits between the sign-in sheet and the business result: it tells a reader who was trained, what was covered, wheth
 - [Team Report Template You Can Fill In This Afternoon](https://goreportify.com/article-pages/team-report-template.html)
   - Type: Deep Insights | Date: 2026-12-07 | Author: Reportify AI Editorial
   - A good template removes the blank-page problem. Instead of deciding what a team report should contain every month, you open the same file, replace the brackets, and spend your time on the part that ma
@@ -3131,4 +3137,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 1028 articles (594 blog + 434 news) + 8 core pages._
+_Total: 1030 articles (596 blog + 434 news) + 8 core pages._
