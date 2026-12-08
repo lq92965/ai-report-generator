@@ -1,5 +1,53 @@
 [
     {
+        "id": "training-report-template",
+        "type": "blog",
+        "title": "Training Report Template: What to Include (With Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-08",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A training report template saves you from staring at a blank page after every course. It fixes the sections, the order, and the level of detail in advance, so two different trainers produce documents ",
+        "contentFile": "training-report-template.html",
+        "url": "/article-pages/training-report-template.html",
+        "targetKeyword": "training report template",
+        "secondaryKeywords": [
+            "training report example",
+            "training report format",
+            "post-training report template",
+            "training summary template"
+        ],
+        "internalLinks": [
+            "weekly-report-template",
+            "how-to-write-a-project-status-report",
+            "how-to-write-an-executive-summary"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-training-report",
+        "type": "blog",
+        "title": "How to Write a Training Report (With a Filled-In Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-08",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A training report is a short, factual record of what a learning session delivered. It sits between the sign-in sheet and the business result: it tells a reader who was trained, what was covered, wheth",
+        "contentFile": "how-to-write-a-training-report.html",
+        "url": "/article-pages/how-to-write-a-training-report.html",
+        "targetKeyword": "how to write a training report",
+        "secondaryKeywords": [
+            "training report example",
+            "training report format",
+            "post training report",
+            "training summary report"
+        ],
+        "internalLinks": [
+            "progress-report-template",
+            "report-writing-format",
+            "how-to-write-a-work-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1796652421783",
         "type": "blog",
         "title": "A Practical Playbook for Reader Decisions 12/7-1",
