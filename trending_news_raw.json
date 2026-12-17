@@ -1,20 +1,20 @@
 [
   {
-    "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-    "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-    "pubDate": "Wed, 16 Dec 2026 12:26:54 +0000",
-    "snippet": "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b\nComments URL: https://news.ycombinator.com/item?id=50918608\nPoints: 142\n# Comments: 100"
+    "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+    "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+    "pubDate": "Thu, 17 Dec 2026 11:25:20 +0000",
+    "snippet": "Article URL: https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html\nComments URL: https://news.ycombinator.com/item?id=50934184\nPoints: 52\n# Comments: 31"
   },
   {
-    "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-    "link": "https://blog.ui.com/article/introducing-unifi-remote",
-    "pubDate": "Wed, 16 Dec 2026 12:02:30 +0000",
-    "snippet": "Article URL: https://blog.ui.com/article/introducing-unifi-remote\nComments URL: https://news.ycombinator.com/item?id=50918356\nPoints: 34\n# Comments: 15"
+    "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+    "link": "https://news.ycombinator.com/item?id=50933620",
+    "pubDate": "Thu, 17 Dec 2026 10:19:50 +0000",
+    "snippet": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with.\nAnyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual \"see you in the new year\" might be optimistic this time\nComments URL: https://news.ycombinator.com/item?id=50933620\nPoints: 123\n# Comments: 151"
   },
   {
-    "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-    "link": "https://www.ycombinator.com/companies/truevault",
-    "pubDate": "Wed, 16 Dec 2026 12:00:12 +0000",
-    "snippet": "Article URL: https://www.ycombinator.com/companies/truevault\nComments URL: https://news.ycombinator.com/item?id=50918333\nPoints: 0\n# Comments: 0"
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "link": "https://news.ycombinator.com/item?id=50933107",
+    "pubDate": "Thu, 17 Dec 2026 09:18:12 +0000",
+    "snippet": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"\nit flagged due to \"Frontier AI\" and sent me to opus5\nComments URL: https://news.ycombinator.com/item?id=50933107\nPoints: 331\n# Comments: 131"
   }
 ]

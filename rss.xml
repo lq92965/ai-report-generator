@@ -5,6 +5,36 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The "Change Since Last Time" Report: A PM Format That Makes Progress Visible]]></title>
+    <link>https://goreportify.com/article-pages/blog-1797516414893.html</link>
+    <description><![CDATA[Most status reports describe a state. "The migration is 60% done. QA is in progress. Launch is on track." A reader finishes that and knows roughly whe...]]></description>
+    <pubDate>Thu, 17 Dec 2026 14:06:54 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Meeting That Should Have Been a Memo: How PMs Cut Their Recurring Meetings in Half]]></title>
+    <link>https://goreportify.com/article-pages/blog-1797512837760.html</link>
+    <description><![CDATA[I sat in a thirty-minute "alignment sync" last quarter where four people read their own slides aloud, nobody asked a question, and the only decision w...]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:07:17 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Staging Database Is Now a Crime Scene]]></title>
+    <link>https://goreportify.com/article-pages/news-1797512821807.html</link>
+    <description><![CDATA[The staging database had 4.2 million rows of production data in it. Nobody knew. The seed script had been run once, in 2022, by an engineer who left t...]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:07:01 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Training Report Template: What to Include (With Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-training-report-template.html</link>
+    <description><![CDATA[A training report template saves you from staring at a blank page after every course. It fixes the sections, the order, and the level of detail in advance, so two different trainers produce documents ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Training Report (With a Filled-In Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-training-report.html</link>
+    <description><![CDATA[A training report is a short, factual record of what a learning session delivered. It sits between the sign-in sheet and the business result: it tells a reader who was trained, what was covered, wheth]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[A Practical Playbook for Reader Decisions 12/7-1]]></title>
     <link>https://goreportify.com/article-pages/blog-1796652421783.html</link>
     <description><![CDATA[The week is half over. Nothing has shipped. Two things are stuck in review, one vendor hasn't replied, and your main deliverable is 60% done and has b...]]></description>
@@ -281,36 +311,6 @@ I sat in on one last...]]></description>
     <link>https://goreportify.com/article-pages/news-1795957626177.html</link>
     <description><![CDATA[The deploy went out at 2:14 p.m. on a Tuesday, five percent of traffic, one region. By 2:31 the error rate on the new build was four times baseline an...]]></description>
     <pubDate>Sun, 29 Nov 2026 13:07:06 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Quarterly Progress Report: Template, Example, and What to Include]]></title>
-    <link>https://goreportify.com/article-pages/blog-quarterly-progress-report.html</link>
-    <description><![CDATA[A quarterly progress report answers one question: did the work move as planned over the last three months, and what will happen in the next three? It is not a daily log stretched over ninety days, and]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Status Report Format: What to Include, With Template and Example]]></title>
-    <link>https://goreportify.com/article-pages/blog-status-report-format.html</link>
-    <description><![CDATA[A status report format is the structure you use every time you tell someone where work stands. When the format stays the same from week to week, readers know exactly where to look for the number, the ]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Project Status Report Example: A Filled-In Sample You Can Copy]]></title>
-    <link>https://goreportify.com/article-pages/blog-project-status-report-example.html</link>
-    <description><![CDATA[If you have ever stared at a blank status report wondering what to write, you are not alone. Most project updates fail not because the work is unclear, but because the format is. A good project status]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Quarterly Report Summary (With Template and Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-quarterly-report-summary.html</link>
-    <description><![CDATA[A quarterly report summary is the part of the report most people actually read. Senior leaders rarely have time to work through twenty pages of charts and tables. They want the short version: where th]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Stakeholder Silence Test: How PMs Find Out Nobody Reads the Updates]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795874818537.html</link>
-    <description><![CDATA[I sent a status update last March that took forty minutes to write. Two charts, a risk table, a paragraph on the vendor delay. Fourteen people were on...]]></description>
-    <pubDate>Sat, 28 Nov 2026 14:06:58 GMT</pubDate>
   </item>
 </channel>
 </rss>

@@ -1,5 +1,35 @@
 [
     {
+        "id": "1797516414893",
+        "type": "blog",
+        "title": "The \"Change Since Last Time\" Report: A PM Format That Makes Progress Visible",
+        "category": "Deep Insights",
+        "date": "2026-12-17",
+        "author": "David Sterling",
+        "excerpt": "Most status reports describe a state. \"The migration is 60% done. QA is in progress. Launch is on track.\" A reader finishes that and knows roughly whe...",
+        "contentFile": "blog-1797516414893.md"
+    },
+    {
+        "id": "1797512837760",
+        "type": "blog",
+        "title": "The Meeting That Should Have Been a Memo: How PMs Cut Their Recurring Meetings in Half",
+        "category": "Deep Insights",
+        "date": "2026-12-17",
+        "author": "Alex Mercer",
+        "excerpt": "I sat in a thirty-minute \"alignment sync\" last quarter where four people read their own slides aloud, nobody asked a question, and the only decision w...",
+        "contentFile": "blog-1797512837760.md"
+    },
+    {
+        "id": "1797512821807",
+        "type": "news",
+        "title": "The Staging Database Is Now a Crime Scene",
+        "category": "Tech Radar",
+        "date": "2026-12-17",
+        "author": "David Sterling",
+        "excerpt": "The staging database had 4.2 million rows of production data in it. Nobody knew. The seed script had been run once, in 2022, by an engineer who left t...",
+        "contentFile": "news-1797512821807.md"
+    },
+    {
         "id": "training-report-template",
         "type": "blog",
         "title": "Training Report Template: What to Include (With Example)",
