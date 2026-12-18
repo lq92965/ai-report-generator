@@ -1,5 +1,35 @@
 [
     {
+        "id": "1797602828917",
+        "type": "blog",
+        "title": "The Decision-Ready Update: How PMs Stop Writing Reports Nobody Acts On",
+        "category": "Deep Insights",
+        "date": "2026-12-18",
+        "author": "Jessica Tran",
+        "excerpt": "Most status reports die a quiet death. You spend forty minutes assembling a tidy narrative, hit send, and get two thumbs-up emoji. Nobody asks a quest...",
+        "contentFile": "blog-1797602828917.md"
+    },
+    {
+        "id": "1797599230617",
+        "type": "blog",
+        "title": "The One-Slide Steering Deck: How PMs Report to Executives in Five Minutes",
+        "category": "Deep Insights",
+        "date": "2026-12-18",
+        "author": "Jessica Tran",
+        "excerpt": "The steering committee starts at 9:00. At 9:06 someone says, \"So are we on track?\" and you realize the deck you spent Tuesday building answered every...",
+        "contentFile": "blog-1797599230617.md"
+    },
+    {
+        "id": "1797599217051",
+        "type": "news",
+        "title": "The Changelog Is Now a Witness Statement",
+        "category": "Tech Radar",
+        "date": "2026-12-18",
+        "author": "Marcus Webb",
+        "excerpt": "Every engineering org keeps a changelog. Most of them are lies of omission, and that was fine until the omissions started costing money.\n\nHere's the s...",
+        "contentFile": "news-1797599217051.md"
+    },
+    {
         "id": "business-report-template",
         "type": "blog",
         "title": "Business Report Template (Free Copy-Ready Format)",

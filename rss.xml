@@ -5,6 +5,134 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The Decision-Ready Update: How PMs Stop Writing Reports Nobody Acts On]]></title>
+    <link>https://goreportify.com/article-pages/blog-1797602828917.html</link>
+    <description><![CDATA[Most status reports die a quiet death. You spend forty minutes assembling a tidy narrative, hit send, and get two thumbs-up emoji. Nobody asks a quest...]]></description>
+    <pubDate>Fri, 18 Dec 2026 14:07:08 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The One-Slide Steering Deck: How PMs Report to Executives in Five Minutes]]></title>
+    <link>https://goreportify.com/article-pages/blog-1797599230617.html</link>
+    <description><![CDATA[The steering committee starts at 9:00. At 9:06 someone says, "So are we on track?" and you realize the deck you spent Tuesday building answered every...]]></description>
+    <pubDate>Fri, 18 Dec 2026 13:07:10 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Changelog Is Now a Witness Statement]]></title>
+    <link>https://goreportify.com/article-pages/news-1797599217051.html</link>
+    <description><![CDATA[Every engineering org keeps a changelog. Most of them are lies of omission, and that was fine until the omissions started costing money.
+
+Here's the s...]]></description>
+    <pubDate>Fri, 18 Dec 2026 13:06:57 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Business Report Template (Free Copy-Ready Format)]]></title>
+    <link>https://goreportify.com/article-pages/blog-business-report-template.html</link>
+    <description><![CDATA[A business report template saves you from the blank page and from a more expensive problem: guessing what your reader expects. A good template settles the structure before you write, so the time you s]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Business Report (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-business-report.html</link>
+    <description><![CDATA[A business report turns raw activity into a decision. It tells a reader what happened, why it matters, and what should happen next. The charts, tables, and appendices exist only to make those three th]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Project Retrospective Template (With a Filled-In Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-project-retrospective-template.html</link>
+    <description><![CDATA[A project retrospective template gives a team a fixed set of questions to answer after the work ends. The value is not the formatting. It is that a shared structure keeps the conversation honest and c]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Project Retrospective (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-retrospective.html</link>
+    <description><![CDATA[A project retrospective is a short written record of how the work actually went: what helped, what got in the way, and what the team will do differently next time. It is a learning document, not a sco]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Stakeholder Report Template (Free Copy-Ready Format)]]></title>
+    <link>https://goreportify.com/article-pages/blog-stakeholder-report-template.html</link>
+    <description><![CDATA[A stakeholder report template gives you a fixed shape for the update you send to sponsors, clients, and partners. Using the same structure every cycle means readers know exactly where to find the stat]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Stakeholder Report (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-stakeholder-report.html</link>
+    <description><![CDATA[A stakeholder report is a short, structured update written for people who have a stake in a project but do not work on it day to day. Executives, clients, investors, partners, and internal teams each ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Project Review Report Template (Free Copy-Ready Format)]]></title>
+    <link>https://goreportify.com/article-pages/blog-project-review-report-template.html</link>
+    <description><![CDATA[A project review report template saves you from rebuilding the same document every time a phase ends. The useful ones are not blank pages; they are a fixed set of sections that force the same question]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Project Review Report (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-review-report.html</link>
+    <description><![CDATA[A project review report is the written record of a structured look back at a project, or at one completed phase of it. It answers four questions: what was promised, what was actually delivered, why th]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Security Report Template (Free Copy-Ready Format)]]></title>
+    <link>https://goreportify.com/article-pages/blog-security-report-template.html</link>
+    <description><![CDATA[A security report template is a fixed set of headings that makes a variable set of findings easy to read. The headings matter more than they look. They stop the author from jumping from a scan result ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Security Report (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-security-report.html</link>
+    <description><![CDATA[A security report is a plain record of three things: what you checked, what you found, and what needs to change. That sounds simple, but the format carries real weight. The same document may be read b]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Project Audit Report Template (Free Copy-Ready Format)]]></title>
+    <link>https://goreportify.com/article-pages/blog-project-audit-report-template.html</link>
+    <description><![CDATA[A project audit report template saves you from staring at a blank page and guessing what an auditor is supposed to cover. A good template does two things at once: it forces you to record evidence for ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Project Audit Report (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-audit-report.html</link>
+    <description><![CDATA[A project audit report is an independent check on how a project was run. It looks back at scope, schedule, budget, process, and outcomes, then answers one question: did the work deliver what it promis]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Budget Variance Report Template (Free Copy-Paste Format)]]></title>
+    <link>https://goreportify.com/article-pages/blog-budget-variance-report-template.html</link>
+    <description><![CDATA[Most budget variance reports fail for the same reason: someone opens a blank document, types "Budget vs Actual" at the top, and starts pasting numbers. Without a fixed structure, the important parts —]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Budget Variance Report (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-budget-variance-report.html</link>
+    <description><![CDATA[A budget variance report compares what you planned to spend or earn with what actually happened, then explains the gap. The numbers are the easy part. The value of the report sits in two questions und]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Compliance Report (With a Filled-In Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-compliance-report.html</link>
+    <description><![CDATA[A compliance report records whether an organisation met the rules that apply to it. "Rules" can mean a law, a regulator's guidance, an industry standard, or an internal policy — what they share is tha]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Feasibility Report (With a Filled-In Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-feasibility-report.html</link>
+    <description><![CDATA[A feasibility report answers one question: should we do this? Before a team spends money, hires people, or signs a contract, someone has to set out the evidence that the idea can actually work. That d]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Quality Report Template (Copy, Fill In, and Reuse)]]></title>
+    <link>https://goreportify.com/article-pages/blog-quality-report-template.html</link>
+    <description><![CDATA[A good quality report template does one thing: it makes the next report faster to write and easier to read. Instead of staring at a blank page and inventing a structure each time, you open the same la]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Quality Report (With a Filled-In Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-quality-report.html</link>
+    <description><![CDATA[A quality report is a plain record of how well a product, process, or service met a defined standard over a set period. It is not a mood board and it is not a sales pitch. It tells a reader what you c]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The "Change Since Last Time" Report: A PM Format That Makes Progress Visible]]></title>
     <link>https://goreportify.com/article-pages/blog-1797516414893.html</link>
     <description><![CDATA[Most status reports describe a state. "The migration is 60% done. QA is in progress. Launch is on track." A reader finishes that and knows roughly whe...]]></description>
@@ -179,138 +307,6 @@ The update that actually changes outcomes...]]></description>
     <link>https://goreportify.com/article-pages/blog-1796303233472.html</link>
     <description><![CDATA[The message sat in my drafts for forty minutes. Subject line: "Concern about the migration timeline." I'd rewritten it five times. The first draft sou...]]></description>
     <pubDate>Thu, 03 Dec 2026 13:07:13 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The On-Call Rotation Is Now a Debt Collector]]></title>
-    <link>https://goreportify.com/article-pages/news-1796303217796.html</link>
-    <description><![CDATA[It's 3:47 a.m. and Priya's phone is buzzing on the nightstand. She doesn't need to look. The pager app has a distinct, ugly rattle, and it has been go...]]></description>
-    <pubDate>Thu, 03 Dec 2026 13:06:57 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Research Report Template You Can Copy and Fill In]]></title>
-    <link>https://goreportify.com/article-pages/blog-research-report-template.html</link>
-    <description><![CDATA[A good research report template does two things at once. It tells you what to write, and it stops you from leaving things out. Without one, every report you produce has a different shape, which means ]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Research Report That Answers the Question]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-research-report.html</link>
-    <description><![CDATA[A research report is not a summary of everything you read. It is an answer to one question, backed by evidence a reader can check. The difference shows up fast. A weak report lists sources in the orde]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "So What" Test: A PM's Five-Question Filter for Every Status Update]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796220484166.html</link>
-    <description><![CDATA[A product manager I worked with once sent a weekly update that ran 1,400 words. It covered every workstream, every risk, every meeting. Two days later...]]></description>
-    <pubDate>Wed, 02 Dec 2026 14:08:04 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Friday Number: A One-Metric Report That Tells Stakeholders If You're On Track]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796216831463.html</link>
-    <description><![CDATA[I once watched a VP open a status email, scroll past eleven bullet points, and close it without reading a word. She wasn't lazy. She was busy, and the...]]></description>
-    <pubDate>Wed, 02 Dec 2026 13:07:11 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Pull Request Is Now a Plea Deal]]></title>
-    <link>https://goreportify.com/article-pages/news-1796216819858.html</link>
-    <description><![CDATA[The pull request was 41 lines. The description was 1,900 words.
-
-It arrived on a Tuesday, from a contractor three time zones away, and it did one thin...]]></description>
-    <pubDate>Wed, 02 Dec 2026 13:06:59 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Marketing Report Template: A Fill-In Format for Weekly and Monthly Reporting]]></title>
-    <link>https://goreportify.com/article-pages/blog-marketing-report-template.html</link>
-    <description><![CDATA[A marketing report template is a document with the headings already in place. You fill in the numbers and the interpretation each period, and you leave the structure alone. That restriction is the poi]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Marketing Report That People Actually Read]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-marketing-report.html</link>
-    <description><![CDATA[A marketing report has one job: show what the campaigns did and what the reader should do next. Most reports miss that job. They open with a wall of channel numbers and stop before the interpretation.]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "Read This First" Note: How PMs Front-Load the One Thing Stakeholders Need to Know]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796134014830.html</link>
-    <description><![CDATA[Most status updates fail in the first ten seconds. The reader opens the email, sees a wall of bullet points sorted by workstream, and starts scrolling...]]></description>
-    <pubDate>Tue, 01 Dec 2026 14:06:54 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Status Update Cadence: How Often PMs Should Actually Report]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796130450024.html</link>
-    <description><![CDATA[Most PM reporting problems aren't writing problems. They're rhythm problems.
-
-I've watched teams spend six hours a week assembling status updates nobo...]]></description>
-    <pubDate>Tue, 01 Dec 2026 13:07:30 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Standup Meeting Is Now a Loyalty Oath]]></title>
-    <link>https://goreportify.com/article-pages/news-1796130432298.html</link>
-    <description><![CDATA[The standup used to be twelve minutes of mild embarrassment. Now it's a courtroom where you're both defendant and stenographer.
-
-I sat in on one last...]]></description>
-    <pubDate>Tue, 01 Dec 2026 13:07:12 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Status Report Checklist: What to Check Before You Send]]></title>
-    <link>https://goreportify.com/article-pages/blog-status-report-checklist.html</link>
-    <description><![CDATA[A status report checklist is a short list of checks you run on a report before it leaves your outbox. It is not a writing guide and not a template. It is the last pass that catches the small failures ]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Project Status Report Outline: What to Include, With Template and Example]]></title>
-    <link>https://goreportify.com/article-pages/blog-project-status-report-outline.html</link>
-    <description><![CDATA[A project status report outline is the fixed skeleton you fill in each reporting period. It is not the report itself and it is not a template with prose already written into it. It is the list of sect]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Dependency Handoff Note: How PMs Report Cross-Team Blockers Without Becoming the Middleman]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796047672869.html</link>
-    <description><![CDATA[Priya runs platform engineering. Her team owes the checkout squad an API contract by Thursday. On Tuesday, the checkout PM, Marcus, sends his weekly s...]]></description>
-    <pubDate>Mon, 30 Nov 2026 14:07:52 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "Reply-All-Free" Status Update: How PMs Report Progress Without Starting a Thread War]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796044040591.html</link>
-    <description><![CDATA[A product manager I know sent a status update last month to 34 people. Within two hours, 19 replies landed in everyone's inbox. Two of them were quest...]]></description>
-    <pubDate>Mon, 30 Nov 2026 13:07:20 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Model Context Protocol Is Now a Border Wall]]></title>
-    <link>https://goreportify.com/article-pages/news-1796044018770.html</link>
-    <description><![CDATA[The demo looked like magic. A Claude desktop client, a GitHub server, a filesystem server, all chatting through one tidy JSON-RPC pipe. Anthropic ship...]]></description>
-    <pubDate>Mon, 30 Nov 2026 13:06:58 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Project Status Report Summary: What to Include, With Template and Example]]></title>
-    <link>https://goreportify.com/article-pages/blog-project-status-report-summary.html</link>
-    <description><![CDATA[A project status report summary is the short opening section that tells a reader where a project stands before they read the detail. It is not the whole report. It is the part that survives a forwarde]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Quarterly Report Format: What to Include, With Template and Example]]></title>
-    <link>https://goreportify.com/article-pages/blog-quarterly-report-format.html</link>
-    <description><![CDATA[A quarterly report format is the fixed structure you use to summarize three months of work in one document. Unlike a weekly update, a quarterly report is usually read by people who were not in the roo]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "One Thing" Status Update: A PM Format for Teams Drowning in Detail]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795961223780.html</link>
-    <description><![CDATA[Last Thursday I read a status update that ran 1,100 words. It mentioned Jira tickets, three vendor calls, a design review, a staffing question, and a...]]></description>
-    <pubDate>Sun, 29 Nov 2026 14:07:03 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "What I Need From You" Update: A PM Format for Getting Unstuck Without Escalating]]></title>
-    <link>https://goreportify.com/article-pages/blog-1795957642920.html</link>
-    <description><![CDATA[Most status updates are written for people who don't need them. The exec who skims. The stakeholder who wants a warm feeling. Meanwhile the person who...]]></description>
-    <pubDate>Sun, 29 Nov 2026 13:07:22 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Canary Deploy Is Now a Hostage Exchange]]></title>
-    <link>https://goreportify.com/article-pages/news-1795957626177.html</link>
-    <description><![CDATA[The deploy went out at 2:14 p.m. on a Tuesday, five percent of traffic, one region. By 2:31 the error rate on the new build was four times baseline an...]]></description>
-    <pubDate>Sun, 29 Nov 2026 13:07:06 GMT</pubDate>
   </item>
 </channel>
 </rss>
