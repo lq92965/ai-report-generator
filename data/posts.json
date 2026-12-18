@@ -1,5 +1,437 @@
 [
     {
+        "id": "business-report-template",
+        "type": "blog",
+        "title": "Business Report Template (Free Copy-Ready Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-18",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A business report template saves you from the blank page and from a more expensive problem: guessing what your reader expects. A good template settles the structure before you write, so the time you s",
+        "contentFile": "business-report-template.html",
+        "url": "/article-pages/business-report-template.html",
+        "targetKeyword": "business report template",
+        "secondaryKeywords": [
+            "business report template word",
+            "business report format template",
+            "free business report template",
+            "business report sample"
+        ],
+        "internalLinks": [
+            "how-to-write-a-business-report",
+            "how-to-write-a-project-status-report",
+            "how-to-write-an-executive-summary"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-business-report",
+        "type": "blog",
+        "title": "How to Write a Business Report (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-18",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A business report turns raw activity into a decision. It tells a reader what happened, why it matters, and what should happen next. The charts, tables, and appendices exist only to make those three th",
+        "contentFile": "how-to-write-a-business-report.html",
+        "url": "/article-pages/how-to-write-a-business-report.html",
+        "targetKeyword": "how to write a business report",
+        "secondaryKeywords": [
+            "business report example",
+            "business report format",
+            "business report structure",
+            "how to write a business report for managers"
+        ],
+        "internalLinks": [
+            "how-to-write-an-executive-summary",
+            "how-to-write-a-monthly-report",
+            "report-writing-format"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "project-retrospective-template",
+        "type": "blog",
+        "title": "Project Retrospective Template (With a Filled-In Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-17",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project retrospective template gives a team a fixed set of questions to answer after the work ends. The value is not the formatting. It is that a shared structure keeps the conversation honest and c",
+        "contentFile": "project-retrospective-template.html",
+        "url": "/article-pages/project-retrospective-template.html",
+        "targetKeyword": "project retrospective template",
+        "secondaryKeywords": [
+            "retrospective template for projects",
+            "project retro template",
+            "lessons learned template",
+            "project retrospective sample"
+        ],
+        "internalLinks": [
+            "project-status-report-template",
+            "how-to-write-a-progress-report",
+            "how-to-write-an-executive-summary"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-project-retrospective",
+        "type": "blog",
+        "title": "How to Write a Project Retrospective (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-17",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project retrospective is a short written record of how the work actually went: what helped, what got in the way, and what the team will do differently next time. It is a learning document, not a sco",
+        "contentFile": "how-to-write-a-project-retrospective.html",
+        "url": "/article-pages/how-to-write-a-project-retrospective.html",
+        "targetKeyword": "how to write a project retrospective",
+        "secondaryKeywords": [
+            "project retrospective example",
+            "project retrospective format",
+            "how to run a project retrospective",
+            "project lessons learned report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-report",
+            "how-to-write-a-project-status-report",
+            "meeting-minutes-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "stakeholder-report-template",
+        "type": "blog",
+        "title": "Stakeholder Report Template (Free Copy-Ready Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-16",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A stakeholder report template gives you a fixed shape for the update you send to sponsors, clients, and partners. Using the same structure every cycle means readers know exactly where to find the stat",
+        "contentFile": "stakeholder-report-template.html",
+        "url": "/article-pages/stakeholder-report-template.html",
+        "targetKeyword": "stakeholder report template",
+        "secondaryKeywords": [
+            "stakeholder report sample",
+            "stakeholder update template",
+            "stakeholder communication template",
+            "free stakeholder report format"
+        ],
+        "internalLinks": [
+            "project-report-template",
+            "status-report-template",
+            "how-to-write-an-executive-summary"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-stakeholder-report",
+        "type": "blog",
+        "title": "How to Write a Stakeholder Report (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-16",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A stakeholder report is a short, structured update written for people who have a stake in a project but do not work on it day to day. Executives, clients, investors, partners, and internal teams each ",
+        "contentFile": "how-to-write-a-stakeholder-report.html",
+        "url": "/article-pages/how-to-write-a-stakeholder-report.html",
+        "targetKeyword": "how to write a stakeholder report",
+        "secondaryKeywords": [
+            "stakeholder report example",
+            "stakeholder report format",
+            "stakeholder communication report",
+            "how to report to stakeholders"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "how-to-write-a-project-report",
+            "how-to-write-an-executive-summary"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "project-review-report-template",
+        "type": "blog",
+        "title": "Project Review Report Template (Free Copy-Ready Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-15",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project review report template saves you from rebuilding the same document every time a phase ends. The useful ones are not blank pages; they are a fixed set of sections that force the same question",
+        "contentFile": "project-review-report-template.html",
+        "url": "/article-pages/project-review-report-template.html",
+        "targetKeyword": "project review report template",
+        "secondaryKeywords": [
+            "project review template",
+            "project retrospective template",
+            "project review meeting template",
+            "free project review format"
+        ],
+        "internalLinks": [
+            "project-report-template",
+            "how-to-write-a-quarterly-report",
+            "how-to-write-a-progress-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-project-review-report",
+        "type": "blog",
+        "title": "How to Write a Project Review Report (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-15",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project review report is the written record of a structured look back at a project, or at one completed phase of it. It answers four questions: what was promised, what was actually delivered, why th",
+        "contentFile": "how-to-write-a-project-review-report.html",
+        "url": "/article-pages/how-to-write-a-project-review-report.html",
+        "targetKeyword": "how to write a project review report",
+        "secondaryKeywords": [
+            "project review report example",
+            "project review report format",
+            "project retrospective report",
+            "how to document a project review"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "meeting-minutes-template",
+            "how-to-write-a-project-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "security-report-template",
+        "type": "blog",
+        "title": "Security Report Template (Free Copy-Ready Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-14",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A security report template is a fixed set of headings that makes a variable set of findings easy to read. The headings matter more than they look. They stop the author from jumping from a scan result ",
+        "contentFile": "security-report-template.html",
+        "url": "/article-pages/security-report-template.html",
+        "targetKeyword": "security report template",
+        "secondaryKeywords": [
+            "security assessment template",
+            "security findings template",
+            "security audit report template",
+            "free security report format"
+        ],
+        "internalLinks": [
+            "risk-report-template",
+            "how-to-write-an-incident-report",
+            "how-to-write-a-formal-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-security-report",
+        "type": "blog",
+        "title": "How to Write a Security Report (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-14",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A security report is a plain record of three things: what you checked, what you found, and what needs to change. That sounds simple, but the format carries real weight. The same document may be read b",
+        "contentFile": "how-to-write-a-security-report.html",
+        "url": "/article-pages/how-to-write-a-security-report.html",
+        "targetKeyword": "how to write a security report",
+        "secondaryKeywords": [
+            "security report example",
+            "security assessment report",
+            "security report format",
+            "how to document security findings"
+        ],
+        "internalLinks": [
+            "how-to-write-a-risk-report",
+            "how-to-write-an-incident-report",
+            "how-to-write-a-project-status-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "project-audit-report-template",
+        "type": "blog",
+        "title": "Project Audit Report Template (Free Copy-Ready Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-12",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project audit report template saves you from staring at a blank page and guessing what an auditor is supposed to cover. A good template does two things at once: it forces you to record evidence for ",
+        "contentFile": "project-audit-report-template.html",
+        "url": "/article-pages/project-audit-report-template.html",
+        "targetKeyword": "project audit report template",
+        "secondaryKeywords": [
+            "project audit template",
+            "audit report format for projects",
+            "project audit checklist template",
+            "free project audit report"
+        ],
+        "internalLinks": [
+            "project-report-template",
+            "risk-report-template",
+            "how-to-write-a-project-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-project-audit-report",
+        "type": "blog",
+        "title": "How to Write a Project Audit Report (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-12",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project audit report is an independent check on how a project was run. It looks back at scope, schedule, budget, process, and outcomes, then answers one question: did the work deliver what it promis",
+        "contentFile": "how-to-write-a-project-audit-report.html",
+        "url": "/article-pages/how-to-write-a-project-audit-report.html",
+        "targetKeyword": "how to write a project audit report",
+        "secondaryKeywords": [
+            "project audit report example",
+            "project audit template",
+            "project audit checklist",
+            "how to audit a project"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-report",
+            "how-to-write-a-risk-report",
+            "project-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "budget-variance-report-template",
+        "type": "blog",
+        "title": "Budget Variance Report Template (Free Copy-Paste Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-11",
+        "author": "Reportify AI Editorial",
+        "excerpt": "Most budget variance reports fail for the same reason: someone opens a blank document, types \"Budget vs Actual\" at the top, and starts pasting numbers. Without a fixed structure, the important parts —",
+        "contentFile": "budget-variance-report-template.html",
+        "url": "/article-pages/budget-variance-report-template.html",
+        "targetKeyword": "budget variance report template",
+        "secondaryKeywords": [
+            "budget vs actual template",
+            "budget variance analysis template",
+            "monthly budget variance report template",
+            "budget variance form"
+        ],
+        "internalLinks": [
+            "budget-report-template",
+            "how-to-write-a-financial-report",
+            "expense-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-budget-variance-report",
+        "type": "blog",
+        "title": "How to Write a Budget Variance Report (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-11",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A budget variance report compares what you planned to spend or earn with what actually happened, then explains the gap. The numbers are the easy part. The value of the report sits in two questions und",
+        "contentFile": "how-to-write-a-budget-variance-report.html",
+        "url": "/article-pages/how-to-write-a-budget-variance-report.html",
+        "targetKeyword": "how to write a budget variance report",
+        "secondaryKeywords": [
+            "budget variance report example",
+            "budget variance analysis",
+            "budget vs actual report",
+            "budget variance report template"
+        ],
+        "internalLinks": [
+            "how-to-write-a-budget-report",
+            "how-to-write-a-financial-report",
+            "budget-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-compliance-report",
+        "type": "blog",
+        "title": "How to Write a Compliance Report (With a Filled-In Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-10",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A compliance report records whether an organisation met the rules that apply to it. \"Rules\" can mean a law, a regulator's guidance, an industry standard, or an internal policy — what they share is tha",
+        "contentFile": "how-to-write-a-compliance-report.html",
+        "url": "/article-pages/how-to-write-a-compliance-report.html",
+        "targetKeyword": "how to write a compliance report",
+        "secondaryKeywords": [
+            "compliance report example",
+            "compliance report format",
+            "compliance audit report",
+            "regulatory compliance report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "how-to-write-a-formal-report",
+            "how-to-write-an-executive-summary"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-feasibility-report",
+        "type": "blog",
+        "title": "How to Write a Feasibility Report (With a Filled-In Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-10",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A feasibility report answers one question: should we do this? Before a team spends money, hires people, or signs a contract, someone has to set out the evidence that the idea can actually work. That d",
+        "contentFile": "how-to-write-a-feasibility-report.html",
+        "url": "/article-pages/how-to-write-a-feasibility-report.html",
+        "targetKeyword": "how to write a feasibility report",
+        "secondaryKeywords": [
+            "feasibility report example",
+            "feasibility study report",
+            "feasibility report template",
+            "project feasibility report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-report",
+            "how-to-write-a-risk-report",
+            "how-to-write-a-financial-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "quality-report-template",
+        "type": "blog",
+        "title": "Quality Report Template (Copy, Fill In, and Reuse)",
+        "category": "Deep Insights",
+        "date": "2026-12-09",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A good quality report template does one thing: it makes the next report faster to write and easier to read. Instead of staring at a blank page and inventing a structure each time, you open the same la",
+        "contentFile": "quality-report-template.html",
+        "url": "/article-pages/quality-report-template.html",
+        "targetKeyword": "quality report template",
+        "secondaryKeywords": [
+            "quality report format",
+            "quality assurance template",
+            "quality control report template",
+            "quality report example"
+        ],
+        "internalLinks": [
+            "training-report-template",
+            "how-to-write-a-marketing-report",
+            "how-to-write-a-budget-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-quality-report",
+        "type": "blog",
+        "title": "How to Write a Quality Report (With a Filled-In Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-09",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A quality report is a plain record of how well a product, process, or service met a defined standard over a set period. It is not a mood board and it is not a sales pitch. It tells a reader what you c",
+        "contentFile": "how-to-write-a-quality-report.html",
+        "url": "/article-pages/how-to-write-a-quality-report.html",
+        "targetKeyword": "how to write a quality report",
+        "secondaryKeywords": [
+            "quality report example",
+            "quality report format",
+            "quality assurance report",
+            "quality control report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "how-to-write-a-risk-report",
+            "progress-report-template"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1797516414893",
         "type": "blog",
         "title": "The \"Change Since Last Time\" Report: A PM Format That Makes Progress Visible",
