@@ -1,5 +1,103 @@
 [
     {
+        "id": "interview-report-template",
+        "type": "blog",
+        "title": "Interview Report Template (Free Copy-Ready Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-20",
+        "author": "Reportify AI Editorial",
+        "excerpt": "An interview report template is a fixed layout for recording a hiring conversation: the role and stage, the criteria you tested, the evidence you heard, a rating for each criterion, and a final recomm",
+        "contentFile": "interview-report-template.html",
+        "url": "/article-pages/interview-report-template.html",
+        "targetKeyword": "interview report template",
+        "secondaryKeywords": [
+            "interview report example",
+            "interview report format",
+            "candidate interview template",
+            "interview evaluation form",
+            "interview notes template"
+        ],
+        "internalLinks": [
+            "meeting-minutes-template",
+            "report-writing-format",
+            "how-to-write-a-stakeholder-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-an-interview-report",
+        "type": "blog",
+        "title": "How to Write an Interview Report (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-20",
+        "author": "Reportify AI Editorial",
+        "excerpt": "An interview report is a short written record of a hiring conversation: what you asked, what the candidate said, how those answers measure against the role, and whether you recommend moving forward. I",
+        "contentFile": "how-to-write-an-interview-report.html",
+        "url": "/article-pages/how-to-write-an-interview-report.html",
+        "targetKeyword": "how to write an interview report",
+        "secondaryKeywords": [
+            "interview report example",
+            "interview report format",
+            "candidate evaluation report",
+            "interview notes template",
+            "hiring interview report"
+        ],
+        "internalLinks": [
+            "how-to-write-meeting-notes",
+            "how-to-write-a-formal-report",
+            "how-to-write-a-work-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "case-study-template",
+        "type": "blog",
+        "title": "Case Study Template (Free Copy-Ready Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-19",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A case study template saves you from staring at a blank page and, more importantly, stops you from forgetting the parts that make a case study believable. The format below is deliberately plain: it gi",
+        "contentFile": "case-study-template.html",
+        "url": "/article-pages/case-study-template.html",
+        "targetKeyword": "case study template",
+        "secondaryKeywords": [
+            "case study template free",
+            "case study format template",
+            "case study outline",
+            "case study example template"
+        ],
+        "internalLinks": [
+            "report-writing-format",
+            "how-to-write-a-marketing-report",
+            "project-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-case-study",
+        "type": "blog",
+        "title": "How to Write a Case Study (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-19",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A case study is a focused account of one real subject — a customer, a team, a product launch, or a single project — that shows the problem it faced, the actions someone took, and the result those acti",
+        "contentFile": "how-to-write-a-case-study.html",
+        "url": "/article-pages/how-to-write-a-case-study.html",
+        "targetKeyword": "how to write a case study",
+        "secondaryKeywords": [
+            "case study example",
+            "case study format",
+            "how to structure a case study",
+            "case study writing guide"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-report",
+            "how-to-write-a-research-report",
+            "how-to-write-a-formal-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1797689271417",
         "type": "blog",
         "title": "How PMs Cut Report Writing Time in Half With AI (Without Losing Their Voice)",
