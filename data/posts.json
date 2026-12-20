@@ -1,5 +1,35 @@
 [
     {
+        "id": "1797775624691",
+        "type": "blog",
+        "title": "The 15-Minute Friday Close: A PM Routine for Ending the Week With Nothing Left Open",
+        "category": "Deep Insights",
+        "date": "2026-12-20",
+        "author": "Alex Mercer",
+        "excerpt": "It's 4:40 on a Friday. You have three tabs open: a half-written status update, a Slack thread from Tuesday you never answered, and a doc titled \"Q3 pl...",
+        "contentFile": "blog-1797775624691.md"
+    },
+    {
+        "id": "1797772031990",
+        "type": "blog",
+        "title": "Fixing Reporting Workflows with Better Write",
+        "category": "Deep Insights",
+        "date": "2026-12-20",
+        "author": "Sarah Jenkins",
+        "excerpt": "The week before I went on parental leave, I did something I'd never done in eight years of product work: I wrote down everything I knew. Not the tidy...",
+        "contentFile": "blog-1797772031990.md"
+    },
+    {
+        "id": "1797772017968",
+        "type": "news",
+        "title": "The Rate Limit Is Now a Ration Card",
+        "category": "Tech Radar",
+        "date": "2026-12-20",
+        "author": "Marcus Webb",
+        "excerpt": "At 2:14 a.m. on a Tuesday in March, a payments startup's fraud-scoring service started returning 429s to its own internal callers. Nothing was broken....",
+        "contentFile": "news-1797772017968.md"
+    },
+    {
         "id": "interview-report-template",
         "type": "blog",
         "title": "Interview Report Template (Free Copy-Ready Format)",

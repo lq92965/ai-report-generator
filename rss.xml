@@ -5,6 +5,48 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The 15-Minute Friday Close: A PM Routine for Ending the Week With Nothing Left Open]]></title>
+    <link>https://goreportify.com/article-pages/blog-1797775624691.html</link>
+    <description><![CDATA[It's 4:40 on a Friday. You have three tabs open: a half-written status update, a Slack thread from Tuesday you never answered, and a doc titled "Q3 pl...]]></description>
+    <pubDate>Sun, 20 Dec 2026 14:07:04 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Fixing Reporting Workflows with Better Write]]></title>
+    <link>https://goreportify.com/article-pages/blog-1797772031990.html</link>
+    <description><![CDATA[The week before I went on parental leave, I did something I'd never done in eight years of product work: I wrote down everything I knew. Not the tidy...]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:07:11 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Rate Limit Is Now a Ration Card]]></title>
+    <link>https://goreportify.com/article-pages/news-1797772017968.html</link>
+    <description><![CDATA[At 2:14 a.m. on a Tuesday in March, a payments startup's fraud-scoring service started returning 429s to its own internal callers. Nothing was broken....]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:06:57 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Interview Report Template (Free Copy-Ready Format)]]></title>
+    <link>https://goreportify.com/article-pages/blog-interview-report-template.html</link>
+    <description><![CDATA[An interview report template is a fixed layout for recording a hiring conversation: the role and stage, the criteria you tested, the evidence you heard, a rating for each criterion, and a final recomm]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write an Interview Report (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-an-interview-report.html</link>
+    <description><![CDATA[An interview report is a short written record of a hiring conversation: what you asked, what the candidate said, how those answers measure against the role, and whether you recommend moving forward. I]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Case Study Template (Free Copy-Ready Format)]]></title>
+    <link>https://goreportify.com/article-pages/blog-case-study-template.html</link>
+    <description><![CDATA[A case study template saves you from staring at a blank page and, more importantly, stops you from forgetting the parts that make a case study believable. The format below is deliberately plain: it gi]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Case Study (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-case-study.html</link>
+    <description><![CDATA[A case study is a focused account of one real subject — a customer, a team, a product launch, or a single project — that shows the problem it faced, the actions someone took, and the result those acti]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[How PMs Cut Report Writing Time in Half With AI (Without Losing Their Voice)]]></title>
     <link>https://goreportify.com/article-pages/blog-1797689271417.html</link>
     <description><![CDATA[I timed myself last quarter. Writing the Monday portfolio update — six projects, one page each — took 47 minutes. Not because the information was hard...]]></description>
@@ -262,50 +304,6 @@ Here's the s...]]></description>
     <title><![CDATA[How to Write a Risk Report That People Actually Act On]]></title>
     <link>https://goreportify.com/article-pages/blog-how-to-write-a-risk-report.html</link>
     <description><![CDATA[A risk report is a decision tool, not a compliance exercise. Done well, it tells a manager which problems are worth spending money on this month and who owns each one. Done badly, it is a long list of]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Rolling Status Doc: A PM Format That Stops Rewriting the Same Update Every Week]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796479616980.html</link>
-    <description><![CDATA[Most status reports die of repetition. You open last week's doc, change three dates, swap a red square for a yellow one, and hit send. Nobody reads it...]]></description>
-    <pubDate>Sat, 05 Dec 2026 14:06:56 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The 20-Minute Monthly Close: How PMs Report on the Month Without Losing a Day to It]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796476031665.html</link>
-    <description><![CDATA[The last Thursday of every month, a PM I know blocks three hours on her calendar. Officially it's "monthly reporting." Unofficially it's a scavenger h...]]></description>
-    <pubDate>Sat, 05 Dec 2026 13:07:11 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Feature Store Is Now a Pawn Shop]]></title>
-    <link>https://goreportify.com/article-pages/news-1796476015720.html</link>
-    <description><![CDATA[The fraud team at a mid-sized payments company spent four months building a "real-time risk feature pipeline." By the time it shipped, the model it fe...]]></description>
-    <pubDate>Sat, 05 Dec 2026 13:06:55 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "Bad News Budget": How PMs Deliver Problems Stakeholders Can Act On]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796393218294.html</link>
-    <description><![CDATA[Bad news doesn't age well. A slipping deadline told on Monday is a scheduling problem. The same news told on Friday is a trust problem. Every PM knows...]]></description>
-    <pubDate>Fri, 04 Dec 2026 14:06:58 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Pre-Mortem Status Update: How PMs Report on Risks Before They Become Problems]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796389644700.html</link>
-    <description><![CDATA[Most status reports describe what already happened. That's fine for accounting. It's useless for steering.
-
-The update that actually changes outcomes...]]></description>
-    <pubDate>Fri, 04 Dec 2026 13:07:24 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Load Balancer Is Now]]></title>
-    <link>https://goreportify.com/article-pages/news-1796389625909.html</link>
-    <description><![CDATA[The traffic map on the wall at the payments company's war room looked like a district map drawn by someone with a grudge. One availability zone got 61...]]></description>
-    <pubDate>Fri, 04 Dec 2026 13:07:05 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Survey Report Template You Can Fill In Today]]></title>
-    <link>https://goreportify.com/article-pages/blog-survey-report-template.html</link>
-    <description><![CDATA[A good survey report template saves you from the blank page, but only if it forces the right questions. Most free templates are containers: a title, a bar chart, a page of comments. They look finished]]></description>
     <pubDate>Invalid Date</pubDate>
   </item>
 </channel>
