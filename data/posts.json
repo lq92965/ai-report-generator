@@ -1,5 +1,55 @@
 [
     {
+        "id": "project-closure-report-template",
+        "type": "blog",
+        "title": "Project Closure Report Template (Free Copy-Ready Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-21",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project closure report template is a blank framework you fill in once, when a project ends, to record what was delivered, what was accepted, what was spent, and what is still open. Using a fixed tem",
+        "contentFile": "project-closure-report-template.html",
+        "url": "/article-pages/project-closure-report-template.html",
+        "targetKeyword": "project closure report template",
+        "secondaryKeywords": [
+            "project closure template",
+            "project closeout report template",
+            "project completion report template",
+            "free closure report template",
+            "project closure checklist"
+        ],
+        "internalLinks": [
+            "project-report-template",
+            "how-to-write-a-project-review-report",
+            "how-to-write-an-executive-summary"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-project-closure-report",
+        "type": "blog",
+        "title": "How to Write a Project Closure Report (With a Worked Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-21",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A project closure report is the document that formally ends a project. It confirms that the deliverables were handed over, records what the work actually produced, releases the people and budget still",
+        "contentFile": "how-to-write-a-project-closure-report.html",
+        "url": "/article-pages/how-to-write-a-project-closure-report.html",
+        "targetKeyword": "how to write a project closure report",
+        "secondaryKeywords": [
+            "project closure report example",
+            "project closure document",
+            "how to close out a project",
+            "project closeout report",
+            "project completion report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-report",
+            "how-to-write-a-project-status-report",
+            "project-retrospective-template"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1797775624691",
         "type": "blog",
         "title": "The 15-Minute Friday Close: A PM Routine for Ending the Week With Nothing Left Open",
