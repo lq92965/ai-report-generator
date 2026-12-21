@@ -37,11 +37,7 @@ STATIC = [
     ("privacy.html", "monthly", "0.4", today),
     ("terms.html", "monthly", "0.4", today),
     ("security.html", "monthly", "0.4", today),
-    ("account.html", "monthly", "0.3", today),
-    ("history.html", "monthly", "0.3", today),
-    ("profile.html", "monthly", "0.3", today),
     ("templates.html", "monthly", "0.3", today),
-    ("payments.html", "monthly", "0.3", today),
 ]
 
 lines = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -71,11 +67,26 @@ files = [f for f in os.listdir(ap) if f.endswith('.html')]
 MAX_ARTICLE_URLS = 50
 
 def sort_key(f):
+    # Evergreen slug pages (status-report-template.html) are the pages that can
+    # actually rank; timestamped news-/blog- pages are auto-generated commentary
+    # with duplicated titles and near-zero click potential. Give slug pages the
+    # top sitemap slots so crawl priority follows value.
+    evergreen = 1 if not (f.startswith('news-') or f.startswith('blog-')) else 0
     d = by_html.get(f)
     if d:
-        return (1, d, os.path.getmtime(os.path.join(ap, f)))
-    return (0, datetime.date.fromtimestamp(
+        return (evergreen, 1, d, os.path.getmtime(os.path.join(ap, f)))
+    return (evergreen, 0, datetime.date.fromtimestamp(
         os.path.getmtime(os.path.join(ap, f))).isoformat(), os.path.getmtime(os.path.join(ap, f)))
+
+# Skip pages marked noindex (they must not be listed in the sitemap).
+def _is_noindex(fn):
+    try:
+        head = open(os.path.join(ap, fn), encoding='utf-8', errors='ignore').read(4000)
+    except OSError:
+        return False
+    return 'noindex' in head
+
+files = [f for f in files if not _is_noindex(f)]
 
 files.sort(key=sort_key, reverse=True)
 kept = files[:MAX_ARTICLE_URLS]
