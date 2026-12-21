@@ -1,5 +1,35 @@
 [
     {
+        "id": "1797862016742",
+        "type": "blog",
+        "title": "How PMs Use AI to Draft a Release Readiness Report Without Overpromising",
+        "category": "Deep Insights",
+        "date": "2026-12-21",
+        "author": "Michael Chen",
+        "excerpt": "The release is Thursday. You have a 40-line checklist, three teams saying \"green,\" one vendor who hasn't confirmed, and a VP who wants to know if you'...",
+        "contentFile": "blog-1797862016742.md"
+    },
+    {
+        "id": "1797858482495",
+        "type": "blog",
+        "title": "How PMs Use AI to Turn Meeting Notes Into a Status Report (With a Repeatable Prompt)",
+        "category": "Deep Insights",
+        "date": "2026-12-21",
+        "author": "Sarah Jenkins",
+        "excerpt": "The meeting ends at 10:42. By 10:44 you have 900 words of half-sentences, three action items buried in a tangent about the staging environment, and on...",
+        "contentFile": "blog-1797858482495.md"
+    },
+    {
+        "id": "1797858469694",
+        "type": "news",
+        "title": "The API Deprecation Notice Is Now an Eviction Notice",
+        "category": "Tech Radar",
+        "date": "2026-12-21",
+        "author": "Olivia Thorne",
+        "excerpt": "The email arrived on a Tuesday, flagged as \"Product Update,\" and it was four paragraphs long. The first three were cheerful. The fourth said the endpo...",
+        "contentFile": "news-1797858469694.md"
+    },
+    {
         "id": "project-closure-report-template",
         "type": "blog",
         "title": "Project Closure Report Template (Free Copy-Ready Format)",

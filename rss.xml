@@ -5,6 +5,36 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[How PMs Use AI to Draft a Release Readiness Report Without Overpromising]]></title>
+    <link>https://goreportify.com/article-pages/blog-1797862016742.html</link>
+    <description><![CDATA[The release is Thursday. You have a 40-line checklist, three teams saying "green," one vendor who hasn't confirmed, and a VP who wants to know if you'...]]></description>
+    <pubDate>Mon, 21 Dec 2026 14:06:56 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How PMs Use AI to Turn Meeting Notes Into a Status Report (With a Repeatable Prompt)]]></title>
+    <link>https://goreportify.com/article-pages/blog-1797858482495.html</link>
+    <description><![CDATA[The meeting ends at 10:42. By 10:44 you have 900 words of half-sentences, three action items buried in a tangent about the staging environment, and on...]]></description>
+    <pubDate>Mon, 21 Dec 2026 13:08:02 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The API Deprecation Notice Is Now an Eviction Notice]]></title>
+    <link>https://goreportify.com/article-pages/news-1797858469694.html</link>
+    <description><![CDATA[The email arrived on a Tuesday, flagged as "Product Update," and it was four paragraphs long. The first three were cheerful. The fourth said the endpo...]]></description>
+    <pubDate>Mon, 21 Dec 2026 13:07:49 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Project Closure Report Template (Free Copy-Ready Format)]]></title>
+    <link>https://goreportify.com/article-pages/blog-project-closure-report-template.html</link>
+    <description><![CDATA[A project closure report template is a blank framework you fill in once, when a project ends, to record what was delivered, what was accepted, what was spent, and what is still open. Using a fixed tem]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Project Closure Report (With a Worked Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-closure-report.html</link>
+    <description><![CDATA[A project closure report is the document that formally ends a project. It confirms that the deliverables were handed over, records what the work actually produced, releases the people and budget still]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The 15-Minute Friday Close: A PM Routine for Ending the Week With Nothing Left Open]]></title>
     <link>https://goreportify.com/article-pages/blog-1797775624691.html</link>
     <description><![CDATA[It's 4:40 on a Friday. You have three tabs open: a half-written status update, a Slack thread from Tuesday you never answered, and a doc titled "Q3 pl...]]></description>
@@ -274,36 +304,6 @@ Here's the s...]]></description>
     <title><![CDATA[How to Write a Project Report That Shows the Whole Picture]]></title>
     <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-report.html</link>
     <description><![CDATA[A project report and a project status report are not the same document. A status report is a snapshot: where things stand this week. A project report is the wider record: why the work started, what wa]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "Two-Minute Pre-Read": How PMs Turn a Status Meeting Into a Decision Meeting]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796566070597.html</link>
-    <description><![CDATA[The meeting starts. Someone shares their screen. The PM reads the status doc aloud, slide by slide, while eight people check Slack. Twelve minutes in,...]]></description>
-    <pubDate>Sun, 06 Dec 2026 14:07:50 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "Three-Line Update": A PM Format for Stakeholders Who Read on Their Phone]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796562462032.html</link>
-    <description><![CDATA[Marta sends her weekly update at 4:40 on Thursday. By 4:41 her VP has replied with one word: "Good." By Friday morning the CFO has asked a follow-up q...]]></description>
-    <pubDate>Sun, 06 Dec 2026 13:07:42 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Vector Database Is Now a Mining Claim]]></title>
-    <link>https://goreportify.com/article-pages/news-1796562448470.html</link>
-    <description><![CDATA[The pitch deck slide was three words long: "Own the embeddings." Behind it, a seed-stage founder in a rented WeWork conference room explained that his...]]></description>
-    <pubDate>Sun, 06 Dec 2026 13:07:28 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Risk Report Template You Can Use Right Now]]></title>
-    <link>https://goreportify.com/article-pages/blog-risk-report-template.html</link>
-    <description><![CDATA[A risk report template earns its keep by removing decisions from the writing process. When the headings are fixed, you stop asking what to include and start asking what is true. That shift matters bec]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Risk Report That People Actually Act On]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-risk-report.html</link>
-    <description><![CDATA[A risk report is a decision tool, not a compliance exercise. Done well, it tells a manager which problems are worth spending money on this month and who owns each one. Done badly, it is a long list of]]></description>
     <pubDate>Invalid Date</pubDate>
   </item>
 </channel>
