@@ -1,5 +1,35 @@
 [
     {
+        "id": "1797948207903",
+        "type": "blog",
+        "title": "The \"Silent Blockers\" Report: How PMs Surface What Nobody Is Saying Out Loud",
+        "category": "Deep Insights",
+        "date": "2026-12-22",
+        "author": "Sarah Jenkins",
+        "excerpt": "Every project has a shadow status. It's the version that lives in side channels: the Slack DM that starts \"quick question, don't want to derail the st...",
+        "contentFile": "blog-1797948207903.md"
+    },
+    {
+        "id": "1797944609013",
+        "type": "blog",
+        "title": "The Monday Morning Brief: A PM Format for Starting the Week With Alignment",
+        "category": "Deep Insights",
+        "date": "2026-12-22",
+        "author": "Alex Mercer",
+        "excerpt": "Monday, 8:42 a.m. You open your laptop and there are 63 unread messages. Two of them contradict each other about whether the migration is still on for...",
+        "contentFile": "blog-1797944609013.md"
+    },
+    {
+        "id": "1797944593587",
+        "type": "news",
+        "title": "The Onboarding Buddy Is Now a Probation Officer",
+        "category": "Tech Radar",
+        "date": "2026-12-22",
+        "author": "Alex Mercer",
+        "excerpt": "The new hire's first week used to be a welcome. Now it's a surveillance window.\n\nAt a mid-size fintech I spoke with last month, the \"buddy\" assigned t...",
+        "contentFile": "news-1797944593587.md"
+    },
+    {
         "id": "operations-report-template",
         "type": "blog",
         "title": "Operations Report Template (Free Copy-Ready Format)",
