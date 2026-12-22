@@ -1,5 +1,55 @@
 [
     {
+        "id": "operations-report-template",
+        "type": "blog",
+        "title": "Operations Report Template (Free Copy-Ready Format)",
+        "category": "Deep Insights",
+        "date": "2026-12-22",
+        "author": "Reportify AI Editorial",
+        "excerpt": "An operations report template saves you from rebuilding the same document every Monday. The useful version is not a blank page with a title. It is a fixed set of fields that forces the same definition",
+        "contentFile": "operations-report-template.html",
+        "url": "/article-pages/operations-report-template.html",
+        "targetKeyword": "operations report template",
+        "secondaryKeywords": [
+            "operations report template example",
+            "free operations report template",
+            "ops report template",
+            "weekly operations report template",
+            "operational report format"
+        ],
+        "internalLinks": [
+            "status-report-template",
+            "quality-report-template",
+            "how-to-write-a-team-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-an-operations-report",
+        "type": "blog",
+        "title": "How to Write an Operations Report (With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-22",
+        "author": "Reportify AI Editorial",
+        "excerpt": "An operations report is a recurring account of how the machine is running. It answers a narrow set of questions: how much work came in, how much went out, whether service levels held, where capacity r",
+        "contentFile": "how-to-write-an-operations-report.html",
+        "url": "/article-pages/how-to-write-an-operations-report.html",
+        "targetKeyword": "how to write an operations report",
+        "secondaryKeywords": [
+            "operations report example",
+            "operational performance report",
+            "how to write an ops report",
+            "weekly operations report",
+            "operations report format"
+        ],
+        "internalLinks": [
+            "how-to-write-a-status-report",
+            "how-to-write-a-quality-report",
+            "how-to-write-a-business-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1797862016742",
         "type": "blog",
         "title": "How PMs Use AI to Draft a Release Readiness Report Without Overpromising",
