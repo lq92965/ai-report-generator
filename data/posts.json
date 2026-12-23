@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798034650205",
+        "type": "blog",
+        "title": "How PMs Write a Status Report When Three Projects Are On Fire at Once",
+        "category": "Deep Insights",
+        "date": "2026-12-23",
+        "author": "Michael Chen",
+        "excerpt": "Tuesday, 9:40 a.m. You have a status report due at noon, a vendor call at 10, and a Slack thread where two engineers are disagreeing about whether the...",
+        "contentFile": "blog-1798034650205.md"
+    },
+    {
+        "id": "1798031013790",
+        "type": "blog",
+        "title": "The Exception Report: How PMs Report Only What Changed, Broke, or Needs a Decision",
+        "category": "Deep Insights",
+        "date": "2026-12-23",
+        "author": "Michael Chen",
+        "excerpt": "Most status reports fail for a boring reason: they describe work instead of directing attention. Twenty lines of \"on track,\" two buried lines about a...",
+        "contentFile": "blog-1798031013790.md"
+    },
+    {
+        "id": "1798030998511",
+        "type": "news",
+        "title": "The Benchmark Score Is Now a Résumé",
+        "category": "Tech Radar",
+        "date": "2026-12-23",
+        "author": "Jessica Tran",
+        "excerpt": "The model card said 92.4 on SWE-bench Verified. The procurement team printed it, stapled it to a slide, and by Thursday the number was doing work no n...",
+        "contentFile": "news-1798030998511.md"
+    },
+    {
         "id": "board-report-template",
         "type": "blog",
         "title": "Board Report Template (Copy-Ready Structure and Example)",

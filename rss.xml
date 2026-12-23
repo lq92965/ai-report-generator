@@ -5,6 +5,36 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[How PMs Write a Status Report When Three Projects Are On Fire at Once]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798034650205.html</link>
+    <description><![CDATA[Tuesday, 9:40 a.m. You have a status report due at noon, a vendor call at 10, and a Slack thread where two engineers are disagreeing about whether the...]]></description>
+    <pubDate>Wed, 23 Dec 2026 14:04:10 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Exception Report: How PMs Report Only What Changed, Broke, or Needs a Decision]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798031013790.html</link>
+    <description><![CDATA[Most status reports fail for a boring reason: they describe work instead of directing attention. Twenty lines of "on track," two buried lines about a...]]></description>
+    <pubDate>Wed, 23 Dec 2026 13:03:33 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Benchmark Score Is Now a Résumé]]></title>
+    <link>https://goreportify.com/article-pages/news-1798030998511.html</link>
+    <description><![CDATA[The model card said 92.4 on SWE-bench Verified. The procurement team printed it, stapled it to a slide, and by Thursday the number was doing work no n...]]></description>
+    <pubDate>Wed, 23 Dec 2026 13:03:18 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Board Report Template (Copy-Ready Structure and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-board-report-template.html</link>
+    <description><![CDATA[A board report template saves time only if it forces the right discipline. The best templates are not blank boxes for every department to fill in; they are a fixed sequence that puts decisions first, ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Board Report (With Template and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-board-report.html</link>
+    <description><![CDATA[A board report is the recurring package a management team sends to its board of directors before a scheduled meeting. Its job is not to narrate everything that happened last quarter. Its job is to giv]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The "Silent Blockers" Report: How PMs Surface What Nobody Is Saying Out Loud]]></title>
     <link>https://goreportify.com/article-pages/blog-1797948207903.html</link>
     <description><![CDATA[Every project has a shadow status. It's the version that lives in side channels: the Slack DM that starts "quick question, don't want to derail the st...]]></description>
@@ -276,36 +306,6 @@ Here's the s...]]></description>
     <title><![CDATA[Training Report Template: What to Include (With Example)]]></title>
     <link>https://goreportify.com/article-pages/blog-training-report-template.html</link>
     <description><![CDATA[A training report template saves you from staring at a blank page after every course. It fixes the sections, the order, and the level of detail in advance, so two different trainers produce documents ]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Training Report (With a Filled-In Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-training-report.html</link>
-    <description><![CDATA[A training report is a short, factual record of what a learning session delivered. It sits between the sign-in sheet and the business result: it tells a reader who was trained, what was covered, wheth]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[A Practical Playbook for Reader Decisions 12/7-1]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796652421783.html</link>
-    <description><![CDATA[The week is half over. Nothing has shipped. Two things are stuck in review, one vendor hasn't replied, and your main deliverable is 60% done and has b...]]></description>
-    <pubDate>Mon, 07 Dec 2026 14:07:01 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Decision Log: How PMs Record What Was Decided and Why It Keeps Getting Undone]]></title>
-    <link>https://goreportify.com/article-pages/blog-1796648890771.html</link>
-    <description><![CDATA[Three weeks after the architecture review, someone reopens the same debate. The room is different — a new engineer, a stakeholder who missed the first...]]></description>
-    <pubDate>Mon, 07 Dec 2026 13:08:10 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Security Questionnaire Is Now a Confession]]></title>
-    <link>https://goreportify.com/article-pages/news-1796648873855.html</link>
-    <description><![CDATA[The vendor security review arrives as a spreadsheet. Eighty-seven tabs, or four hundred rows if it's the CAIQ. Someone in procurement has given you ni...]]></description>
-    <pubDate>Mon, 07 Dec 2026 13:07:53 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Team Report Template You Can Fill In This Afternoon]]></title>
-    <link>https://goreportify.com/article-pages/blog-team-report-template.html</link>
-    <description><![CDATA[A good template removes the blank-page problem. Instead of deciding what a team report should contain every month, you open the same file, replace the brackets, and spend your time on the part that ma]]></description>
     <pubDate>Invalid Date</pubDate>
   </item>
 </channel>
