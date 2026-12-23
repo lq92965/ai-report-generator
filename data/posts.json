@@ -1,5 +1,55 @@
 [
     {
+        "id": "board-report-template",
+        "type": "blog",
+        "title": "Board Report Template (Copy-Ready Structure and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-23",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A board report template saves time only if it forces the right discipline. The best templates are not blank boxes for every department to fill in; they are a fixed sequence that puts decisions first, ",
+        "contentFile": "board-report-template.html",
+        "url": "/article-pages/board-report-template.html",
+        "targetKeyword": "board report template",
+        "secondaryKeywords": [
+            "board of directors report template",
+            "quarterly board report template",
+            "board packet template",
+            "board meeting report format",
+            "free board report template"
+        ],
+        "internalLinks": [
+            "executive-summary-template",
+            "how-to-write-a-stakeholder-report",
+            "how-to-write-a-business-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-board-report",
+        "type": "blog",
+        "title": "How to Write a Board Report (With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-23",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A board report is the recurring package a management team sends to its board of directors before a scheduled meeting. Its job is not to narrate everything that happened last quarter. Its job is to giv",
+        "contentFile": "how-to-write-a-board-report.html",
+        "url": "/article-pages/how-to-write-a-board-report.html",
+        "targetKeyword": "how to write a board report",
+        "secondaryKeywords": [
+            "board report example",
+            "board of directors report",
+            "board reporting template",
+            "quarterly board report",
+            "board packet format"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "how-to-write-a-business-report",
+            "how-to-write-a-stakeholder-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1797948207903",
         "type": "blog",
         "title": "The \"Silent Blockers\" Report: How PMs Surface What Nobody Is Saying Out Loud",
