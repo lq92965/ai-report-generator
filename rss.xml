@@ -5,6 +5,36 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[How PMs Write a Handoff Note That Survives the First Week of Someone Else's Ownership]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798120998509.html</link>
+    <description><![CDATA[You hand over a project on a Friday. By Wednesday, the new owner has asked you the same question three times, and you're answering Slack messages from...]]></description>
+    <pubDate>Thu, 24 Dec 2026 14:03:18 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How PMs Write a Risk Report That Gets Read Before the Risk Happens]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798117463660.html</link>
+    <description><![CDATA[Most risk reports are written for the archive, not the reader. They get filed, skimmed once, and never opened again — until the risk lands, at which p...]]></description>
+    <pubDate>Thu, 24 Dec 2026 13:04:23 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Model Context Protocol Is Now a Border Wall 12/24-1]]></title>
+    <link>https://goreportify.com/article-pages/news-1798117451686.html</link>
+    <description><![CDATA[A model context protocol server is a small, boring thing: a JSON-RPC process that hands an agent a list of tools and runs them when asked. Two hundred...]]></description>
+    <pubDate>Thu, 24 Dec 2026 13:04:11 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Annual Report Example (Annotated Sample With Numbers)]]></title>
+    <link>https://goreportify.com/article-pages/blog-annual-report-example.html</link>
+    <description><![CDATA[Reading an annual report example is faster than studying an empty template, because a filled-in page shows how much detail belongs in each section and how the numbers should talk to the prose. The sam]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write an Annual Report (Step-by-Step With Template and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-an-annual-report.html</link>
+    <description><![CDATA[An annual report is a yearly record of what an organization set out to do, what actually happened, and where it stands financially at the close of the period. Unlike a weekly or monthly update, it is ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[How PMs Write a Status Report When Three Projects Are On Fire at Once]]></title>
     <link>https://goreportify.com/article-pages/blog-1798034650205.html</link>
     <description><![CDATA[Tuesday, 9:40 a.m. You have a status report due at noon, a vendor call at 10, and a Slack thread where two engineers are disagreeing about whether the...]]></description>
@@ -276,36 +306,6 @@ Here's the s...]]></description>
     <title><![CDATA[Quality Report Template (Copy, Fill In, and Reuse)]]></title>
     <link>https://goreportify.com/article-pages/blog-quality-report-template.html</link>
     <description><![CDATA[A good quality report template does one thing: it makes the next report faster to write and easier to read. Instead of staring at a blank page and inventing a structure each time, you open the same la]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Quality Report (With a Filled-In Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-quality-report.html</link>
-    <description><![CDATA[A quality report is a plain record of how well a product, process, or service met a defined standard over a set period. It is not a mood board and it is not a sales pitch. It tells a reader what you c]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "Change Since Last Time" Report: A PM Format That Makes Progress Visible]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797516414893.html</link>
-    <description><![CDATA[Most status reports describe a state. "The migration is 60% done. QA is in progress. Launch is on track." A reader finishes that and knows roughly whe...]]></description>
-    <pubDate>Thu, 17 Dec 2026 14:06:54 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Meeting That Should Have Been a Memo: How PMs Cut Their Recurring Meetings in Half]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797512837760.html</link>
-    <description><![CDATA[I sat in a thirty-minute "alignment sync" last quarter where four people read their own slides aloud, nobody asked a question, and the only decision w...]]></description>
-    <pubDate>Thu, 17 Dec 2026 13:07:17 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Staging Database Is Now a Crime Scene]]></title>
-    <link>https://goreportify.com/article-pages/news-1797512821807.html</link>
-    <description><![CDATA[The staging database had 4.2 million rows of production data in it. Nobody knew. The seed script had been run once, in 2022, by an engineer who left t...]]></description>
-    <pubDate>Thu, 17 Dec 2026 13:07:01 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Training Report Template: What to Include (With Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-training-report-template.html</link>
-    <description><![CDATA[A training report template saves you from staring at a blank page after every course. It fixes the sections, the order, and the level of detail in advance, so two different trainers produce documents ]]></description>
     <pubDate>Invalid Date</pubDate>
   </item>
 </channel>
