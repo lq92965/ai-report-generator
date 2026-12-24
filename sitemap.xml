@@ -2,286 +2,373 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://goreportify.com/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://goreportify.com/generate.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://goreportify.com/blog.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://goreportify.com/news.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/generate.html</loc>
+    <loc>https://goreportify.com/faq.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://goreportify.com/subscription.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://goreportify.com/usage.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://goreportify.com/contact.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://goreportify.com/privacy.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://goreportify.com/terms.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://goreportify.com/security.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://goreportify.com/templates.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1798034650205.html</loc>
+    <loc>https://goreportify.com/article-pages/annual-report-example.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1798031013790.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-an-annual-report.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/news-1798030998511.html</loc>
+    <loc>https://goreportify.com/article-pages/board-report-template.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-board-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-board-report.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-board-report.html</loc>
+    <loc>https://goreportify.com/article-pages/operations-report-template.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797948207903.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-an-operations-report.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797944609013.html</loc>
+    <loc>https://goreportify.com/article-pages/project-closure-report-template.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/news-1797944593587.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-project-closure-report.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-operations-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/interview-report-template.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-an-operations-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-an-interview-report.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797862016742.html</loc>
+    <loc>https://goreportify.com/article-pages/case-study-template.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797858482495.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-case-study.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/news-1797858469694.html</loc>
+    <loc>https://goreportify.com/article-pages/business-report-template.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-project-closure-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-business-report.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-project-closure-report.html</loc>
+    <loc>https://goreportify.com/article-pages/project-retrospective-template.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797775624691.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-project-retrospective.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797772031990.html</loc>
+    <loc>https://goreportify.com/article-pages/stakeholder-report-template.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/news-1797772017968.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-stakeholder-report.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-interview-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/project-review-report-template.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-an-interview-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-project-review-report.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-case-study-template.html</loc>
+    <loc>https://goreportify.com/article-pages/security-report-template.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-case-study.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-security-report.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797689271417.html</loc>
+    <loc>https://goreportify.com/article-pages/project-audit-report-template.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797685684070.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-project-audit-report.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/news-1797685672232.html</loc>
+    <loc>https://goreportify.com/article-pages/budget-variance-report-template.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797602828917.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-budget-variance-report.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797599230617.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-compliance-report.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/news-1797599217051.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-feasibility-report.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-business-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/quality-report-template.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-business-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-quality-report.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-project-retrospective-template.html</loc>
+    <loc>https://goreportify.com/article-pages/training-report-template.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-project-retrospective.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-training-report.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-stakeholder-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/project-report-template.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-stakeholder-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-project-report.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-project-review-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/team-report-template.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-project-review-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-team-report.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-security-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/budget-report-template.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-security-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-budget-report.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-project-audit-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/risk-report-template.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-project-audit-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-risk-report.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-budget-variance-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/survey-report-template.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-budget-variance-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-survey-report.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-compliance-report.html</loc>
+    <loc>https://goreportify.com/article-pages/research-report-template.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-feasibility-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-research-report.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-quality-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/marketing-report-template.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-how-to-write-a-quality-report.html</loc>
+    <loc>https://goreportify.com/article-pages/how-to-write-a-marketing-report.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797516414893.html</loc>
+    <loc>https://goreportify.com/article-pages/status-report-checklist.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-1797512837760.html</loc>
+    <loc>https://goreportify.com/article-pages/project-status-report-outline.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/news-1797512821807.html</loc>
+    <loc>https://goreportify.com/article-pages/quarterly-report-format.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goreportify.com/article-pages/blog-training-report-template.html</loc>
+    <loc>https://goreportify.com/article-pages/project-status-report-summary.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -1,5 +1,55 @@
 [
     {
+        "id": "annual-report-example",
+        "type": "blog",
+        "title": "Annual Report Example (Annotated Sample With Numbers)",
+        "category": "Deep Insights",
+        "date": "2026-12-24",
+        "author": "Reportify AI Editorial",
+        "excerpt": "Reading an annual report example is faster than studying an empty template, because a filled-in page shows how much detail belongs in each section and how the numbers should talk to the prose. The sam",
+        "contentFile": "annual-report-example.html",
+        "url": "/article-pages/annual-report-example.html",
+        "targetKeyword": "annual report example",
+        "secondaryKeywords": [
+            "annual business report example",
+            "annual report sample",
+            "small business annual report example",
+            "annual report example with numbers",
+            "annual performance report example"
+        ],
+        "internalLinks": [
+            "annual-report-template",
+            "how-to-write-a-business-report",
+            "how-to-write-a-financial-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-an-annual-report",
+        "type": "blog",
+        "title": "How to Write an Annual Report (Step-by-Step With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-24",
+        "author": "Reportify AI Editorial",
+        "excerpt": "An annual report is a yearly record of what an organization set out to do, what actually happened, and where it stands financially at the close of the period. Unlike a weekly or monthly update, it is ",
+        "contentFile": "how-to-write-an-annual-report.html",
+        "url": "/article-pages/how-to-write-an-annual-report.html",
+        "targetKeyword": "how to write an annual report",
+        "secondaryKeywords": [
+            "annual report writing guide",
+            "annual report structure",
+            "how to prepare an annual report",
+            "annual business report",
+            "annual report sections"
+        ],
+        "internalLinks": [
+            "annual-report-template",
+            "how-to-write-a-financial-report",
+            "how-to-write-an-executive-summary"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1798034650205",
         "type": "blog",
         "title": "How PMs Write a Status Report When Three Projects Are On Fire at Once",
