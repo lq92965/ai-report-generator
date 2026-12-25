@@ -1,5 +1,55 @@
 [
     {
+        "id": "activity-report-template",
+        "type": "blog",
+        "title": "Activity Report Template (Copy-Ready With Filled-In Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-25",
+        "author": "Reportify AI Editorial",
+        "excerpt": "An activity report template saves you from rebuilding the same table every week or month. Instead of deciding what to include each time, you drop dates, attendance counts, and outputs into a fixed set",
+        "contentFile": "activity-report-template.html",
+        "url": "/article-pages/activity-report-template.html",
+        "targetKeyword": "activity report template",
+        "secondaryKeywords": [
+            "free activity report template",
+            "monthly activity report template",
+            "weekly activity report template",
+            "activity report format",
+            "nonprofit activity report template"
+        ],
+        "internalLinks": [
+            "how-to-write-a-status-report",
+            "status-report-template",
+            "report-writing-format"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-an-activity-report",
+        "type": "blog",
+        "title": "How to Write an Activity Report (Step-by-Step With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-25",
+        "author": "Reportify AI Editorial",
+        "excerpt": "An activity report is a factual record of what a team, program, or organization did during a defined period. It lists the work carried out, the people or groups reached, the outputs produced, and the ",
+        "contentFile": "how-to-write-an-activity-report.html",
+        "url": "/article-pages/how-to-write-an-activity-report.html",
+        "targetKeyword": "how to write an activity report",
+        "secondaryKeywords": [
+            "activity report writing guide",
+            "what is an activity report",
+            "activity report format",
+            "program activity report",
+            "how to prepare an activity report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-status-report",
+            "progress-report-template",
+            "how-to-write-a-work-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1798120998509",
         "type": "blog",
         "title": "How PMs Write a Handoff Note That Survives the First Week of Someone Else's Ownership",
