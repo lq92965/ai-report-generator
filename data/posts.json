@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798207400728",
+        "type": "blog",
+        "title": "The Scroll-Stopper Status Email: How PMs Get Updates Read on a Phone",
+        "category": "Deep Insights",
+        "date": "2026-12-25",
+        "author": "Emily Rostova",
+        "excerpt": "Most status updates die in a notification tray. You spent forty minutes on it, and the reader gives it four seconds of thumb-scrolling before deciding...",
+        "contentFile": "blog-1798207400728.md"
+    },
+    {
+        "id": "1798203825275",
+        "type": "blog",
+        "title": "How PM Teams Can Improve Filters Outcomes",
+        "category": "Deep Insights",
+        "date": "2026-12-25",
+        "author": "Olivia Thorne",
+        "excerpt": "The launch email went out at 9:02 a.m. By 9:40 the support queue had eleven tickets, all asking the same thing: \"Is this live for me or not?\"\n\nThe fea...",
+        "contentFile": "blog-1798203825275.md"
+    },
+    {
+        "id": "1798203810239",
+        "type": "news",
+        "title": "The Dependency License Is Now a Draft Notice",
+        "category": "Tech Radar",
+        "date": "2026-12-25",
+        "author": "Marcus Webb",
+        "excerpt": "A procurement lawyer in Frankfurt opens a spreadsheet and finds her employer's name in row 4,112. It sits in a column labeled \"commercial users,\" next...",
+        "contentFile": "news-1798203810239.md"
+    },
+    {
         "id": "activity-report-template",
         "type": "blog",
         "title": "Activity Report Template (Copy-Ready With Filled-In Example)",
