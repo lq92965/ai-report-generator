@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798293807607",
+        "type": "blog",
+        "title": "The Weekly Report That Writes Itself: A PM's System for Turning Raw Notes Into a Published Update",
+        "category": "Deep Insights",
+        "date": "2026-12-26",
+        "author": "Alex Mercer",
+        "excerpt": "Most PMs don't have a reporting problem. They have a collection problem.\n\nThink about the last status update you sent. Where did the content actually...",
+        "contentFile": "blog-1798293807607.md"
+    },
+    {
+        "id": "1798290207544",
+        "type": "blog",
+        "title": "The Pre-Mortem Memo: How PMs Report on a Project Before It Fails",
+        "category": "Deep Insights",
+        "date": "2026-12-26",
+        "author": "Marcus Webb",
+        "excerpt": "Two weeks before launch, the payments migration looked fine. Green dashboard, no escalations, standup under ten minutes. Then the cutover ran four hou...",
+        "contentFile": "blog-1798290207544.md"
+    },
+    {
+        "id": "1798290193698",
+        "type": "news",
+        "title": "The Synthetic Dataset Is Now a Hostile Witness",
+        "category": "Tech Radar",
+        "date": "2026-12-26",
+        "author": "Alex Mercer",
+        "excerpt": "The deposition lasted four hours, and the witness never blinked. It was a language model, subpoenaed in a copyright suit, and opposing counsel spent t...",
+        "contentFile": "news-1798290193698.md"
+    },
+    {
         "id": "1798207400728",
         "type": "blog",
         "title": "The Scroll-Stopper Status Email: How PMs Get Updates Read on a Phone",

@@ -5,6 +5,26 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The Weekly Report That Writes Itself: A PM's System for Turning Raw Notes Into a Published Update]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798293807607.html</link>
+    <description><![CDATA[Most PMs don't have a reporting problem. They have a collection problem.
+
+Think about the last status update you sent. Where did the content actually...]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:03:27 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Pre-Mortem Memo: How PMs Report on a Project Before It Fails]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798290207544.html</link>
+    <description><![CDATA[Two weeks before launch, the payments migration looked fine. Green dashboard, no escalations, standup under ten minutes. Then the cutover ran four hou...]]></description>
+    <pubDate>Sat, 26 Dec 2026 13:03:27 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Synthetic Dataset Is Now a Hostile Witness]]></title>
+    <link>https://goreportify.com/article-pages/news-1798290193698.html</link>
+    <description><![CDATA[The deposition lasted four hours, and the witness never blinked. It was a language model, subpoenaed in a copyright suit, and opposing counsel spent t...]]></description>
+    <pubDate>Sat, 26 Dec 2026 13:03:13 GMT</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The Scroll-Stopper Status Email: How PMs Get Updates Read on a Phone]]></title>
     <link>https://goreportify.com/article-pages/blog-1798207400728.html</link>
     <description><![CDATA[Most status updates die in a notification tray. You spent forty minutes on it, and the reader gives it four seconds of thumb-scrolling before deciding...]]></description>
@@ -290,24 +310,6 @@ Here's the s...]]></description>
     <title><![CDATA[Security Report Template (Free Copy-Ready Format)]]></title>
     <link>https://goreportify.com/article-pages/blog-security-report-template.html</link>
     <description><![CDATA[A security report template is a fixed set of headings that makes a variable set of findings easy to read. The headings matter more than they look. They stop the author from jumping from a scan result ]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Security Report (With a Worked Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-security-report.html</link>
-    <description><![CDATA[A security report is a plain record of three things: what you checked, what you found, and what needs to change. That sounds simple, but the format carries real weight. The same document may be read b]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Project Audit Report Template (Free Copy-Ready Format)]]></title>
-    <link>https://goreportify.com/article-pages/blog-project-audit-report-template.html</link>
-    <description><![CDATA[A project audit report template saves you from staring at a blank page and guessing what an auditor is supposed to cover. A good template does two things at once: it forces you to record evidence for ]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Project Audit Report (With a Worked Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-audit-report.html</link>
-    <description><![CDATA[A project audit report is an independent check on how a project was run. It looks back at scope, schedule, budget, process, and outcomes, then answers one question: did the work deliver what it promis]]></description>
     <pubDate>Invalid Date</pubDate>
   </item>
 </channel>
