@@ -1,5 +1,105 @@
 [
     {
+        "id": "client-report-template",
+        "type": "blog",
+        "title": "Client Report Template (Copy-Ready Format With Filled Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-27",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A client report template gives every monthly or quarterly edition the same shape, so the reader can find the results, the spend, and the open decision without rereading the whole document. It is a wor",
+        "contentFile": "client-report-template.html",
+        "url": "/article-pages/client-report-template.html",
+        "targetKeyword": "client report template",
+        "secondaryKeywords": [
+            "monthly client report template",
+            "client account report template",
+            "client reporting template",
+            "client report format",
+            "client report example"
+        ],
+        "internalLinks": [
+            "status-report-template",
+            "how-to-write-an-executive-summary",
+            "report-writing-format"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-client-report",
+        "type": "blog",
+        "title": "How to Write a Client Report (Step-by-Step With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-27",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A client report is a recurring account summary sent to the person paying for the work. It connects the effort spent to the outcomes produced, names the problems that need attention, and states what th",
+        "contentFile": "how-to-write-a-client-report.html",
+        "url": "/article-pages/how-to-write-a-client-report.html",
+        "targetKeyword": "how to write a client report",
+        "secondaryKeywords": [
+            "client report format",
+            "monthly client report",
+            "client progress report",
+            "account review report",
+            "how to prepare a client report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-stakeholder-report",
+            "how-to-write-a-business-report",
+            "how-to-write-a-project-status-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "service-report-template",
+        "type": "blog",
+        "title": "Service Report Template (Copy-Ready Format With Filled Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-27",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A service report template gives every monthly edition the same structure, so the client can find the SLA number, the hours used, and the open issue in the same place each time. Consistency is the poin",
+        "contentFile": "service-report-template.html",
+        "url": "/article-pages/service-report-template.html",
+        "targetKeyword": "service report template",
+        "secondaryKeywords": [
+            "monthly service report template",
+            "client service report template",
+            "service delivery report template",
+            "service report format",
+            "service report example"
+        ],
+        "internalLinks": [
+            "activity-report-template",
+            "how-to-write-a-project-report",
+            "how-to-write-a-formal-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-service-report",
+        "type": "blog",
+        "title": "How to Write a Service Report (Step-by-Step With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-27",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A service report is a periodic account of what a provider delivered under an agreed scope, how well it met the service levels, and what happens next. Agencies, managed-service providers, contractors, ",
+        "contentFile": "how-to-write-a-service-report.html",
+        "url": "/article-pages/how-to-write-a-service-report.html",
+        "targetKeyword": "how to write a service report",
+        "secondaryKeywords": [
+            "service report format",
+            "monthly service report",
+            "client service report",
+            "service delivery report",
+            "how to prepare a service report"
+        ],
+        "internalLinks": [
+            "how-to-write-a-status-report",
+            "how-to-write-an-activity-report",
+            "how-to-write-a-stakeholder-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1798293807607",
         "type": "blog",
         "title": "The Weekly Report That Writes Itself: A PM's System for Turning Raw Notes Into a Published Update",
