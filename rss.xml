@@ -5,6 +5,48 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The Two-Line Report: How PMs Write Updates Nobody Has to Open]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798380200711.html</link>
+    <description><![CDATA[Most status reports get read the way people read terms of service. Someone sees the subject line, decides it's probably fine, and moves on. That's not...]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:03:20 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Escalation Email: How PMs Write Up a Problem So Someone With Authority Can Fix It]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798376669302.html</link>
+    <description><![CDATA[You've got a problem you can't solve yourself. Maybe the vendor missed a deadline that puts a launch at risk, or a dependency team quietly deprioritiz...]]></description>
+    <pubDate>Sun, 27 Dec 2026 13:04:29 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Open Source License Is Now a Draft Notice]]></title>
+    <link>https://goreportify.com/article-pages/news-1798376651231.html</link>
+    <description><![CDATA[Six months ago the maintainer of a mid-sized logging library merged a pull request that touched four files and added eleven lines. The change was not...]]></description>
+    <pubDate>Sun, 27 Dec 2026 13:04:11 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Client Report Template (Copy-Ready Format With Filled Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-client-report-template.html</link>
+    <description><![CDATA[A client report template gives every monthly or quarterly edition the same shape, so the reader can find the results, the spend, and the open decision without rereading the whole document. It is a wor]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Client Report (Step-by-Step With Template and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-client-report.html</link>
+    <description><![CDATA[A client report is a recurring account summary sent to the person paying for the work. It connects the effort spent to the outcomes produced, names the problems that need attention, and states what th]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Service Report Template (Copy-Ready Format With Filled Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-service-report-template.html</link>
+    <description><![CDATA[A service report template gives every monthly edition the same structure, so the client can find the SLA number, the hours used, and the open issue in the same place each time. Consistency is the poin]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Service Report (Step-by-Step With Template and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-service-report.html</link>
+    <description><![CDATA[A service report is a periodic account of what a provider delivered under an agreed scope, how well it met the service levels, and what happens next. Agencies, managed-service providers, contractors, ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The Weekly Report That Writes Itself: A PM's System for Turning Raw Notes Into a Published Update]]></title>
     <link>https://goreportify.com/article-pages/blog-1798293807607.html</link>
     <description><![CDATA[Most PMs don't have a reporting problem. They have a collection problem.
@@ -268,48 +310,6 @@ Here's the s...]]></description>
     <title><![CDATA[How to Write a Business Report (With a Worked Example)]]></title>
     <link>https://goreportify.com/article-pages/blog-how-to-write-a-business-report.html</link>
     <description><![CDATA[A business report turns raw activity into a decision. It tells a reader what happened, why it matters, and what should happen next. The charts, tables, and appendices exist only to make those three th]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Project Retrospective Template (With a Filled-In Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-project-retrospective-template.html</link>
-    <description><![CDATA[A project retrospective template gives a team a fixed set of questions to answer after the work ends. The value is not the formatting. It is that a shared structure keeps the conversation honest and c]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Project Retrospective (With a Worked Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-retrospective.html</link>
-    <description><![CDATA[A project retrospective is a short written record of how the work actually went: what helped, what got in the way, and what the team will do differently next time. It is a learning document, not a sco]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Stakeholder Report Template (Free Copy-Ready Format)]]></title>
-    <link>https://goreportify.com/article-pages/blog-stakeholder-report-template.html</link>
-    <description><![CDATA[A stakeholder report template gives you a fixed shape for the update you send to sponsors, clients, and partners. Using the same structure every cycle means readers know exactly where to find the stat]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Stakeholder Report (With a Worked Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-stakeholder-report.html</link>
-    <description><![CDATA[A stakeholder report is a short, structured update written for people who have a stake in a project but do not work on it day to day. Executives, clients, investors, partners, and internal teams each ]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Project Review Report Template (Free Copy-Ready Format)]]></title>
-    <link>https://goreportify.com/article-pages/blog-project-review-report-template.html</link>
-    <description><![CDATA[A project review report template saves you from rebuilding the same document every time a phase ends. The useful ones are not blank pages; they are a fixed set of sections that force the same question]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Project Review Report (With a Worked Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-review-report.html</link>
-    <description><![CDATA[A project review report is the written record of a structured look back at a project, or at one completed phase of it. It answers four questions: what was promised, what was actually delivered, why th]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Security Report Template (Free Copy-Ready Format)]]></title>
-    <link>https://goreportify.com/article-pages/blog-security-report-template.html</link>
-    <description><![CDATA[A security report template is a fixed set of headings that makes a variable set of findings easy to read. The headings matter more than they look. They stop the author from jumping from a scan result ]]></description>
     <pubDate>Invalid Date</pubDate>
   </item>
 </channel>

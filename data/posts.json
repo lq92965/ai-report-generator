@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798380200711",
+        "type": "blog",
+        "title": "The Two-Line Report: How PMs Write Updates Nobody Has to Open",
+        "category": "Deep Insights",
+        "date": "2026-12-27",
+        "author": "Alex Mercer",
+        "excerpt": "Most status reports get read the way people read terms of service. Someone sees the subject line, decides it's probably fine, and moves on. That's not...",
+        "contentFile": "blog-1798380200711.md"
+    },
+    {
+        "id": "1798376669302",
+        "type": "blog",
+        "title": "The Escalation Email: How PMs Write Up a Problem So Someone With Authority Can Fix It",
+        "category": "Deep Insights",
+        "date": "2026-12-27",
+        "author": "Jessica Tran",
+        "excerpt": "You've got a problem you can't solve yourself. Maybe the vendor missed a deadline that puts a launch at risk, or a dependency team quietly deprioritiz...",
+        "contentFile": "blog-1798376669302.md"
+    },
+    {
+        "id": "1798376651231",
+        "type": "news",
+        "title": "The Open Source License Is Now a Draft Notice",
+        "category": "Tech Radar",
+        "date": "2026-12-27",
+        "author": "Alex Mercer",
+        "excerpt": "Six months ago the maintainer of a mid-sized logging library merged a pull request that touched four files and added eleven lines. The change was not...",
+        "contentFile": "news-1798376651231.md"
+    },
+    {
         "id": "client-report-template",
         "type": "blog",
         "title": "Client Report Template (Copy-Ready Format With Filled Example)",
