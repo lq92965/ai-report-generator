@@ -1,5 +1,55 @@
 [
     {
+        "id": "field-report-template",
+        "type": "blog",
+        "title": "Field Report Template (Copy-Ready Format With Filled Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-28",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A field report template gives every inspector, technician, and representative the same page layout for recording a site visit. When four people file four different formats, a supervisor cannot compare",
+        "contentFile": "field-report-template.html",
+        "url": "/article-pages/field-report-template.html",
+        "targetKeyword": "field report template",
+        "secondaryKeywords": [
+            "field visit report template",
+            "field report format",
+            "site visit report template",
+            "inspection report template",
+            "field report example"
+        ],
+        "internalLinks": [
+            "activity-report-template",
+            "how-to-write-a-formal-report",
+            "report-writing-format"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-field-report",
+        "type": "blog",
+        "title": "How to Write a Field Report (Step-by-Step With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-28",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A field report records what someone saw, checked, or fixed at a location away from the office. Site inspectors, field technicians, safety officers, sales reps, aid workers, and research teams all file",
+        "contentFile": "how-to-write-a-field-report.html",
+        "url": "/article-pages/how-to-write-a-field-report.html",
+        "targetKeyword": "how to write a field report",
+        "secondaryKeywords": [
+            "field report format",
+            "field visit report",
+            "on-site field report example",
+            "field observation report",
+            "how to prepare a field report"
+        ],
+        "internalLinks": [
+            "how-to-write-an-activity-report",
+            "how-to-write-a-service-report",
+            "how-to-write-an-incident-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1798380200711",
         "type": "blog",
         "title": "The Two-Line Report: How PMs Write Updates Nobody Has to Open",
