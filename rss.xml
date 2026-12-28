@@ -5,6 +5,38 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The Dependency Report: How PMs Write Up What They Need From Other Teams Without Starting a War]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798466600575.html</link>
+    <description><![CDATA[You need the payments team to ship an API change by the 14th. They've told you "we'll see." You've asked twice in Slack. Nothing.
+
+So you write a repo...]]></description>
+    <pubDate>Mon, 28 Dec 2026 14:03:20 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Blameless Bug Report: How PMs Write Up a Defect So Engineering Fixes It Fast]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798463016336.html</link>
+    <description><![CDATA[A defect ticket lands in the queue at 4:52 p.m. Friday. The title reads "Login broken." The description is a screenshot of a spinner. By Monday, three...]]></description>
+    <pubDate>Mon, 28 Dec 2026 13:03:36 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Model Evaluation Is Now a Deposition]]></title>
+    <link>https://goreportify.com/article-pages/news-1798463001303.html</link>
+    <description><![CDATA[The demo went fine. The customer asked how the system handled a billing dispute with a duplicate charge, and the assistant produced a paragraph that s...]]></description>
+    <pubDate>Mon, 28 Dec 2026 13:03:21 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Field Report Template (Copy-Ready Format With Filled Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-field-report-template.html</link>
+    <description><![CDATA[A field report template gives every inspector, technician, and representative the same page layout for recording a site visit. When four people file four different formats, a supervisor cannot compare]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Field Report (Step-by-Step With Template and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-field-report.html</link>
+    <description><![CDATA[A field report records what someone saw, checked, or fixed at a location away from the office. Site inspectors, field technicians, safety officers, sales reps, aid workers, and research teams all file]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The Two-Line Report: How PMs Write Updates Nobody Has to Open]]></title>
     <link>https://goreportify.com/article-pages/blog-1798380200711.html</link>
     <description><![CDATA[Most status reports get read the way people read terms of service. Someone sees the subject line, decides it's probably fine, and moves on. That's not...]]></description>
@@ -279,38 +311,6 @@ At a mid-size fintech I spoke with last month, the "buddy" assigned t...]]></des
     <link>https://goreportify.com/article-pages/news-1797685672232.html</link>
     <description><![CDATA[The finance team found out about the GPU cluster on a Tuesday. Not from the platform team, not from a budget review — from a snowballing invoice that...]]></description>
     <pubDate>Sat, 19 Dec 2026 13:07:52 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Decision-Ready Update: How PMs Stop Writing Reports Nobody Acts On]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797602828917.html</link>
-    <description><![CDATA[Most status reports die a quiet death. You spend forty minutes assembling a tidy narrative, hit send, and get two thumbs-up emoji. Nobody asks a quest...]]></description>
-    <pubDate>Fri, 18 Dec 2026 14:07:08 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The One-Slide Steering Deck: How PMs Report to Executives in Five Minutes]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797599230617.html</link>
-    <description><![CDATA[The steering committee starts at 9:00. At 9:06 someone says, "So are we on track?" and you realize the deck you spent Tuesday building answered every...]]></description>
-    <pubDate>Fri, 18 Dec 2026 13:07:10 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Changelog Is Now a Witness Statement]]></title>
-    <link>https://goreportify.com/article-pages/news-1797599217051.html</link>
-    <description><![CDATA[Every engineering org keeps a changelog. Most of them are lies of omission, and that was fine until the omissions started costing money.
-
-Here's the s...]]></description>
-    <pubDate>Fri, 18 Dec 2026 13:06:57 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Business Report Template (Free Copy-Ready Format)]]></title>
-    <link>https://goreportify.com/article-pages/blog-business-report-template.html</link>
-    <description><![CDATA[A business report template saves you from the blank page and from a more expensive problem: guessing what your reader expects. A good template settles the structure before you write, so the time you s]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Business Report (With a Worked Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-business-report.html</link>
-    <description><![CDATA[A business report turns raw activity into a decision. It tells a reader what happened, why it matters, and what should happen next. The charts, tables, and appendices exist only to make those three th]]></description>
-    <pubDate>Invalid Date</pubDate>
   </item>
 </channel>
 </rss>

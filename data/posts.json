@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798466600575",
+        "type": "blog",
+        "title": "The Dependency Report: How PMs Write Up What They Need From Other Teams Without Starting a War",
+        "category": "Deep Insights",
+        "date": "2026-12-28",
+        "author": "David Sterling",
+        "excerpt": "You need the payments team to ship an API change by the 14th. They've told you \"we'll see.\" You've asked twice in Slack. Nothing.\n\nSo you write a repo...",
+        "contentFile": "blog-1798466600575.md"
+    },
+    {
+        "id": "1798463016336",
+        "type": "blog",
+        "title": "The Blameless Bug Report: How PMs Write Up a Defect So Engineering Fixes It Fast",
+        "category": "Deep Insights",
+        "date": "2026-12-28",
+        "author": "Jessica Tran",
+        "excerpt": "A defect ticket lands in the queue at 4:52 p.m. Friday. The title reads \"Login broken.\" The description is a screenshot of a spinner. By Monday, three...",
+        "contentFile": "blog-1798463016336.md"
+    },
+    {
+        "id": "1798463001303",
+        "type": "news",
+        "title": "The Model Evaluation Is Now a Deposition",
+        "category": "Tech Radar",
+        "date": "2026-12-28",
+        "author": "Emily Rostova",
+        "excerpt": "The demo went fine. The customer asked how the system handled a billing dispute with a duplicate charge, and the assistant produced a paragraph that s...",
+        "contentFile": "news-1798463001303.md"
+    },
+    {
         "id": "field-report-template",
         "type": "blog",
         "title": "Field Report Template (Copy-Ready Format With Filled Example)",
