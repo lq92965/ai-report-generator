@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798553001359",
+        "type": "blog",
+        "title": "Fixing Reporting Workflows with Better Launch",
+        "category": "Deep Insights",
+        "date": "2026-12-29",
+        "author": "Olivia Thorne",
+        "excerpt": "The email goes out at 9:02 a.m. By 9:40 it has been forwarded four times, and the fourth recipient is a VP who reads only the first two lines. She rep...",
+        "contentFile": "blog-1798553001359.md"
+    },
+    {
+        "id": "1798549404180",
+        "type": "blog",
+        "title": "The AI Meeting Recap That Doesn't Embarrass You: A PM's Checklist",
+        "category": "Deep Insights",
+        "date": "2026-12-29",
+        "author": "Olivia Thorne",
+        "excerpt": "The transcript is 4,200 words. The meeting ended forty minutes ago. You paste it into an AI tool, it spits out a tidy summary, you send it, and by 4:1...",
+        "contentFile": "blog-1798549404180.md"
+    },
+    {
+        "id": "1798549392918",
+        "type": "news",
+        "title": "The Incident Channel Is Now a Crime Scene Tape",
+        "category": "Tech Radar",
+        "date": "2026-12-29",
+        "author": "Olivia Thorne",
+        "excerpt": "At 2:14 a.m. on a Tuesday, a payments engineer named Priya opened the incident Slack channel and typed the sentence that will follow her for the next...",
+        "contentFile": "news-1798549392918.md"
+    },
+    {
         "id": "1798466600575",
         "type": "blog",
         "title": "The Dependency Report: How PMs Write Up What They Need From Other Teams Without Starting a War",

@@ -15,6 +15,15 @@
 
 ## All Articles
 
+- [Fixing Reporting Workflows with Better Launch](https://goreportify.com/article-pages/blog-1798553001359.html)
+  - Type: Deep Insights | Date: 2026-12-29 | Author: Olivia Thorne
+  - The email goes out at 9:02 a.m. By 9:40 it has been forwarded four times, and the fourth recipient is a VP who reads only the first two lines. She rep...
+- [The AI Meeting Recap That Doesn't Embarrass You: A PM's Checklist](https://goreportify.com/article-pages/blog-1798549404180.html)
+  - Type: Deep Insights | Date: 2026-12-29 | Author: Olivia Thorne
+  - The transcript is 4,200 words. The meeting ended forty minutes ago. You paste it into an AI tool, it spits out a tidy summary, you send it, and by 4:1...
+- [The Incident Channel Is Now a Crime Scene Tape](https://goreportify.com/article-pages/news-1798549392918.html)
+  - Type: Tech Radar | Date: 2026-12-29 | Author: Olivia Thorne
+  - At 2:14 a.m. on a Tuesday, a payments engineer named Priya opened the incident Slack channel and typed the sentence that will follow her for the next...
 - [The Dependency Report: How PMs Write Up What They Need From Other Teams Without Starting a War](https://goreportify.com/article-pages/blog-1798466600575.html)
   - Type: Deep Insights | Date: 2026-12-28 | Author: David Sterling
   - You need the payments team to ship an API change by the 14th. They've told you "we'll see." You've asked twice in Slack. Nothing.
@@ -3369,4 +3378,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 1104 articles (658 blog + 446 news) + 8 core pages._
+_Total: 1107 articles (660 blog + 447 news) + 8 core pages._
