@@ -1,5 +1,55 @@
 [
     {
+        "id": "deployment-report-template",
+        "type": "blog",
+        "title": "Deployment Report Template (Copy-Ready Format With Filled Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-29",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A deployment report template gives every engineer the same page for documenting a release. Without one, one person writes three lines in a chat channel, another pastes a CI log, and a third files noth",
+        "contentFile": "deployment-report-template.html",
+        "url": "/article-pages/deployment-report-template.html",
+        "targetKeyword": "deployment report template",
+        "secondaryKeywords": [
+            "release report template",
+            "production deployment template",
+            "deployment checklist report",
+            "software deployment report format",
+            "deployment summary template"
+        ],
+        "internalLinks": [
+            "project-report-template",
+            "how-to-write-a-quality-report",
+            "how-to-write-a-risk-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-deployment-report",
+        "type": "blog",
+        "title": "How to Write a Deployment Report (Step-by-Step With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-29",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A deployment report is the written record of one release pushed into an environment. It states what changed, who approved the change, how the team checked the result, and what the system looked like a",
+        "contentFile": "how-to-write-a-deployment-report.html",
+        "url": "/article-pages/how-to-write-a-deployment-report.html",
+        "targetKeyword": "how to write a deployment report",
+        "secondaryKeywords": [
+            "deployment report format",
+            "release deployment report",
+            "production deployment report example",
+            "deployment summary report",
+            "how to document a deployment"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "how-to-write-an-incident-report",
+            "how-to-write-a-project-closure-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1798553001359",
         "type": "blog",
         "title": "Fixing Reporting Workflows with Better Launch",
