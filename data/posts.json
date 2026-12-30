@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798639405876",
+        "type": "blog",
+        "title": "The Stakeholder Update That Survives a Forward: How PMs Write Status Others Can Pass Along",
+        "category": "Deep Insights",
+        "date": "2026-12-30",
+        "author": "Olivia Thorne",
+        "excerpt": "Your update gets forwarded. That's the whole job.\n\nNot read. Not skimmed. Forwarded — by your VP to their VP, by a sales lead to a customer, by an eng...",
+        "contentFile": "blog-1798639405876.md"
+    },
+    {
+        "id": "1798635840215",
+        "type": "blog",
+        "title": "The Data Quality Report: How PMs Write Up Numbers They Don't Trust Yet",
+        "category": "Deep Insights",
+        "date": "2026-12-30",
+        "author": "Olivia Thorne",
+        "excerpt": "You open the dashboard on a Tuesday morning and the activation rate has dropped nine points overnight. Nobody shipped anything. Nobody touched the fun...",
+        "contentFile": "blog-1798635840215.md"
+    },
+    {
+        "id": "1798635826067",
+        "type": "news",
+        "title": "The Escape Hatch Is Now an Admission of Guilt",
+        "category": "Tech Radar",
+        "date": "2026-12-30",
+        "author": "Jessica Tran",
+        "excerpt": "The room smelled like burnt coffee and cold pizza. Nine engineers around a conference table, and the only sound was someone's laptop fan. The CTO had...",
+        "contentFile": "news-1798635826067.md"
+    },
+    {
         "id": "deployment-report-template",
         "type": "blog",
         "title": "Deployment Report Template (Copy-Ready Format With Filled Example)",

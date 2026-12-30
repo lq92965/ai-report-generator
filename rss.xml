@@ -5,6 +5,38 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The Stakeholder Update That Survives a Forward: How PMs Write Status Others Can Pass Along]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798639405876.html</link>
+    <description><![CDATA[Your update gets forwarded. That's the whole job.
+
+Not read. Not skimmed. Forwarded — by your VP to their VP, by a sales lead to a customer, by an eng...]]></description>
+    <pubDate>Wed, 30 Dec 2026 14:03:25 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Data Quality Report: How PMs Write Up Numbers They Don't Trust Yet]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798635840215.html</link>
+    <description><![CDATA[You open the dashboard on a Tuesday morning and the activation rate has dropped nine points overnight. Nobody shipped anything. Nobody touched the fun...]]></description>
+    <pubDate>Wed, 30 Dec 2026 13:04:00 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Escape Hatch Is Now an Admission of Guilt]]></title>
+    <link>https://goreportify.com/article-pages/news-1798635826067.html</link>
+    <description><![CDATA[The room smelled like burnt coffee and cold pizza. Nine engineers around a conference table, and the only sound was someone's laptop fan. The CTO had...]]></description>
+    <pubDate>Wed, 30 Dec 2026 13:03:46 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Deployment Report Template (Copy-Ready Format With Filled Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-deployment-report-template.html</link>
+    <description><![CDATA[A deployment report template gives every engineer the same page for documenting a release. Without one, one person writes three lines in a chat channel, another pastes a CI log, and a third files noth]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Deployment Report (Step-by-Step With Template and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-deployment-report.html</link>
+    <description><![CDATA[A deployment report is the written record of one release pushed into an environment. It states what changed, who approved the change, how the team checked the result, and what the system looked like a]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[Fixing Reporting Workflows with Better Launch]]></title>
     <link>https://goreportify.com/article-pages/blog-1798553001359.html</link>
     <description><![CDATA[The email goes out at 9:02 a.m. By 9:40 it has been forwarded four times, and the fourth recipient is a VP who reads only the first two lines. She rep...]]></description>
@@ -281,36 +313,6 @@ At a mid-size fintech I spoke with last month, the "buddy" assigned t...]]></des
     <link>https://goreportify.com/article-pages/blog-1797772031990.html</link>
     <description><![CDATA[The week before I went on parental leave, I did something I'd never done in eight years of product work: I wrote down everything I knew. Not the tidy...]]></description>
     <pubDate>Sun, 20 Dec 2026 13:07:11 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Rate Limit Is Now a Ration Card]]></title>
-    <link>https://goreportify.com/article-pages/news-1797772017968.html</link>
-    <description><![CDATA[At 2:14 a.m. on a Tuesday in March, a payments startup's fraud-scoring service started returning 429s to its own internal callers. Nothing was broken....]]></description>
-    <pubDate>Sun, 20 Dec 2026 13:06:57 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Interview Report Template (Free Copy-Ready Format)]]></title>
-    <link>https://goreportify.com/article-pages/blog-interview-report-template.html</link>
-    <description><![CDATA[An interview report template is a fixed layout for recording a hiring conversation: the role and stage, the criteria you tested, the evidence you heard, a rating for each criterion, and a final recomm]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write an Interview Report (With a Worked Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-an-interview-report.html</link>
-    <description><![CDATA[An interview report is a short written record of a hiring conversation: what you asked, what the candidate said, how those answers measure against the role, and whether you recommend moving forward. I]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Case Study Template (Free Copy-Ready Format)]]></title>
-    <link>https://goreportify.com/article-pages/blog-case-study-template.html</link>
-    <description><![CDATA[A case study template saves you from staring at a blank page and, more importantly, stops you from forgetting the parts that make a case study believable. The format below is deliberately plain: it gi]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Case Study (With a Worked Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-case-study.html</link>
-    <description><![CDATA[A case study is a focused account of one real subject — a customer, a team, a product launch, or a single project — that shows the problem it faced, the actions someone took, and the result those acti]]></description>
-    <pubDate>Invalid Date</pubDate>
   </item>
 </channel>
 </rss>
