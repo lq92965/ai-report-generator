@@ -1,5 +1,105 @@
 [
     {
+        "id": "okr-report-template",
+        "type": "blog",
+        "title": "OKR Report Template (Copy-Ready Format With Filled Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-31",
+        "author": "Reportify AI Editorial",
+        "excerpt": "An OKR report template gives every team the same way to show outcome progress, the same fields to fill, and the same place to ask for help. Without one, one team sends a spreadsheet of tasks, another ",
+        "contentFile": "okr-report-template.html",
+        "url": "/article-pages/okr-report-template.html",
+        "targetKeyword": "okr report template",
+        "secondaryKeywords": [
+            "okr progress report template",
+            "okr status update format",
+            "okr scorecard template",
+            "quarterly okr review template",
+            "key result tracking template"
+        ],
+        "internalLinks": [
+            "how-to-write-a-status-report",
+            "how-to-write-an-executive-summary",
+            "how-to-write-a-progress-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-an-okr-report",
+        "type": "blog",
+        "title": "How to Write an OKR Report (Step-by-Step With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-31",
+        "author": "Reportify AI Editorial",
+        "excerpt": "An OKR report is a recurring document that shows how far each objective and its key results moved during a defined period, how confident the team is of reaching the target by the deadline, and what ha",
+        "contentFile": "how-to-write-an-okr-report.html",
+        "url": "/article-pages/how-to-write-an-okr-report.html",
+        "targetKeyword": "how to write an okr report",
+        "secondaryKeywords": [
+            "okr progress report",
+            "okr status report",
+            "how to report okr results",
+            "okr confidence rating",
+            "key result progress tracking"
+        ],
+        "internalLinks": [
+            "how-to-write-a-project-status-report",
+            "how-to-write-a-quarterly-report",
+            "progress-report-template"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "vendor-report-template",
+        "type": "blog",
+        "title": "Vendor Report Template (Copy-Ready Format With Filled Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-30",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A vendor report template gives every supplier review the same structure, the same evidence standard, and the same decision path. Without one, each business unit builds its own page: one manager pastes",
+        "contentFile": "vendor-report-template.html",
+        "url": "/article-pages/vendor-report-template.html",
+        "targetKeyword": "vendor report template",
+        "secondaryKeywords": [
+            "supplier report template",
+            "vendor performance review template",
+            "quarterly supplier evaluation template",
+            "vendor scorecard template",
+            "vendor assessment form"
+        ],
+        "internalLinks": [
+            "service-report-template",
+            "how-to-write-a-quality-report",
+            "how-to-write-a-project-audit-report"
+        ],
+        "platform": "website"
+    },
+    {
+        "id": "how-to-write-a-vendor-report",
+        "type": "blog",
+        "title": "How to Write a Vendor Report (Step-by-Step With Template and Example)",
+        "category": "Deep Insights",
+        "date": "2026-12-30",
+        "author": "Reportify AI Editorial",
+        "excerpt": "A vendor report is a written review of an outside supplier's performance over a defined period. It records what the vendor was contracted to deliver, what actually arrived, how well the work met the a",
+        "contentFile": "how-to-write-a-vendor-report.html",
+        "url": "/article-pages/how-to-write-a-vendor-report.html",
+        "targetKeyword": "how to write a vendor report",
+        "secondaryKeywords": [
+            "vendor performance report format",
+            "supplier evaluation report",
+            "quarterly vendor review report",
+            "vendor assessment report example",
+            "how to document vendor performance"
+        ],
+        "internalLinks": [
+            "how-to-write-a-service-report",
+            "how-to-write-a-risk-report",
+            "how-to-write-a-project-status-report"
+        ],
+        "platform": "website"
+    },
+    {
         "id": "1798639405876",
         "type": "blog",
         "title": "The Stakeholder Update That Survives a Forward: How PMs Write Status Others Can Pass Along",
