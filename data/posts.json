@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798725883679",
+        "type": "blog",
+        "title": "The Decision Log: How PMs Write Down What Was Decided So Nobody Reopens It in Six Weeks",
+        "category": "Deep Insights",
+        "date": "2026-12-31",
+        "author": "David Sterling",
+        "excerpt": "The question arrives on a Tuesday, in a thread you thought was closed in March: \"Wait — why did we go with the vendor-hosted option instead of the sel...",
+        "contentFile": "blog-1798725883679.md"
+    },
+    {
+        "id": "1798722270941",
+        "type": "blog",
+        "title": "The Recurring Meeting Report: How PMs Turn a Standing Call Into a Written Record",
+        "category": "Deep Insights",
+        "date": "2026-12-31",
+        "author": "Olivia Thorne",
+        "excerpt": "Most recurring meetings produce two things: a calendar hold that never dies and a Slack thread nobody can find three weeks later. The written record —...",
+        "contentFile": "blog-1798722270941.md"
+    },
+    {
+        "id": "1798722253569",
+        "type": "news",
+        "title": "The Incident Timeline Is Now a Prosecution Exhibit",
+        "category": "Tech Radar",
+        "date": "2026-12-31",
+        "author": "Alex Mercer",
+        "excerpt": "At 2:14 a.m., a payments service starts returning 502s. By 2:16, an engineer has opened a shared doc and typed the first timestamp. By 4 a.m., the out...",
+        "contentFile": "news-1798722253569.md"
+    },
+    {
         "id": "okr-report-template",
         "type": "blog",
         "title": "OKR Report Template (Copy-Ready Format With Filled Example)",

@@ -5,6 +5,48 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[The Decision Log: How PMs Write Down What Was Decided So Nobody Reopens It in Six Weeks]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798725883679.html</link>
+    <description><![CDATA[The question arrives on a Tuesday, in a thread you thought was closed in March: "Wait — why did we go with the vendor-hosted option instead of the sel...]]></description>
+    <pubDate>Thu, 31 Dec 2026 14:04:43 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Recurring Meeting Report: How PMs Turn a Standing Call Into a Written Record]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798722270941.html</link>
+    <description><![CDATA[Most recurring meetings produce two things: a calendar hold that never dies and a Slack thread nobody can find three weeks later. The written record —...]]></description>
+    <pubDate>Thu, 31 Dec 2026 13:04:30 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Incident Timeline Is Now a Prosecution Exhibit]]></title>
+    <link>https://goreportify.com/article-pages/news-1798722253569.html</link>
+    <description><![CDATA[At 2:14 a.m., a payments service starts returning 502s. By 2:16, an engineer has opened a shared doc and typed the first timestamp. By 4 a.m., the out...]]></description>
+    <pubDate>Thu, 31 Dec 2026 13:04:13 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[OKR Report Template (Copy-Ready Format With Filled Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-okr-report-template.html</link>
+    <description><![CDATA[An OKR report template gives every team the same way to show outcome progress, the same fields to fill, and the same place to ask for help. Without one, one team sends a spreadsheet of tasks, another ]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write an OKR Report (Step-by-Step With Template and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-an-okr-report.html</link>
+    <description><![CDATA[An OKR report is a recurring document that shows how far each objective and its key results moved during a defined period, how confident the team is of reaching the target by the deadline, and what ha]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Vendor Report Template (Copy-Ready Format With Filled Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-vendor-report-template.html</link>
+    <description><![CDATA[A vendor report template gives every supplier review the same structure, the same evidence standard, and the same decision path. Without one, each business unit builds its own page: one manager pastes]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[How to Write a Vendor Report (Step-by-Step With Template and Example)]]></title>
+    <link>https://goreportify.com/article-pages/blog-how-to-write-a-vendor-report.html</link>
+    <description><![CDATA[A vendor report is a written review of an outside supplier's performance over a defined period. It records what the vendor was contracted to deliver, what actually arrived, how well the work met the a]]></description>
+    <pubDate>Invalid Date</pubDate>
+  </item>
+  <item>
     <title><![CDATA[The Stakeholder Update That Survives a Forward: How PMs Write Status Others Can Pass Along]]></title>
     <link>https://goreportify.com/article-pages/blog-1798639405876.html</link>
     <description><![CDATA[Your update gets forwarded. That's the whole job.
@@ -271,48 +313,6 @@ At a mid-size fintech I spoke with last month, the "buddy" assigned t...]]></des
     <link>https://goreportify.com/article-pages/blog-how-to-write-an-operations-report.html</link>
     <description><![CDATA[An operations report is a recurring account of how the machine is running. It answers a narrow set of questions: how much work came in, how much went out, whether service levels held, where capacity r]]></description>
     <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How PMs Use AI to Draft a Release Readiness Report Without Overpromising]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797862016742.html</link>
-    <description><![CDATA[The release is Thursday. You have a 40-line checklist, three teams saying "green," one vendor who hasn't confirmed, and a VP who wants to know if you'...]]></description>
-    <pubDate>Mon, 21 Dec 2026 14:06:56 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How PMs Use AI to Turn Meeting Notes Into a Status Report (With a Repeatable Prompt)]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797858482495.html</link>
-    <description><![CDATA[The meeting ends at 10:42. By 10:44 you have 900 words of half-sentences, three action items buried in a tangent about the staging environment, and on...]]></description>
-    <pubDate>Mon, 21 Dec 2026 13:08:02 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The API Deprecation Notice Is Now an Eviction Notice]]></title>
-    <link>https://goreportify.com/article-pages/news-1797858469694.html</link>
-    <description><![CDATA[The email arrived on a Tuesday, flagged as "Product Update," and it was four paragraphs long. The first three were cheerful. The fourth said the endpo...]]></description>
-    <pubDate>Mon, 21 Dec 2026 13:07:49 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Project Closure Report Template (Free Copy-Ready Format)]]></title>
-    <link>https://goreportify.com/article-pages/blog-project-closure-report-template.html</link>
-    <description><![CDATA[A project closure report template is a blank framework you fill in once, when a project ends, to record what was delivered, what was accepted, what was spent, and what is still open. Using a fixed tem]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Project Closure Report (With a Worked Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-project-closure-report.html</link>
-    <description><![CDATA[A project closure report is the document that formally ends a project. It confirms that the deliverables were handed over, records what the work actually produced, releases the people and budget still]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The 15-Minute Friday Close: A PM Routine for Ending the Week With Nothing Left Open]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797775624691.html</link>
-    <description><![CDATA[It's 4:40 on a Friday. You have three tabs open: a half-written status update, a Slack thread from Tuesday you never answered, and a doc titled "Q3 pl...]]></description>
-    <pubDate>Sun, 20 Dec 2026 14:07:04 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Fixing Reporting Workflows with Better Write]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797772031990.html</link>
-    <description><![CDATA[The week before I went on parental leave, I did something I'd never done in eight years of product work: I wrote down everything I knew. Not the tidy...]]></description>
-    <pubDate>Sun, 20 Dec 2026 13:07:11 GMT</pubDate>
   </item>
 </channel>
 </rss>
