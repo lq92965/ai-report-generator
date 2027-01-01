@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798812217131",
+        "type": "blog",
+        "title": "A Practical Playbook for Three Decisions",
+        "category": "Deep Insights",
+        "date": "2027-01-01",
+        "author": "Michael Chen",
+        "excerpt": "Most retrospective reports die in a shared drive. Someone spends ninety minutes on a Friday stitching together what happened, pastes it into a doc, dr...",
+        "contentFile": "blog-1798812217131.md"
+    },
+    {
+        "id": "1798808670324",
+        "type": "blog",
+        "title": "Fixing Reporting Workflows with Better Launch 1/1-1",
+        "category": "Deep Insights",
+        "date": "2027-01-01",
+        "author": "Alex Mercer",
+        "excerpt": "The launch shipped on a Thursday. By Friday afternoon, someone in the channel asked a question nobody could answer: \"Wait — was the migration script s...",
+        "contentFile": "blog-1798808670324.md"
+    },
+    {
+        "id": "1798808654168",
+        "type": "news",
+        "title": "The Data Residency Clause Is Now a Deportation Order",
+        "category": "Tech Radar",
+        "date": "2027-01-01",
+        "author": "Michael Chen",
+        "excerpt": "The email arrived at 4:47 p.m. on a Friday, and it was two sentences long. Legal had reviewed the vendor's new data processing addendum. The sub-proce...",
+        "contentFile": "news-1798808654168.md"
+    },
+    {
         "id": "1798725883679",
         "type": "blog",
         "title": "The Decision Log: How PMs Write Down What Was Decided So Nobody Reopens It in Six Weeks",

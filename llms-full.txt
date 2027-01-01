@@ -15,6 +15,15 @@
 
 ## All Articles
 
+- [A Practical Playbook for Three Decisions](https://goreportify.com/article-pages/blog-1798812217131.html)
+  - Type: Deep Insights | Date: 2027-01-01 | Author: Michael Chen
+  - Most retrospective reports die in a shared drive. Someone spends ninety minutes on a Friday stitching together what happened, pastes it into a doc, dr...
+- [Fixing Reporting Workflows with Better Launch 1/1-1](https://goreportify.com/article-pages/blog-1798808670324.html)
+  - Type: Deep Insights | Date: 2027-01-01 | Author: Alex Mercer
+  - The launch shipped on a Thursday. By Friday afternoon, someone in the channel asked a question nobody could answer: "Wait — was the migration script s...
+- [The Data Residency Clause Is Now a Deportation Order](https://goreportify.com/article-pages/news-1798808654168.html)
+  - Type: Tech Radar | Date: 2027-01-01 | Author: Michael Chen
+  - The email arrived at 4:47 p.m. on a Friday, and it was two sentences long. Legal had reviewed the vendor's new data processing addendum. The sub-proce...
 - [The Decision Log: How PMs Write Down What Was Decided So Nobody Reopens It in Six Weeks](https://goreportify.com/article-pages/blog-1798725883679.html)
   - Type: Deep Insights | Date: 2026-12-31 | Author: David Sterling
   - The question arrives on a Tuesday, in a thread you thought was closed in March: "Wait — why did we go with the vendor-hosted option instead of the sel...
@@ -3416,4 +3425,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 1119 articles (670 blog + 449 news) + 8 core pages._
+_Total: 1122 articles (672 blog + 450 news) + 8 core pages._
