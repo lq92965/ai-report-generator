@@ -15,6 +15,15 @@
 
 ## All Articles
 
+- [A Practical Playbook for Decision Decisions 1/2-1](https://goreportify.com/article-pages/blog-1798898599717.html)
+  - Type: Deep Insights | Date: 2027-01-02 | Author: Michael Chen
+  - The meeting ended at 11:40. Three people left believing the vendor contract was renewed. Two left believing it was paused pending legal. Nobody wrote...
+- [The One-Page Project Snapshot: How PMs Compress a Messy Week Into 200 Words](https://goreportify.com/article-pages/blog-1798895015455.html)
+  - Type: Deep Insights | Date: 2027-01-02 | Author: Olivia Thorne
+  - Most status updates are written for the person writing them. They follow the order of the work, not the order of the reader's questions. The reader op...
+- [The Vendor Security Review Is Now an Adverse Action Notice](https://goreportify.com/article-pages/news-1798895002082.html)
+  - Type: Tech Radar | Date: 2027-01-02 | Author: David Sterling
+  - Procurement teams have quietly rewritten the job description of the software vendor questionnaire. It used to be diligence. Now it reads like a credit...
 - [A Practical Playbook for Three Decisions](https://goreportify.com/article-pages/blog-1798812217131.html)
   - Type: Deep Insights | Date: 2027-01-01 | Author: Michael Chen
   - Most retrospective reports die in a shared drive. Someone spends ninety minutes on a Friday stitching together what happened, pastes it into a doc, dr...
@@ -3425,4 +3434,4 @@ Your stomach sin...
   - In a move that recalibrates the competitive landscape of artificial intelligence, Anthropic has closed a monumental $2.8 billion Series D funding roun...
 
 ---
-_Total: 1122 articles (672 blog + 450 news) + 8 core pages._
+_Total: 1125 articles (674 blog + 451 news) + 8 core pages._

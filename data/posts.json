@@ -1,5 +1,35 @@
 [
     {
+        "id": "1798898599717",
+        "type": "blog",
+        "title": "A Practical Playbook for Decision Decisions 1/2-1",
+        "category": "Deep Insights",
+        "date": "2027-01-02",
+        "author": "Michael Chen",
+        "excerpt": "The meeting ended at 11:40. Three people left believing the vendor contract was renewed. Two left believing it was paused pending legal. Nobody wrote...",
+        "contentFile": "blog-1798898599717.md"
+    },
+    {
+        "id": "1798895015455",
+        "type": "blog",
+        "title": "The One-Page Project Snapshot: How PMs Compress a Messy Week Into 200 Words",
+        "category": "Deep Insights",
+        "date": "2027-01-02",
+        "author": "Olivia Thorne",
+        "excerpt": "Most status updates are written for the person writing them. They follow the order of the work, not the order of the reader's questions. The reader op...",
+        "contentFile": "blog-1798895015455.md"
+    },
+    {
+        "id": "1798895002082",
+        "type": "news",
+        "title": "The Vendor Security Review Is Now an Adverse Action Notice",
+        "category": "Tech Radar",
+        "date": "2027-01-02",
+        "author": "David Sterling",
+        "excerpt": "Procurement teams have quietly rewritten the job description of the software vendor questionnaire. It used to be diligence. Now it reads like a credit...",
+        "contentFile": "news-1798895002082.md"
+    },
+    {
         "id": "1798812217131",
         "type": "blog",
         "title": "A Practical Playbook for Three Decisions",

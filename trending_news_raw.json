@@ -1,20 +1,20 @@
 [
   {
-    "title": "localhost has automatic subdomains",
-    "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-    "pubDate": "Fri, 01 Jan 2027 12:46:10 +0000",
-    "snippet": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/\nComments URL: https://news.ycombinator.com/item?id=51146184\nPoints: 80\n# Comments: 16"
+    "title": "CoMaps release 2026.12.27 – Indoor maps",
+    "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+    "pubDate": "Sat, 02 Jan 2027 13:29:44 +0000",
+    "snippet": "Article URL: https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/\nComments URL: https://news.ycombinator.com/item?id=51159838\nPoints: 28\n# Comments: 4"
   },
   {
-    "title": "How not to release historic source code (2024)",
-    "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-    "pubDate": "Fri, 01 Jan 2027 12:23:28 +0000",
-    "snippet": "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/\nComments URL: https://news.ycombinator.com/item?id=51146010\nPoints: 26\n# Comments: 10"
+    "title": "Yes, you can easily buy followers",
+    "link": "https://smmsky.com/",
+    "pubDate": "Sat, 02 Jan 2027 13:14:20 +0000",
+    "snippet": "Article URL: https://smmsky.com/\nComments URL: https://news.ycombinator.com/item?id=51159726\nPoints: 6\n# Comments: 1"
   },
   {
-    "title": "Tell HN: You can't ever change your Anthropic email",
-    "link": "https://news.ycombinator.com/item?id=51145835",
-    "pubDate": "Fri, 01 Jan 2027 12:02:37 +0000",
-    "snippet": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By design, it is not possible to change your email account on a personal subscription. Export your data, cancel the subscription and delete this account and then create and import data into a new one\".\nI cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem.\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account\n> \"It's not possible to change the email address associated with your Claude account at this time.\"\nComments URL: https://news.ycombinator.com/item?id=51145835\nPoints: 95\n# Comments: 59"
+    "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+    "link": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+    "pubDate": "Sat, 02 Jan 2027 13:12:43 +0000",
+    "snippet": "Article URL: https://doi.org/10.1001/jamanetworkopen.2026.50838\nComments URL: https://news.ycombinator.com/item?id=51159712\nPoints: 14\n# Comments: 8"
   }
 ]

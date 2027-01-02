@@ -5,6 +5,24 @@
   <link>https://goreportify.com</link>
   <description>Latest tech insights and PM strategies</description>
   <item>
+    <title><![CDATA[A Practical Playbook for Decision Decisions 1/2-1]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798898599717.html</link>
+    <description><![CDATA[The meeting ended at 11:40. Three people left believing the vendor contract was renewed. Two left believing it was paused pending legal. Nobody wrote...]]></description>
+    <pubDate>Sat, 02 Jan 2027 14:03:19 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The One-Page Project Snapshot: How PMs Compress a Messy Week Into 200 Words]]></title>
+    <link>https://goreportify.com/article-pages/blog-1798895015455.html</link>
+    <description><![CDATA[Most status updates are written for the person writing them. They follow the order of the work, not the order of the reader's questions. The reader op...]]></description>
+    <pubDate>Sat, 02 Jan 2027 13:03:35 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[The Vendor Security Review Is Now an Adverse Action Notice]]></title>
+    <link>https://goreportify.com/article-pages/news-1798895002082.html</link>
+    <description><![CDATA[Procurement teams have quietly rewritten the job description of the software vendor questionnaire. It used to be diligence. Now it reads like a credit...]]></description>
+    <pubDate>Sat, 02 Jan 2027 13:03:22 GMT</pubDate>
+  </item>
+  <item>
     <title><![CDATA[A Practical Playbook for Three Decisions]]></title>
     <link>https://goreportify.com/article-pages/blog-1798812217131.html</link>
     <description><![CDATA[Most retrospective reports die in a shared drive. Someone spends ninety minutes on a Friday stitching together what happened, pastes it into a doc, dr...]]></description>
@@ -293,24 +311,6 @@ The fea...]]></description>
     <link>https://goreportify.com/article-pages/blog-board-report-template.html</link>
     <description><![CDATA[A board report template saves time only if it forces the right discipline. The best templates are not blank boxes for every department to fill in; they are a fixed sequence that puts decisions first, ]]></description>
     <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[How to Write a Board Report (With Template and Example)]]></title>
-    <link>https://goreportify.com/article-pages/blog-how-to-write-a-board-report.html</link>
-    <description><![CDATA[A board report is the recurring package a management team sends to its board of directors before a scheduled meeting. Its job is not to narrate everything that happened last quarter. Its job is to giv]]></description>
-    <pubDate>Invalid Date</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The "Silent Blockers" Report: How PMs Surface What Nobody Is Saying Out Loud]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797948207903.html</link>
-    <description><![CDATA[Every project has a shadow status. It's the version that lives in side channels: the Slack DM that starts "quick question, don't want to derail the st...]]></description>
-    <pubDate>Tue, 22 Dec 2026 14:03:27 GMT</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[The Monday Morning Brief: A PM Format for Starting the Week With Alignment]]></title>
-    <link>https://goreportify.com/article-pages/blog-1797944609013.html</link>
-    <description><![CDATA[Monday, 8:42 a.m. You open your laptop and there are 63 unread messages. Two of them contradict each other about whether the migration is still on for...]]></description>
-    <pubDate>Tue, 22 Dec 2026 13:03:29 GMT</pubDate>
   </item>
 </channel>
 </rss>
